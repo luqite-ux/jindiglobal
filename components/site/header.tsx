@@ -26,7 +26,6 @@ export function Header({
 }) {
   const pathname = usePathname()
   const [megaOpen, setMegaOpen] = useState(false)
-  const [suppressedUntilLeave, setSuppressedUntilLeave] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [mobileProductsOpen, setMobileProductsOpen] = useState(false)
   const megaTriggerRef = useRef<HTMLButtonElement | null>(null)
@@ -35,6 +34,7 @@ export function Header({
   const headerRef = useRef<HTMLElement | null>(null)
   const isOpenRef = useRef<boolean>(false)
   const openedByHoverRef = useRef<boolean>(false)
+  const suppressedUntilRef = useRef<number>(0)
   const { codes, setOpen } = useQuote()
 
   const openMenu = (byHover: boolean) => {
@@ -47,7 +47,9 @@ export function Header({
     openedByHoverRef.current = false
     isOpenRef.current = false
     setMegaOpen(false)
-    if (suppressHover) setSuppressedUntilLeave(true)
+    if (suppressHover) {
+      suppressedUntilRef.current = Date.now() + 1200
+    }
   }
 
   const ctaLabel =
@@ -63,7 +65,6 @@ export function Header({
 
   useEffect(() => {
     closeMenu(false)
-    setSuppressedUntilLeave(false)
     setMobileOpen(false)
     setMobileProductsOpen(false)
   }, [pathname])
@@ -125,13 +126,12 @@ export function Header({
                   ref={megaContainerRef}
                   className="relative"
                   onMouseEnter={() => {
-                    if (!isOpenRef.current && !suppressedUntilLeave) {
+                    if (!isOpenRef.current && Date.now() >= suppressedUntilRef.current) {
                       openMenu(true)
                     }
                   }}
                   onMouseLeave={() => {
                     closeMenu(false)
-                    setSuppressedUntilLeave(false)
                   }}
                 >
                   <button
@@ -140,7 +140,7 @@ export function Header({
                     aria-expanded={megaOpen}
                     aria-controls="products-mega-menu"
                     onClick={() => {
-                      setSuppressedUntilLeave(false)
+                      suppressedUntilRef.current = 0
                       if (isOpenRef.current) {
                         if (openedByHoverRef.current) {
                           // Hover opened synchronously before click; pin open instead of toggling closed
