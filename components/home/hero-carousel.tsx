@@ -103,17 +103,17 @@ export function HeroCarousel({
       aria-label="Featured equipment showcase"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
-      className="relative overflow-hidden border-b border-[#E2E8F0] bg-white pt-20 pb-14 lg:pt-24 lg:pb-20"
+      className="relative overflow-hidden border-b border-[#E2E8F0] bg-white pt-6 pb-10 lg:pt-14 lg:pb-20"
     >
       <JindiHeroFlowCanvas paused={paused} zone={slide.imagePosition === 'right' ? 'left' : 'right'} />
 
       <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <div
-          className={`grid items-center gap-8 lg:grid-cols-12 lg:gap-12 ${
+          className={`grid items-center gap-6 lg:grid-cols-12 lg:gap-12 ${
             slide.imagePosition === 'left' ? 'lg:[&>*:first-child]:order-2' : ''
           }`}
         >
-          <div className="rounded-xl bg-white/95 p-4 sm:p-5 lg:col-span-6 lg:bg-transparent lg:p-0">
+          <div className="rounded-xl bg-white/95 p-3 sm:p-4 lg:col-span-6 lg:bg-transparent lg:p-0">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#BAE6FD] bg-white px-3.5 py-1">
               <span className="size-1.5 rounded-full bg-[#005EB8]" />
               <span
@@ -128,7 +128,7 @@ export function HeroCarousel({
             <h1
               data-hq-field="hero.title"
               style={titleStyle}
-              className="hq-typography mt-5 font-display text-[34px] lg:text-[52px] font-medium leading-[1.08] tracking-[-0.025em] text-[#0F172A]"
+              className="hq-typography mt-2.5 lg:mt-5 font-display text-[34px] lg:text-[52px] font-medium leading-[1.08] tracking-[-0.025em] text-[#0F172A]"
             >
               {slide.headline}
             </h1>
@@ -136,19 +136,19 @@ export function HeroCarousel({
             <p
               data-hq-field="hero.subtitle"
               style={subtitleStyle}
-              className="hq-typography mt-5 max-w-xl text-[16px] lg:text-[18px] font-normal leading-relaxed text-[#475569]"
+              className="hq-typography mt-2.5 lg:mt-5 max-w-xl text-[16px] lg:text-[18px] font-normal leading-relaxed text-[#475569]"
             >
               {slide.subcopy}
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Button asChild size="lg" className="h-11 rounded-full bg-[#005EB8] px-6 text-white hover:bg-[#004a91]">
+            <div className="mt-4 lg:mt-8 flex flex-wrap items-center gap-2.5 lg:gap-3">
+              <Button asChild size="lg" className="h-10 lg:h-11 rounded-full bg-[#005EB8] px-5 lg:px-6 text-white hover:bg-[#004a91]">
                 <Link href={slide.ctaHref}>
                   {slide.ctaLabel}
                   <ArrowRight className="size-4" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="h-11 rounded-full border-[#CBD5E1] bg-white px-6 text-[#0F172A] hover:border-[#005EB8] hover:text-[#005EB8]">
+              <Button asChild variant="outline" size="lg" className="h-10 lg:h-11 rounded-full border-[#CBD5E1] bg-white px-5 lg:px-6 text-[#0F172A] hover:border-[#005EB8] hover:text-[#005EB8]">
                 <Link href="/contact#rfq">
                   <MessageSquareQuote className="size-4 text-[#005EB8]" />
                   Request Quote
@@ -156,7 +156,7 @@ export function HeroCarousel({
               </Button>
             </div>
 
-            <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#E2E8F0] pt-5">
+            <div className="mt-4 lg:mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2E8F0] pt-3 lg:pt-5">
               <div className="flex items-center gap-2">
                 {resolvedSlides.map((s, i) => (
                   <button
