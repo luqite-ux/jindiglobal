@@ -33,8 +33,22 @@ export function Header({
   const megaContainerRef = useRef<HTMLDivElement | null>(null)
   const mobileTriggerRef = useRef<HTMLButtonElement | null>(null)
   const headerRef = useRef<HTMLElement | null>(null)
+  const isOpenRef = useRef<boolean>(false)
   const openedByHoverRef = useRef<boolean>(false)
   const { codes, setOpen } = useQuote()
+
+  const openMenu = (byHover: boolean) => {
+    openedByHoverRef.current = byHover
+    isOpenRef.current = true
+    setMegaOpen(true)
+  }
+
+  const closeMenu = (suppressHover = false) => {
+    openedByHoverRef.current = false
+    isOpenRef.current = false
+    setMegaOpen(false)
+    if (suppressHover) setSuppressedUntilLeave(true)
+  }
 
   const ctaLabel =
     (typeof navValues?.cta_label === 'string' && navValues.cta_label.trim()) ||
@@ -48,8 +62,7 @@ export function Header({
   const ctaStyle = siteTypographyStyle(navStyles, 'cta_label')
 
   useEffect(() => {
-    openedByHoverRef.current = false
-    setMegaOpen(false)
+    closeMenu(false)
     setSuppressedUntilLeave(false)
     setMobileOpen(false)
     setMobileProductsOpen(false)
@@ -68,8 +81,7 @@ export function Header({
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         if (megaOpen) {
-          openedByHoverRef.current = false
-          setMegaOpen(false)
+          closeMenu(false)
           megaTriggerRef.current?.focus()
         }
         if (mobileOpen) {
@@ -83,8 +95,7 @@ export function Header({
       const target = event.target as Node | null
       if (!target) return
       if (megaOpen && megaContainerRef.current && !megaContainerRef.current.contains(target)) {
-        openedByHoverRef.current = false
-        setMegaOpen(false)
+        closeMenu(false)
       }
       if (mobileOpen && headerRef.current && !headerRef.current.contains(target)) {
         setMobileOpen(false)
@@ -114,14 +125,12 @@ export function Header({
                   ref={megaContainerRef}
                   className="relative"
                   onMouseEnter={() => {
-                    if (!megaOpen && !suppressedUntilLeave) {
-                      openedByHoverRef.current = true
-                      setMegaOpen(true)
+                    if (!isOpenRef.current && !suppressedUntilLeave) {
+                      openMenu(true)
                     }
                   }}
                   onMouseLeave={() => {
-                    openedByHoverRef.current = false
-                    setMegaOpen(false)
+                    closeMenu(false)
                     setSuppressedUntilLeave(false)
                   }}
                 >
@@ -132,13 +141,17 @@ export function Header({
                     aria-controls="products-mega-menu"
                     onClick={() => {
                       setSuppressedUntilLeave(false)
-                      if (megaOpen && openedByHoverRef.current) {
-                        // Convert transient hover-open into explicit click-open without toggling closed
-                        openedByHoverRef.current = false
-                        return
+                      if (isOpenRef.current) {
+                        if (openedByHoverRef.current) {
+                          // Hover opened synchronously before click; pin open instead of toggling closed
+                          openedByHoverRef.current = false
+                          setMegaOpen(true)
+                          return
+                        }
+                        closeMenu(false)
+                      } else {
+                        openMenu(false)
                       }
-                      openedByHoverRef.current = false
-                      setMegaOpen((v) => !v)
                     }}
                     className={`inline-flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium transition-colors ${
                       active || megaOpen
@@ -165,9 +178,7 @@ export function Header({
                           <Link
                             href="/products"
                             onClick={() => {
-                              openedByHoverRef.current = false
-                              setMegaOpen(false)
-                              setSuppressedUntilLeave(true)
+                              closeMenu(true)
                             }}
                             className="text-xs font-medium text-[#005EB8] hover:underline"
                           >
@@ -180,9 +191,7 @@ export function Header({
                               key={cat.slug}
                               href={`/products?category=${cat.slug}`}
                               onClick={() => {
-                                openedByHoverRef.current = false
-                                setMegaOpen(false)
-                                setSuppressedUntilLeave(true)
+                                closeMenu(true)
                               }}
                               className="group rounded-lg border border-transparent p-3 transition-colors hover:border-[#E2E8F0] hover:bg-white"
                             >
