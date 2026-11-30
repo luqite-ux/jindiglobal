@@ -32,6 +32,7 @@ export function Header({
   const megaTriggerRef = useRef<HTMLButtonElement | null>(null)
   const megaContainerRef = useRef<HTMLDivElement | null>(null)
   const headerRef = useRef<HTMLElement | null>(null)
+  const hoverOpenedAtRef = useRef<number>(0)
   const { codes, setOpen } = useQuote()
 
   const ctaLabel =
@@ -108,7 +109,10 @@ export function Header({
                   ref={megaContainerRef}
                   className="relative"
                   onMouseEnter={() => {
-                    if (!suppressedUntilLeave) setMegaOpen(true)
+                    if (!megaOpen && !suppressedUntilLeave) {
+                      hoverOpenedAtRef.current = Date.now()
+                      setMegaOpen(true)
+                    }
                   }}
                   onMouseLeave={() => {
                     setMegaOpen(false)
@@ -122,6 +126,9 @@ export function Header({
                     aria-controls="products-mega-menu"
                     onClick={() => {
                       setSuppressedUntilLeave(false)
+                      if (megaOpen && Date.now() - hoverOpenedAtRef.current < 350) {
+                        return
+                      }
                       setMegaOpen((v) => !v)
                     }}
                     className={`inline-flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium transition-colors ${
