@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { RevealSection } from '@/components/shared/reveal-section'
@@ -15,13 +15,6 @@ export function FeaturedShowcase({
 }) {
   const featured = products.slice(0, 6)
   const [active, setActive] = useState(0)
-  const [paused, setPaused] = useState(false)
-
-  useEffect(() => {
-    if (paused || featured.length <= 1) return
-    const t = setInterval(() => setActive((i) => (i + 1) % featured.length), 5000)
-    return () => clearInterval(t)
-  }, [paused, featured.length])
 
   const current = featured[active]
   if (!current) return null
@@ -29,11 +22,7 @@ export function FeaturedShowcase({
   const specRows = Object.entries(current.specs).slice(0, 4)
 
   return (
-    <div
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      className="grid gap-6 lg:grid-cols-12"
-    >
+    <div className="grid gap-6 lg:grid-cols-12">
       <div className="flex flex-col justify-between gap-2 lg:col-span-5">
         {featured.map((p, idx) => {
           const isActive = idx === active

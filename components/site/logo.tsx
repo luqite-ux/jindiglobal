@@ -21,7 +21,7 @@ export function Logo({ compact = false, logoUrl, companyName }: LogoProps) {
         alt="Wuxi Jindi Environmental Technic logo"
         width={compact ? 34 : 38}
         height={compact ? 34 : 38}
-        loading="eager"
+        loading={compact ? 'eager' : 'lazy'}
         className="object-contain shrink-0 transition-transform duration-200 group-hover:scale-[1.03]"
       />
       <div className="flex flex-col leading-none">
