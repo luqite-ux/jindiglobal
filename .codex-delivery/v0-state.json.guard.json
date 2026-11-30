@@ -1,0 +1,28 @@
+{
+  "attempts": [
+    {
+      "id": "c5cb4609-b919-45d5-bcb3-5c08c7d2c772",
+      "fingerprint": "e03291d29bfc808eeedcb0593eb0e467a75c69f846c8a95798130543b36750c6",
+      "purpose": "initial",
+      "scope": [
+        "Home (10 light sections + Three.js Flow Hero & 3D Separation Lab)",
+        "Products & Parametric Finder",
+        "Product Detail & Lightbox",
+        "About",
+        "Quality & Individual ISO/CNAS Certs",
+        "Cases & Buyer Segments",
+        "News",
+        "Contact & Quote Cart RFQ"
+      ],
+      "missing_files": [],
+      "chat_id": "mTwceZwwmvp",
+      "sent_at": "2026-11-30T11:52:58.504Z",
+      "pending": true,
+      "reserved_usd": 7,
+      "cost_usd": null,
+      "message_id": "lJI86hhE4XG3d5Vx374Wb0OAoGhFhx9g",
+      "received_at": "2026-11-30T11:53:07.763Z"
+    }
+  ],
+  "legacy_recovery_count": 0
+}

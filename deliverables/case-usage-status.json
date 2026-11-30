@@ -1,0 +1,62 @@
+{
+  "context": {
+    "projectId": "project-90c971cb-4352-4cbf-8118-f8d9af0d251d",
+    "runId": "run-6acc0f1f-c4d2-46ed-9cf9-a7aecbb42b90",
+    "purpose": "build"
+  },
+  "scope": "current-run-only",
+  "otherRunIds": [],
+  "checkedAt": "2026-11-30T11:48:06.665Z",
+  "complete": false,
+  "issues": [
+    "ADOPTION_UNRECORDED",
+    "DELIVERY_UNRECORDED"
+  ],
+  "pending": 0,
+  "failedQueryCount": 0,
+  "queries": [
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\case-query-query-c484609c-95da-4662-a165-29334a2c3010.json",
+      "requestId": "query-c484609c-95da-4662-a165-29334a2c3010",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "10",
+        "query": "sludge dewatering belt filter press wastewater treatment equipment"
+      },
+      "status": 200,
+      "traceStatus": "recorded",
+      "decision": "missing",
+      "decisionSent": false,
+      "caseSlugs": [],
+      "reason": "",
+      "externalReferences": []
+    },
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\case-query-query-d8dfd36e-5c30-44be-8fd6-bd1beb106b49.json",
+      "requestId": "query-d8dfd36e-5c30-44be-8fd6-bd1beb106b49",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "10",
+        "query": "water filtration treatment industrial machinery equipment"
+      },
+      "status": 200,
+      "traceStatus": "recorded",
+      "decision": "selected",
+      "decisionSent": true,
+      "caseSlugs": [
+        "evapco-industrial-cooling"
+      ],
+      "reason": "Selected EVAPCO industrial cooling & water treatment system reference for modular equipment categorization, application/engineering solution pathways, and technical resource center; supplemented by live peer inspections of HUBER SE, ANDRITZ Separation, Parkson Corporation and Google Antigravity light-mode spatial aesthetic.",
+      "externalReferences": [
+        "https://www.huber-se.com/",
+        "https://www.andritz.com/separation-en",
+        "https://www.parkson.com/",
+        "https://antigravity.google/"
+      ]
+    }
+  ],
+  "deliveries": [],
+  "note": "Current run only; other runs are not certified. Adoption is agent-reported, not Owner acceptance or proven design improvement."
+}

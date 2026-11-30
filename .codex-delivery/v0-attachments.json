@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "attachments": [
+    {
+      "role": "official-english-logo",
+      "sourcePath": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-input\\jindi-logo-en.png",
+      "sourceName": "jindi-logo-en.png",
+      "sha256": "9da554d97d905891c23a98f724f8e9510dc1bce4a78d71147c4b97cb637ee455",
+      "bytes": 40916,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/01-9da554d97d90.png"
+    },
+    {
+      "role": "official-favicon-mark",
+      "sourcePath": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-input\\jindi-favicon-mark.png",
+      "sourceName": "jindi-favicon-mark.png",
+      "sha256": "a47d8e856e5b6cf101f7de91d86950b54205dc147feed731d5859b1ef41cf199",
+      "bytes": 35781,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/02-a47d8e856e5b.png"
+    },
+    {
+      "role": "customer-banner-1-subject-right",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\banner\\1.jpg",
+      "sourceName": "1.jpg",
+      "sha256": "a22b1f9d4e142baf2f330cb89f85fe7b35a719858fb7b9d8ed26d73985c3a0f7",
+      "bytes": 740477,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/03-a22b1f9d4e14.jpg"
+    },
+    {
+      "role": "customer-banner-2-subject-left",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\banner\\2.jpg",
+      "sourceName": "2.jpg",
+      "sha256": "b1cab42a96bc8d784274d251ab60ebb10560b7c720bd0ec2c614279cd0574300",
+      "bytes": 824468,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/04-b1cab42a96bc.jpg"
+    },
+    {
+      "role": "customer-banner-3-subject-right",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\banner\\3.jpg",
+      "sourceName": "3.jpg",
+      "sha256": "4b0dc3f9c1615d17c7a116952dd9ade9aba9232b22b1ae2a32609cb4bcfa64ce",
+      "bytes": 972203,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/05-4b0dc3f9c161.jpg"
+    },
+    {
+      "role": "sample-cat-1-fine-drum-screen-rds",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\1-转鼓细格栅\\外进流转鼓格栅RDS\\RDSA-1.jpg",
+      "sourceName": "RDSA-1.jpg",
+      "sha256": "587097732074ea412a3a9cbf10059327e38fde1b3fe6db6cedb833b243b862f4",
+      "bytes": 841607,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/06-587097732074.jpg"
+    },
+    {
+      "role": "sample-cat-2-clarifier-scraper-zxg",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\2-沉淀池排泥设备\\悬挂式中心传动刮泥机ZXG-1.jpg",
+      "sourceName": "悬挂式中心传动刮泥机ZXG-1.jpg",
+      "sha256": "b885155a0a506514ae4de1e521430c582f9f2d2cb41eab1c93ea66f4f63eaf08",
+      "bytes": 887787,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/07-b885155a0a50.jpg"
+    },
+    {
+      "role": "sample-cat-3-lamella-clarifier-gxbc",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\3-沉淀池设备\\斜板沉淀池GXBC-1.jpeg",
+      "sourceName": "斜板沉淀池GXBC-1.jpeg",
+      "sha256": "665ade01f54d1f856279ed816e5403e03b61929f71f78868b20cd1776be2726a",
+      "bytes": 821909,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/08-665ade01f54d.jpg"
+    },
+    {
+      "role": "sample-cat-4-belt-thickener-dn",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\4-污泥浓缩类设备\\带式浓缩机DN\\DN-1.jpg",
+      "sourceName": "DN-1.jpg",
+      "sha256": "6cfa86f527d6a2fa4dfc9c56dbdc6fe0b8d3f5aa4b12ce19eccc268c1051a404",
+      "bytes": 756891,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/09-6cfa86f527d6.jpg"
+    },
+    {
+      "role": "sample-cat-5-belt-filter-press-dya",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\5-带式压滤机\\DYA\\DYA-1.jpg",
+      "sourceName": "DYA-1.jpg",
+      "sha256": "b05be39aaa03260c39f486b3cb838afb99c2e2d2223398798c90ed16ffd3b2fd",
+      "bytes": 802074,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/10-b05be39aaa03.jpg"
+    },
+    {
+      "role": "sample-cat-6-thickened-belt-press-dny",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\6-浓缩带式压滤机\\DNY\\1.jpg",
+      "sourceName": "1.jpg",
+      "sha256": "d0cd3e7678bfac070d573b386c459699a75a04e0c083913e1b8b8d274cedc59e",
+      "bytes": 818709,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/11-d0cd3e7678bf.jpg"
+    },
+    {
+      "role": "sample-cat-7-polymer-dosing-pt",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\7-絮凝剂和化学品投加设备\\聚合物制备及投加装置\\1.jpg",
+      "sourceName": "1.jpg",
+      "sha256": "260ac79a7c0f4455067be0a926b48fdfbc2f29867264889cc2853486d595fe48",
+      "bytes": 757865,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/12-260ac79a7c0f.jpg"
+    },
+    {
+      "role": "sample-cat-8-low-temp-dryer-bd",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\8-污泥干化设备\\干化1.JPG",
+      "sourceName": "干化1.JPG",
+      "sha256": "f175475f04fc179855085d6d89c0f4f7904eebc06d3b271ca09177fe17e7f644",
+      "bytes": 826227,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/13-f175475f04fc.jpg"
+    },
+    {
+      "role": "sample-workshop-interior",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\附件2-照片\\车间内部.JPG",
+      "sourceName": "车间内部.JPG",
+      "sha256": "07e96227da0eb386f0fe08fa37dff4501a8193ea4315523ff4ac940ea63bad0b",
+      "bytes": 878749,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/14-07e96227da0e.jpg"
+    },
+    {
+      "role": "sample-client-factory-inspection",
+      "sourcePath": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\附件2-照片\\客户工厂检验1.jpg",
+      "sourceName": "客户工厂检验1.jpg",
+      "sha256": "5e4bbef35d965bda8b2aafafa468134edce6e0c8594cd452da1fa490f98df395",
+      "bytes": 981851,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/15-5e4bbef35d96.jpg"
+    },
+    {
+      "role": "sample-cert-iso9001",
+      "sourcePath": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-input\\iso-9001-preview.jpg",
+      "sourceName": "iso-9001-preview.jpg",
+      "sha256": "058703226283d331ac8d510c89d25cab351013723255b7f60f13d0a0b4f4b2de",
+      "bytes": 212257,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/16-058703226283.jpg"
+    },
+    {
+      "role": "sample-cnas-report-p1",
+      "sourcePath": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-input\\cnas-report-p1-preview.jpg",
+      "sourceName": "cnas-report-p1-preview.jpg",
+      "sha256": "6fbf7821750fa9630f9d5f9202aa416c5e7cf5315e1cf29e7e2076f3cef0fa05",
+      "bytes": 200013,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/jindiglobal/v0-input/17-6fbf7821750f.jpg"
+    }
+  ]
+}

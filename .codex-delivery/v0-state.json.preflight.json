@@ -1,0 +1,33 @@
+{
+  "customer_key": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal",
+  "team_id": "team_v0pxRIIzSUGJleUTRNSz6GS4",
+  "checked_at": "2026-11-30T11:52:38.850Z",
+  "billing": {
+    "complete": true,
+    "source": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-discovery.json; read-only exact project search found no project/chat",
+    "total_usd": 0,
+    "chat_ids": [],
+    "reconciled_attempt_ids": []
+  },
+  "source": {
+    "inspection": "empty",
+    "download_verified": false,
+    "empty_verified": true,
+    "local_repair_possible": false,
+    "missing_files": []
+  },
+  "request": {
+    "purpose": "initial",
+    "scope": [
+      "Home (10 light sections + Three.js Flow Hero & 3D Separation Lab)",
+      "Products & Parametric Finder",
+      "Product Detail & Lightbox",
+      "About",
+      "Quality & Individual ISO/CNAS Certs",
+      "Cases & Buyer Segments",
+      "News",
+      "Contact & Quote Cart RFQ"
+    ],
+    "estimated_usd": 3
+  }
+}

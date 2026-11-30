@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "customer": "无锡市金迪环保技术有限公司",
+  "assets": [
+    { "role": "official-english-logo", "path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-input\\jindi-logo-en.png" },
+    { "role": "official-favicon-mark", "path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-input\\jindi-favicon-mark.png" },
+    { "role": "customer-banner-1-subject-right", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\banner\\1.jpg" },
+    { "role": "customer-banner-2-subject-left", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\banner\\2.jpg" },
+    { "role": "customer-banner-3-subject-right", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\banner\\3.jpg" },
+    { "role": "sample-cat-1-fine-drum-screen-rds", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\1-转鼓细格栅\\外进流转鼓格栅RDS\\RDSA-1.jpg" },
+    { "role": "sample-cat-2-clarifier-scraper-zxg", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\2-沉淀池排泥设备\\悬挂式中心传动刮泥机ZXG-1.jpg" },
+    { "role": "sample-cat-3-lamella-clarifier-gxbc", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\3-沉淀池设备\\斜板沉淀池GXBC-1.jpeg" },
+    { "role": "sample-cat-4-belt-thickener-dn", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\4-污泥浓缩类设备\\带式浓缩机DN\\DN-1.jpg" },
+    { "role": "sample-cat-5-belt-filter-press-dya", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\5-带式压滤机\\DYA\\DYA-1.jpg" },
+    { "role": "sample-cat-6-thickened-belt-press-dny", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\6-浓缩带式压滤机\\DNY\\1.jpg" },
+    { "role": "sample-cat-7-polymer-dosing-pt", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\7-絮凝剂和化学品投加设备\\聚合物制备及投加装置\\1.jpg" },
+    { "role": "sample-cat-8-low-temp-dryer-bd", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\产品优化\\8-污泥干化设备\\干化1.JPG" },
+    { "role": "sample-workshop-interior", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\附件2-照片\\车间内部.JPG" },
+    { "role": "sample-client-factory-inspection", "path": "E:\\E暂存\\1624-无锡市金迪环保技术\\企业资料&产品&FAQ问题收集表-261107\\附件2-照片\\客户工厂检验1.jpg" },
+    { "role": "sample-cert-iso9001", "path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-input\\iso-9001-preview.jpg" },
+    { "role": "sample-cnas-report-p1", "path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\.codex-delivery\\v0-input\\cnas-report-p1-preview.jpg" }
+  ]
+}

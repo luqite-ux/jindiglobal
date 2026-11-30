@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "stage": "template_visual_review",
+  "browser_session_mode": "OTHER_BROWSER",
+  "browser_session_auth_result": "NOT_REQUIRED",
+  "browser": "Playwright Chromium 143 headless (SwiftShader WebGL2)",
+  "verified_at": "2026-11-30T12:30:10Z",
+  "target_url": "http://127.0.0.1:3125",
+  "desktop_viewport": "1440x900",
+  "mobile_viewport": "390x844",
+  "desktop_evidence": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\desktop-banner-1.png",
+  "mobile_390_evidence": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\mobile-banner-1.png",
+  "metrics_evidence": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\visual-metrics.json",
+  "console_errors": [],
+  "zero_visible_window_confirmed": true
+}

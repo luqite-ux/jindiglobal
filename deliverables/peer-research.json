@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "projectId": "project-90c971cb-4352-4cbf-8118-f8d9af0d251d",
+  "runId": "run-6acc0f1f-c4d2-46ed-9cf9-a7aecbb42b90",
+  "purpose": "build",
+  "customerIndustry": "Municipal & Industrial Wastewater Treatment, Sludge Dewatering & Low-Temperature Drying Machinery Manufacturing",
+  "products": [
+    "RDS Externally-Fed Rotary Drum Screen",
+    "IRDS Internally-Fed Rotary Drum Screen",
+    "ZXG Suspended Central-Drive Sludge Scraper",
+    "ZCG Supported Central-Drive Sludge Scraper",
+    "ZG Peripheral-Drive Sludge Scraper",
+    "GXBC Lamella Inclined-Plate Clarifier",
+    "DN Series Gravity Belt Sludge Thickener",
+    "TN Enclosed Rotary Drum Sludge Thickener",
+    "DYA Heavy-Duty Belt Filter Press",
+    "DYB Compact Vertical-Roller Belt Filter Press",
+    "DYG High-Pressure Second-Stage Belt Filter Press",
+    "DNY Integrated Belt Filter Press with Thickener",
+    "DNYGA High-Pressure Belt Filter Press with Thickener",
+    "DNYF Fully Enclosed Belt Filter Press with Thickener",
+    "TDY Rotary-Drum Thickened Belt Filter Press",
+    "TDYB Compact Drum-Thickened Belt Filter Press",
+    "BD Heat-Pump Belt Low-Temperature Sludge Dryer",
+    "PT / PB Automatic Polymer Preparation & Dosing Unit",
+    "JY Automated Chemical Storage & Dosing Skid"
+  ],
+  "targetBuyers": [
+    "Municipal & Industrial Environmental Design Institutes",
+    "Plant Process & Utility Engineers (End Users)",
+    "Wastewater EPC & General Engineering Contractors",
+    "Sludge Line Retrofit & Equipment Upgrade Managers"
+  ],
+  "peers": [
+    {
+      "name": "HUBER SE",
+      "url": "https://www.huber-se.com/",
+      "normalizedDomain": "huber-se.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "Germany",
+        "whyCompetitor": "Leading German stainless-steel wastewater screening, sludge thickening, belt dewatering, and belt drying manufacturer.",
+        "sourceUrl": "https://www.huber-se.com/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.huber-se.com/",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "White clean primary background with clear brand blue accents, top mega nav (Products, Applications, Markets, Service, Company), and clean 3-tab quick jump at hero bottom.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/huber-home.json",
+            "sha256": "0691cf72161ff5de6d8a4643158dcd437882493c2d9314d26846d7b05119d431"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.huber-se.com/",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "Direct menu segmentation between Products, Applications, Markets, Service, and Press/News.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/huber-home.json",
+            "sha256": "0691cf72161ff5de6d8a4643158dcd437882493c2d9314d26846d7b05119d431"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.huber-se.com/",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "Process-based taxonomy covering screening, sludge thickening, dewatering, and thermal drying.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/huber-home.json",
+            "sha256": "0691cf72161ff5de6d8a4643158dcd437882493c2d9314d26846d7b05119d431"
+          }
+        }
+      ],
+      "homeSections": [
+        "Clean Hero & Action Bar",
+        "Clean Water Process Overview",
+        "Core Separation Equipment Categories",
+        "Municipal & Industrial Markets",
+        "Global Company & News"
+      ],
+      "navigation": [
+        "Products",
+        "Applications",
+        "Markets",
+        "Service",
+        "Company",
+        "Press/News",
+        "Contacts"
+      ],
+      "productTaxonomy": [
+        "Rotary Drum Screens",
+        "Sludge Thickeners",
+        "Sludge Dewatering",
+        "Belt Sludge Dryers"
+      ],
+      "adopt": [
+        "Clean pure-white background paired with authoritative process-blue hierarchy",
+        "Structured screening-to-drying process taxonomy"
+      ],
+      "reject": [
+        "German rental-plant portal",
+        "Third-party product names, installation counts, and certificates"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.huber-se.com/",
+          "observation": "Verified Germany wastewater & sludge separation peer via headless Playwright HTTP 200 inspection."
+        }
+      ]
+    },
+    {
+      "name": "ANDRITZ Separation",
+      "url": "https://www.andritz.com/separation-en",
+      "normalizedDomain": "andritz.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "Austria",
+        "whyCompetitor": "Global separation equipment manufacturer offering municipal and industrial thickening, belt presses, and sludge dryers.",
+        "sourceUrl": "https://www.andritz.com/separation-en"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.andritz.com/separation-en",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "Clear engineering problem-solving headline, 3 KPI pillars (Increase efficiency, Lower costs, Waste nothing), and technical updates showcase.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/andritz-home.json",
+            "sha256": "e1bbe1ac2e05c9143593e9235e5430ff2e9956f73979c2d50a7456e3edbbd175"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.andritz.com/separation-en",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "Top utility site directory & clean single-row menu plus prominent search.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/andritz-home.json",
+            "sha256": "e1bbe1ac2e05c9143593e9235e5430ff2e9956f73979c2d50a7456e3edbbd175"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.andritz.com/separation-en",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "Separation equipment grouped by dewatering, thickening, thermal drying, and filtration process objectives.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/andritz-home.json",
+            "sha256": "e1bbe1ac2e05c9143593e9235e5430ff2e9956f73979c2d50a7456e3edbbd175"
+          }
+        }
+      ],
+      "homeSections": [
+        "Separation Solution Hero",
+        "Three Value Pillars",
+        "Equipment & Solutions Grid",
+        "Innovation in Action",
+        "Technical Updates"
+      ],
+      "navigation": [
+        "Solutions",
+        "Equipment",
+        "Industries",
+        "Service",
+        "News",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Belt Filter Presses",
+        "Gravity Thickeners",
+        "Thermal Dryers",
+        "Chemical Dosing"
+      ],
+      "adopt": [
+        "Engineering efficiency & energy/sludge reduction value framing",
+        "Clear product-to-application bridge"
+      ],
+      "reject": [
+        "GDPR modal blocking first view",
+        "Dark hero scrims and third-party corporate news"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.andritz.com/separation-en",
+          "observation": "Verified Austria wastewater & sludge separation peer via headless Playwright HTTP 200 inspection."
+        }
+      ]
+    },
+    {
+      "name": "Parkson Corporation",
+      "url": "https://www.parkson.com/",
+      "normalizedDomain": "parkson.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "United States",
+        "whyCompetitor": "US manufacturer of inclined-plate lamella clarifiers, screening & headworks, biosolids thickening/dewatering, and dosing equipment.",
+        "sourceUrl": "https://www.parkson.com/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.parkson.com/",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "Dual segmentation distinguishing Municipal vs. Industrial wastewater plus explicit functional unit processes (Screening, Clarification, Biosolids, Filtration).",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/parkson-home.json",
+            "sha256": "f545bd9d84419a352c6b3fcfb3085242d3ad3f1004eb9e1831b9c8228a02e14e"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.parkson.com/",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "Focused 5-link top navigation (Products, Municipal, Industrial, Parts & Services, About Us) with persistent search.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/parkson-home.json",
+            "sha256": "f545bd9d84419a352c6b3fcfb3085242d3ad3f1004eb9e1831b9c8228a02e14e"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.parkson.com/",
+          "checkedAt": "2026-11-30T11:35:21Z",
+          "observation": "Highlights lamella inclined-plate clarifiers, drum screens, and biosolids separation systems.",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/parkson-home.json",
+            "sha256": "f545bd9d84419a352c6b3fcfb3085242d3ad3f1004eb9e1831b9c8228a02e14e"
+          }
+        }
+      ],
+      "homeSections": [
+        "Hero Application Focus",
+        "Unit Process Grid (Screening, Clarification, Biosolids, Filtration)",
+        "Municipal vs Industrial Pathways",
+        "Engineering Literature & News"
+      ],
+      "navigation": [
+        "Products",
+        "Municipal",
+        "Industrial",
+        "News",
+        "Contact Us"
+      ],
+      "productTaxonomy": [
+        "Screening & Headworks",
+        "Clarification (Lamella)",
+        "Biosolids Dewatering",
+        "Chemical Feed"
+      ],
+      "adopt": [
+        "Municipal + Industrial buyer path duality",
+        "Clear unit-process categorization directly matching Jindi lamella & scraper portfolio"
+      ],
+      "reject": [
+        "Proprietary US brand trademarks, e-commerce parts portal, and teal gradients"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.parkson.com/",
+          "observation": "Verified United States wastewater & sludge separation peer via headless Playwright HTTP 200 inspection."
+        }
+      ]
+    }
+  ]
+}

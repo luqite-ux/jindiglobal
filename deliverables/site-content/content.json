@@ -1,0 +1,183 @@
+{
+  "pages": {
+    "home": {
+      "order": [
+        "hero",
+        "navigation",
+        "heritage",
+        "faq",
+        "seo"
+      ],
+      "modules": {
+        "hero": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Three Decades · Wuxi, China"
+            },
+            "title": {
+              "en": "Municipal & Industrial Sludge Dewatering Equipment"
+            },
+            "subtitle": {
+              "en": "Presided over national belt filter press standards JB/T 10502 and JB/T 8102. Integrated fine screens, clarifiers, thickener-dewatering systems and closed-loop low-temperature dryers built in-house."
+            },
+            "primary_label": {
+              "en": "Browse 19 Equipment Series"
+            }
+          }
+        },
+        "navigation": {
+          "hidden": false,
+          "values": {
+            "cta_label": {
+              "en": "Request Quote"
+            },
+            "items": [
+              {
+                "id": "nav-home",
+                "label": {
+                  "en": "Home"
+                },
+                "href": "/"
+              },
+              {
+                "id": "nav-products",
+                "label": {
+                  "en": "Products"
+                },
+                "href": "/products"
+              },
+              {
+                "id": "nav-cases",
+                "label": {
+                  "en": "Cases"
+                },
+                "href": "/cases"
+              },
+              {
+                "id": "nav-quality",
+                "label": {
+                  "en": "Quality"
+                },
+                "href": "/quality"
+              },
+              {
+                "id": "nav-about",
+                "label": {
+                  "en": "About"
+                },
+                "href": "/about"
+              },
+              {
+                "id": "nav-news",
+                "label": {
+                  "en": "News"
+                },
+                "href": "/news"
+              },
+              {
+                "id": "nav-contact",
+                "label": {
+                  "en": "Contact"
+                },
+                "href": "/contact"
+              }
+            ]
+          }
+        },
+        "heritage": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Principals behind JB/T 10502 & JB/T 8102 national belt filter press standards"
+            },
+            "body": {
+              "en": "Jindi’s engineering team began specializing in municipal sewage and industrial sludge machinery in the 1990s before incorporating Wuxi Jindi Environmental Technic Co., Ltd. in 2011. Our principals presided over industry standards JB/T 10502 and JB/T 8102."
+            }
+          }
+        },
+        "faq": {
+          "hidden": false,
+          "values": {
+            "items": [
+              {
+                "id": "faq-moq",
+                "question": {
+                  "en": "What is the minimum order quantity?"
+                },
+                "answer": {
+                  "en": "MOQ is 1 unit. Custom OEM and ODM stainless fabrications are built to project drawings."
+                }
+              },
+              {
+                "id": "faq-lead",
+                "question": {
+                  "en": "What are typical lead times?"
+                },
+                "answer": {
+                  "en": "Standard delivery is 30–60 days, anchored on a 60 calendar day custom fabrication schedule for up to 20 sets per month."
+                }
+              },
+              {
+                "id": "faq-export",
+                "question": {
+                  "en": "Which regions do you export to?"
+                },
+                "answer": {
+                  "en": "Equipment is supplied across North America, Russia, the Middle East, Southeast Asia, and West Asia."
+                }
+              },
+              {
+                "id": "faq-fat",
+                "question": {
+                  "en": "Are third-party inspections supported before shipment?"
+                },
+                "answer": {
+                  "en": "Yes. Factory acceptance runs, client walkthroughs, and third-party inspection reports are supported prior to crating."
+                }
+              },
+              {
+                "id": "faq-sizing",
+                "question": {
+                  "en": "What data helps size a belt filter press or thickener?"
+                },
+                "answer": {
+                  "en": "Share sludge source, influent dry solids concentration (%), daily hydraulic flow (m³/h or m³/d), target cake moisture (%), and room height."
+                }
+              },
+              {
+                "id": "faq-std",
+                "question": {
+                  "en": "Which Chinese machinery standards govern your designs?"
+                },
+                "answer": {
+                  "en": "Jindi principals presided over drafting JB/T 10502 and JB/T 8102. Model DNY2000C passed 11 JB/T 8102-2008 tests under CNAS Report 2026FL017."
+                }
+              },
+              {
+                "id": "faq-mat",
+                "question": {
+                  "en": "Can standard units handle corrosive industrial wastewater?"
+                },
+                "answer": {
+                  "en": "Wetted frames, drums, and splash panels are selectable in SS304, SS316L, or Duplex 2205 steel, with UPVC/PVDF manifolds for dosing skids."
+                }
+              }
+            ]
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Sludge Dewatering & Wastewater Equipment | Jindi Environmental"
+            },
+            "description": {
+              "en": "Wuxi Jindi Environmental Technic Co., Ltd. engineers rotary drum screens, clarifiers, belt filter presses, thickener-presses, dosing units, and low-temperature belt dryers."
+            }
+          }
+        }
+      }
+    }
+  }
+}

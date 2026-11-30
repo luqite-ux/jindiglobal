@@ -1,0 +1,270 @@
+{
+  "base": "http://127.0.0.1:3125",
+  "checkedAt": "2026-11-30T12:27:24.874Z",
+  "desktop": {
+    "headerAndInitial": {
+      "overflowX": 0,
+      "headerHeight": 73,
+      "navItemCount": 8,
+      "navRowTopValues": [
+        18,
+        20
+      ],
+      "logoComplete": true,
+      "logoRect": {
+        "w": 44,
+        "h": 44
+      },
+      "bodyBg": "rgb(255, 255, 255)",
+      "heroCanvases": [
+        {
+          "width": 1440,
+          "height": 662,
+          "ariaHidden": "true"
+        },
+        {
+          "width": 1254,
+          "height": 520,
+          "ariaHidden": "true"
+        }
+      ],
+      "bottomRevealStatesBeforeScroll": [
+        {
+          "state": "waiting",
+          "opacity": "0",
+          "top": 7377
+        },
+        {
+          "state": "waiting",
+          "opacity": "0",
+          "top": 8113
+        },
+        {
+          "state": "waiting",
+          "opacity": "0",
+          "top": 8857
+        }
+      ]
+    },
+    "bannerOverlays": [],
+    "megaMenuCheck": {
+      "megaRect": {
+        "left": 260,
+        "right": 1180,
+        "width": 920,
+        "innerWidth": 1440
+      },
+      "afterEscape": {
+        "menuVisible": false,
+        "expanded": "false",
+        "activeAriaLabel": "Toggle product categories menu"
+      }
+    }
+  },
+  "mobile": {},
+  "banners": [
+    {
+      "slide": 1,
+      "viewport": "desktop",
+      "screenshot": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\desktop-banner-1.png",
+      "heroRect": {
+        "x": 0,
+        "y": 73,
+        "w": 1440,
+        "h": 663.390625
+      },
+      "copyBoxRel": {
+        "x": 0.0444,
+        "y": 0.2752,
+        "width": 0.3472,
+        "height": 0.4481
+      }
+    },
+    {
+      "slide": 2,
+      "viewport": "desktop",
+      "screenshot": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\desktop-banner-2.png",
+      "heroRect": {
+        "x": 0,
+        "y": 73,
+        "w": 1440,
+        "h": 663.390625
+      },
+      "copyBoxRel": {
+        "x": 0.6083,
+        "y": 0.1398,
+        "width": 0.3472,
+        "height": 0.4481
+      }
+    },
+    {
+      "slide": 3,
+      "viewport": "desktop",
+      "screenshot": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\desktop-banner-3.png",
+      "heroRect": {
+        "x": 0,
+        "y": 73,
+        "w": 1440,
+        "h": 663.390625
+      },
+      "copyBoxRel": {
+        "x": 0.0444,
+        "y": 0.2407,
+        "width": 0.3472,
+        "height": 0.517
+      }
+    },
+    {
+      "slide": 1,
+      "viewport": "mobile_390",
+      "screenshot": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\mobile-banner-1.png",
+      "heroRect": {
+        "x": 0,
+        "y": 73,
+        "w": 390,
+        "h": 627.390625
+      },
+      "copyBoxRel": {
+        "x": 0,
+        "y": 0.3825,
+        "width": 1,
+        "height": 0.6159
+      },
+      "imgBoxRel": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 0.3825
+      }
+    },
+    {
+      "slide": 2,
+      "viewport": "mobile_390",
+      "screenshot": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\mobile-banner-2.png",
+      "heroRect": {
+        "x": 0,
+        "y": 73,
+        "w": 390,
+        "h": 627.390625
+      },
+      "copyBoxRel": {
+        "x": 0,
+        "y": 0.3825,
+        "width": 1,
+        "height": 0.5744
+      },
+      "imgBoxRel": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 0.3825
+      }
+    },
+    {
+      "slide": 3,
+      "viewport": "mobile_390",
+      "screenshot": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\mobile-banner-3.png",
+      "heroRect": {
+        "x": 0,
+        "y": 73,
+        "w": 390,
+        "h": 627.390625
+      },
+      "copyBoxRel": {
+        "x": 0,
+        "y": 0.3825,
+        "width": 1,
+        "height": 0.6159
+      },
+      "imgBoxRel": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 0.3825
+      }
+    }
+  ],
+  "routes": {
+    "/products": {
+      "desktop": {
+        "overflowX": 0,
+        "zeroOpacityLis": 0,
+        "cjkCount": 0
+      },
+      "mobileOverflowX": 0
+    },
+    "/products/rds-rotary-drum-screen": {
+      "desktop": {
+        "overflowX": 0,
+        "zeroOpacityLis": 0,
+        "cjkCount": 0
+      },
+      "mobileOverflowX": 0
+    },
+    "/quality": {
+      "desktop": {
+        "overflowX": 0,
+        "zeroOpacityLis": 0,
+        "cjkCount": 0
+      },
+      "mobileOverflowX": 0
+    },
+    "/cases": {
+      "desktop": {
+        "overflowX": 0,
+        "zeroOpacityLis": 0,
+        "cjkCount": 0
+      },
+      "mobileOverflowX": 0
+    },
+    "/about": {
+      "desktop": {
+        "overflowX": 0,
+        "zeroOpacityLis": 0,
+        "cjkCount": 0
+      },
+      "mobileOverflowX": 0
+    },
+    "/news": {
+      "desktop": {
+        "overflowX": 0,
+        "zeroOpacityLis": 0,
+        "cjkCount": 0
+      }
+    },
+    "/contact": {
+      "desktop": {
+        "overflowX": 0,
+        "zeroOpacityLis": 0,
+        "cjkCount": 0
+      },
+      "mobileOverflowX": 0
+    }
+  },
+  "motion": {
+    "desktopAfterScroll": [
+      {
+        "state": "entered",
+        "opacity": "1"
+      },
+      {
+        "state": "entered",
+        "opacity": "1"
+      },
+      {
+        "state": "entered",
+        "opacity": "1"
+      }
+    ],
+    "noJsVisible": {
+      "h1": "Municipal & Industrial Sludge Dewatering Equipment Manufacturer",
+      "h1Opacity": "1",
+      "faqFallbackVisible": true
+    },
+    "reducedMotionVisible": {
+      "hiddenRevealsCount": 0,
+      "carouselAutoPausedUnderReducedMotion": true
+    }
+  },
+  "consoleErrors": []
+}

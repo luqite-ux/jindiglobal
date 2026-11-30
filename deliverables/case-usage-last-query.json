@@ -1,0 +1,87 @@
+{
+  "context": {
+    "projectId": "project-90c971cb-4352-4cbf-8118-f8d9af0d251d",
+    "runId": "run-6acc0f1f-c4d2-46ed-9cf9-a7aecbb42b90",
+    "purpose": "build"
+  },
+  "localRequestId": "query-d8dfd36e-5c30-44be-8fd6-bd1beb106b49",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "10",
+    "query": "water filtration treatment industrial machinery equipment"
+  },
+  "at": "2026-11-30T11:33:44.119Z",
+  "status": 200,
+  "response": {
+    "total": 1,
+    "limit": 10,
+    "items": [
+      {
+        "slug": "evapco-industrial-cooling",
+        "company": "EVAPCO",
+        "companyEn": "EVAPCO, Inc.",
+        "website": "https://www.evapco.com/",
+        "region": "美国",
+        "industry": "机械设备与工业自动化",
+        "subIndustry": "工业制冷与冷却塔设备",
+        "products": [
+          "工业冷却塔",
+          "闭式冷却设备",
+          "蒸发式冷凝器",
+          "工业过程冷却系统",
+          "水处理系统"
+        ],
+        "summary": "工业冷却与传热设备制造商官网，覆盖蒸发式冷却、工业过程冷却、水处理、产品资料和项目案例，适合复杂工程采购与方案研究。",
+        "overallScore": 84,
+        "designScore": 87,
+        "strengths": [
+          "产品体系覆盖冷却、传热和水处理多个工程环节",
+          "工业过程冷却专题页明确连接行业需求与解决方案",
+          "案例库和资源中心为采购研究提供进一步证据",
+          "全球产品与应用结构适合多区域工程项目"
+        ],
+        "opportunities": [
+          "建立按负荷、气候和水资源条件的选型流程",
+          "强化案例的工况、选型理由和结果数据"
+        ],
+        "recommendations": [
+          "为冷却塔建立更集中一致的产品比较页",
+          "将案例、技术资料和询价输入绑定到具体产品系列"
+        ]
+      }
+    ],
+    "meta": {
+      "searchVersion": "fuzzy-v2",
+      "normalizedIndustry": null,
+      "normalizedRegion": null,
+      "normalizedSort": "relevance",
+      "concepts": [
+        "water",
+        "filtration",
+        "treatment"
+      ],
+      "rawTerms": [
+        "water",
+        "filtration",
+        "treatment"
+      ],
+      "ignoredGenericTerms": true,
+      "matchDetails": [
+        {
+          "slug": "evapco-industrial-cooling",
+          "matchedConcepts": [
+            "water",
+            "treatment"
+          ]
+        }
+      ],
+      "experimental": true,
+      "requestId": "query-d8dfd36e-5c30-44be-8fd6-bd1beb106b49",
+      "traceStatus": "recorded",
+      "responseHash": "bc0c870b569df2057627fdfa7670ca96d712b97a22bd37d7670dfef2c9a2c474",
+      "contextStatus": "linked",
+      "transport": "mcp"
+    }
+  }
+}

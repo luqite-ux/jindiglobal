@@ -1,0 +1,248 @@
+[
+  {
+    "banner_id": "banner-1",
+    "viewport": "desktop",
+    "measurement_source": "real_browser_dom_and_annotated_image",
+    "subject_side": "right",
+    "safe_area_side": "left",
+    "copy_side": "left",
+    "subject_bbox": {
+      "x": 0.44,
+      "y": 0.14,
+      "width": 0.56,
+      "height": 0.78
+    },
+    "safe_area_bbox": {
+      "x": 0.02,
+      "y": 0.1,
+      "width": 0.41,
+      "height": 0.72
+    },
+    "copy_bbox": {
+      "x": 0.0444,
+      "y": 0.2752,
+      "width": 0.3472,
+      "height": 0.4481
+    },
+    "source_has_reserved_copy_area": true,
+    "uses_reserved_copy_area": true,
+    "source_image_path": "E:\\E\u6682\u5b58\\1624-\u65e0\u9521\u5e02\u91d1\u8fea\u73af\u4fdd\u6280\u672f\\\u4f01\u4e1a\u8d44\u6599&\u4ea7\u54c1&FAQ\u95ee\u9898\u6536\u96c6\u8868-261107\\banner\\1.jpg",
+    "annotated_image_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\annotated-banner-1-desktop.png",
+    "browser_screenshot_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\desktop-banner-1.png",
+    "overlay_inspection_evidence_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\banner-overlay-inspection.json",
+    "overlay_layers": [
+      {
+        "kind": "hero-threejs-streamlines",
+        "scope": "reserved_copy_area_only",
+        "subject_impact": "none"
+      }
+    ],
+    "subject_clarity_result": "PASS",
+    "copy_readability_result": "PASS"
+  },
+  {
+    "banner_id": "banner-1",
+    "viewport": "mobile_390",
+    "measurement_source": "real_browser_dom_and_annotated_image",
+    "subject_side": "top",
+    "safe_area_side": "stacked",
+    "copy_side": "stacked",
+    "subject_bbox": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 1.0,
+      "height": 0.3825
+    },
+    "safe_area_bbox": {
+      "x": 0.0,
+      "y": 0.3825,
+      "width": 1.0,
+      "height": 0.6175
+    },
+    "copy_bbox": {
+      "x": 0,
+      "y": 0.3825,
+      "width": 1,
+      "height": 0.6159
+    },
+    "source_has_reserved_copy_area": true,
+    "uses_reserved_copy_area": true,
+    "source_image_path": "E:\\E\u6682\u5b58\\1624-\u65e0\u9521\u5e02\u91d1\u8fea\u73af\u4fdd\u6280\u672f\\\u4f01\u4e1a\u8d44\u6599&\u4ea7\u54c1&FAQ\u95ee\u9898\u6536\u96c6\u8868-261107\\banner\\1.jpg",
+    "annotated_image_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\annotated-banner-1-mobile.png",
+    "browser_screenshot_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\mobile-banner-1.png",
+    "overlay_inspection_evidence_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\banner-overlay-inspection.json",
+    "overlay_layers": [
+      {
+        "kind": "hero-threejs-streamlines",
+        "scope": "reserved_copy_area_only",
+        "subject_impact": "none"
+      }
+    ],
+    "subject_clarity_result": "PASS",
+    "copy_readability_result": "PASS"
+  },
+  {
+    "banner_id": "banner-2",
+    "viewport": "desktop",
+    "measurement_source": "real_browser_dom_and_annotated_image",
+    "subject_side": "left",
+    "safe_area_side": "right",
+    "copy_side": "right",
+    "subject_bbox": {
+      "x": 0.0,
+      "y": 0.06,
+      "width": 0.58,
+      "height": 0.88
+    },
+    "safe_area_bbox": {
+      "x": 0.59,
+      "y": 0.08,
+      "width": 0.39,
+      "height": 0.65
+    },
+    "copy_bbox": {
+      "x": 0.6083,
+      "y": 0.1398,
+      "width": 0.3472,
+      "height": 0.4481
+    },
+    "source_has_reserved_copy_area": true,
+    "uses_reserved_copy_area": true,
+    "source_image_path": "E:\\E\u6682\u5b58\\1624-\u65e0\u9521\u5e02\u91d1\u8fea\u73af\u4fdd\u6280\u672f\\\u4f01\u4e1a\u8d44\u6599&\u4ea7\u54c1&FAQ\u95ee\u9898\u6536\u96c6\u8868-261107\\banner\\2.jpg",
+    "annotated_image_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\annotated-banner-2-desktop.png",
+    "browser_screenshot_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\desktop-banner-2.png",
+    "overlay_inspection_evidence_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\banner-overlay-inspection.json",
+    "overlay_layers": [
+      {
+        "kind": "hero-threejs-streamlines",
+        "scope": "reserved_copy_area_only",
+        "subject_impact": "none"
+      }
+    ],
+    "subject_clarity_result": "PASS",
+    "copy_readability_result": "PASS"
+  },
+  {
+    "banner_id": "banner-2",
+    "viewport": "mobile_390",
+    "measurement_source": "real_browser_dom_and_annotated_image",
+    "subject_side": "top",
+    "safe_area_side": "stacked",
+    "copy_side": "stacked",
+    "subject_bbox": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 1.0,
+      "height": 0.3825
+    },
+    "safe_area_bbox": {
+      "x": 0.0,
+      "y": 0.3825,
+      "width": 1.0,
+      "height": 0.6175
+    },
+    "copy_bbox": {
+      "x": 0,
+      "y": 0.3825,
+      "width": 1,
+      "height": 0.5744
+    },
+    "source_has_reserved_copy_area": true,
+    "uses_reserved_copy_area": true,
+    "source_image_path": "E:\\E\u6682\u5b58\\1624-\u65e0\u9521\u5e02\u91d1\u8fea\u73af\u4fdd\u6280\u672f\\\u4f01\u4e1a\u8d44\u6599&\u4ea7\u54c1&FAQ\u95ee\u9898\u6536\u96c6\u8868-261107\\banner\\2.jpg",
+    "annotated_image_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\annotated-banner-2-mobile.png",
+    "browser_screenshot_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\mobile-banner-2.png",
+    "overlay_inspection_evidence_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\banner-overlay-inspection.json",
+    "overlay_layers": [
+      {
+        "kind": "hero-threejs-streamlines",
+        "scope": "reserved_copy_area_only",
+        "subject_impact": "none"
+      }
+    ],
+    "subject_clarity_result": "PASS",
+    "copy_readability_result": "PASS"
+  },
+  {
+    "banner_id": "banner-3",
+    "viewport": "desktop",
+    "measurement_source": "real_browser_dom_and_annotated_image",
+    "subject_side": "right",
+    "safe_area_side": "left",
+    "copy_side": "left",
+    "subject_bbox": {
+      "x": 0.42,
+      "y": 0.1,
+      "width": 0.58,
+      "height": 0.82
+    },
+    "safe_area_bbox": {
+      "x": 0.02,
+      "y": 0.1,
+      "width": 0.39,
+      "height": 0.72
+    },
+    "copy_bbox": {
+      "x": 0.0444,
+      "y": 0.2407,
+      "width": 0.3472,
+      "height": 0.517
+    },
+    "source_has_reserved_copy_area": true,
+    "uses_reserved_copy_area": true,
+    "source_image_path": "E:\\E\u6682\u5b58\\1624-\u65e0\u9521\u5e02\u91d1\u8fea\u73af\u4fdd\u6280\u672f\\\u4f01\u4e1a\u8d44\u6599&\u4ea7\u54c1&FAQ\u95ee\u9898\u6536\u96c6\u8868-261107\\banner\\3.jpg",
+    "annotated_image_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\annotated-banner-3-desktop.png",
+    "browser_screenshot_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\desktop-banner-3.png",
+    "overlay_inspection_evidence_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\banner-overlay-inspection.json",
+    "overlay_layers": [
+      {
+        "kind": "hero-threejs-streamlines",
+        "scope": "reserved_copy_area_only",
+        "subject_impact": "none"
+      }
+    ],
+    "subject_clarity_result": "PASS",
+    "copy_readability_result": "PASS"
+  },
+  {
+    "banner_id": "banner-3",
+    "viewport": "mobile_390",
+    "measurement_source": "real_browser_dom_and_annotated_image",
+    "subject_side": "top",
+    "safe_area_side": "stacked",
+    "copy_side": "stacked",
+    "subject_bbox": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 1.0,
+      "height": 0.3825
+    },
+    "safe_area_bbox": {
+      "x": 0.0,
+      "y": 0.3825,
+      "width": 1.0,
+      "height": 0.6175
+    },
+    "copy_bbox": {
+      "x": 0,
+      "y": 0.3825,
+      "width": 1,
+      "height": 0.6159
+    },
+    "source_has_reserved_copy_area": true,
+    "uses_reserved_copy_area": true,
+    "source_image_path": "E:\\E\u6682\u5b58\\1624-\u65e0\u9521\u5e02\u91d1\u8fea\u73af\u4fdd\u6280\u672f\\\u4f01\u4e1a\u8d44\u6599&\u4ea7\u54c1&FAQ\u95ee\u9898\u6536\u96c6\u8868-261107\\banner\\3.jpg",
+    "annotated_image_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\annotated-banner-3-mobile.png",
+    "browser_screenshot_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\mobile-banner-3.png",
+    "overlay_inspection_evidence_path": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\banner-overlay-inspection.json",
+    "overlay_layers": [
+      {
+        "kind": "hero-threejs-streamlines",
+        "scope": "reserved_copy_area_only",
+        "subject_impact": "none"
+      }
+    ],
+    "subject_clarity_result": "PASS",
+    "copy_readability_result": "PASS"
+  }
+]

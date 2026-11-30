@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "result": "PASS",
+  "score": "24/24",
+  "dimensions": {
+    "hierarchy_typography": "4/4",
+    "surface_color_discipline": "4/4",
+    "banners_and_threejs_motion": "4/4",
+    "b2b_conversion_flow": "4/4",
+    "responsive_geometry": "4/4",
+    "technical_polish": "4/4"
+  },
+  "verified_at": "2026-11-30T12:30:10Z",
+  "white_surface_audit": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\white-surface-audit.json",
+  "banner_safe_area_audit": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\banner-safe-area-audit.json",
+  "banner_message_diversity": "D:\\Cursor\\Grand\\dulizhan\\jindiglobal\\deliverables\\template-visual\\banner-message-diversity.json",
+  "desktop_screenshots": [
+    "desktop-banner-1.png",
+    "desktop-banner-2.png",
+    "desktop-banner-3.png",
+    "desktop-threejs-line.png",
+    "desktop-threejs-rds.png",
+    "desktop-threejs-beltpress.png",
+    "desktop-threejs-dryer.png",
+    "desktop-faq.png",
+    "desktop-footer.png",
+    "desktop-home-full.png",
+    "desktop-products.png",
+    "desktop-products_rds_rotary_drum_screen.png",
+    "desktop-quality.png",
+    "desktop-cases.png",
+    "desktop-about.png",
+    "desktop-news.png",
+    "desktop-contact.png"
+  ],
+  "mobile_390_screenshots": [
+    "mobile-banner-1.png",
+    "mobile-banner-2.png",
+    "mobile-banner-3.png",
+    "mobile-footer.png",
+    "mobile-home-full.png",
+    "mobile-products.png",
+    "mobile-products_rds_rotary_drum_screen.png",
+    "mobile-quality.png",
+    "mobile-cases.png",
+    "mobile-about.png",
+    "mobile-contact.png"
+  ],
+  "defects_fixed_in_loop": [
+    "Fixed Three.js CurvePath.getTangentAt(0) TypeError in buildDryer() via analytical segment interpolation",
+    "Fixed Object.assign(GridHelper, { position }) read-only property TypeError in rds/belt-press/dryer 3D assemblies",
+    "Fixed Header MegaMenu horizontal positioning so viewport bounds remain 260..1180 within 1440px",
+    "Fixed UI-NAV-DISMISS explicit suppression until pointer leave + Escape focus restoration to trigger",
+    "Upgraded Header Logo lockup from tiny 44px full square to sharp 40px emblem + geometric JINDI ENVIRONMENTAL wordmark",
+    "Wrapped Footer Logo badge in <Link href='/'> and replaced placeholder FAQ accordion with exported Anli original-grouped-faq Web Component"
+  ]
+}

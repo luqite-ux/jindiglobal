@@ -1,0 +1,53 @@
+{
+  "context": {
+    "projectId": "project-90c971cb-4352-4cbf-8118-f8d9af0d251d",
+    "runId": "run-6acc0f1f-c4d2-46ed-9cf9-a7aecbb42b90",
+    "purpose": "build"
+  },
+  "localRequestId": "query-c484609c-95da-4662-a165-29334a2c3010",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "10",
+    "query": "sludge dewatering belt filter press wastewater treatment equipment"
+  },
+  "at": "2026-11-30T11:33:03.905Z",
+  "status": 200,
+  "response": {
+    "total": 0,
+    "limit": 10,
+    "items": [],
+    "meta": {
+      "searchVersion": "fuzzy-v2",
+      "normalizedIndustry": null,
+      "normalizedRegion": null,
+      "normalizedSort": "relevance",
+      "concepts": [
+        "sludge",
+        "dewatering",
+        "belt",
+        "filter",
+        "press",
+        "wastewater",
+        "treatment"
+      ],
+      "rawTerms": [
+        "sludge",
+        "dewatering",
+        "belt",
+        "filter",
+        "press",
+        "wastewater",
+        "treatment"
+      ],
+      "ignoredGenericTerms": true,
+      "matchDetails": [],
+      "experimental": true,
+      "requestId": "query-c484609c-95da-4662-a165-29334a2c3010",
+      "traceStatus": "recorded",
+      "responseHash": "792f9bcdbc1228f78e22d7adcc9f7ff273f4c50299c43c9b49cb9300194afcf7",
+      "contextStatus": "linked",
+      "transport": "mcp"
+    }
+  }
+}

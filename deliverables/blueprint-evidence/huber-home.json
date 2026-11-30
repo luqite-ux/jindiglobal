@@ -1,0 +1,91 @@
+{
+  "id": "huber",
+  "name": "HUBER SE",
+  "country": "Germany",
+  "url": "https://www.huber.de/en/",
+  "httpStatus": 200,
+  "finalUrl": "https://www.huber-se.com/",
+  "ok": true,
+  "shot": "D:\\Cursor\\Grand\\huanqiu-admin\\.delivery-state\\jindiglobal\\peer-captures\\huber-desktop.png",
+  "title": "HUBER Technology Home | HUBER Technology",
+  "h1": "Welcome to the world of clean water",
+  "h2s": [
+    "Waste Water - Process Water - Potable Water - Sludge - Grit - Energy",
+    "HUBER Solutions - for Local and Global Challenges"
+  ],
+  "navLinks": [
+    {
+      "text": "Press/News",
+      "href": "/press/news/"
+    },
+    {
+      "text": "Events",
+      "href": "/events/"
+    },
+    {
+      "text": "Newsletter",
+      "href": "/press/news/newsletter-archive/"
+    },
+    {
+      "text": "Plants for rent",
+      "href": "/applications-and-solutions/detail/huber-plant-technology-for-rental/"
+    },
+    {
+      "text": "EN",
+      "href": "javascript:void(0)"
+    },
+    {
+      "text": "PRODUCTS",
+      "href": "/products/"
+    },
+    {
+      "text": "Manhole Covers",
+      "href": "/products/stainless-steel-equipment/manhole-equipment/manhole-covers/"
+    },
+    {
+      "text": "Safety Climbing Systems",
+      "href": "/products/stainless-steel-equipment/manhole-equipment/safety-climbing-systems/"
+    },
+    {
+      "text": "Entrance Aids",
+      "href": "/products/stainless-steel-equipment/manhole-equipment/entrance-aids/"
+    },
+    {
+      "text": "Ventilation Stacks",
+      "href": "/products/detail/venting-chimney-bka-1/"
+    },
+    {
+      "text": "Finished Manholes",
+      "href": "/products/detail/prefabricated-manhole-fgs-1/"
+    },
+    {
+      "text": "Stainless Steel Doors",
+      "href": "/products/stainless-steel-equipment/technical-doors-windows/stainless-steel-doors/"
+    },
+    {
+      "text": "Safety Doors",
+      "href": "/products/stainless-steel-equipment/technical-doors-windows/safety-doors/"
+    },
+    {
+      "text": "Chlorine Room Doors",
+      "href": "/products/detail/single-double-chlorine-room-door-tt5/"
+    },
+    {
+      "text": "Flood-proof Doors",
+      "href": "/products/stainless-steel-equipment/technical-doors-windows/flood-proof-door/"
+    },
+    {
+      "text": "Pressure-tight Doors",
+      "href": "/products/stainless-steel-equipment/technical-doors-windows/pressure-tight-doors/"
+    },
+    {
+      "text": "Access and Inspection Covers",
+      "href": "/products/stainless-steel-equipment/technical-doors-windows/access-inspection-cover/"
+    },
+    {
+      "text": "Louvres",
+      "href": "/products/stainless-steel-equipment/technical-doors-windows/louvres/"
+    }
+  ],
+  "sections": 0
+}

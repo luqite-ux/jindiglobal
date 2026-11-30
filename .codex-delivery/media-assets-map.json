@@ -1,0 +1,668 @@
+{
+  "brand/jindi-logo-en": {
+    "id": "81162abb-3c24-4f96-8e4e-f8ce316546e3",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/brand/9da554d97d905891c23a98f7.png",
+    "alt": "Wuxi Jindi Environmental Technic English corporate logo",
+    "objectKey": "tenants/jindiglobal/brand/9da554d97d905891c23a98f7.png"
+  },
+  "brand/jindi-favicon-mark": {
+    "id": "975a4263-8690-4135-8ade-1d1bd9701329",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/brand/a47d8e856e5b6cf101f7de91.png",
+    "alt": "Wuxi Jindi Environmental Technic circular brand mark",
+    "objectKey": "tenants/jindiglobal/brand/a47d8e856e5b6cf101f7de91.png"
+  },
+  "banners/banner-1.jpg": {
+    "id": "ee34255a-0859-4604-b656-2d48eb58b272",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/banners/a22b1f9d4e142baf2f330cb8.jpg",
+    "alt": "Wuxi Jindi stainless steel rotary drum screen and separation line in manufacturing hall",
+    "objectKey": "tenants/jindiglobal/banners/a22b1f9d4e142baf2f330cb8.jpg"
+  },
+  "banners/banner-3.jpg": {
+    "id": "22801d16-3428-4dde-beb0-c4a63d0d599b",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/banners/4b0dc3f9c1615d17c7a11695.jpg",
+    "alt": "Wuxi Jindi heavy-duty sludge thickening and belt filter press workshop assembly",
+    "objectKey": "tenants/jindiglobal/banners/4b0dc3f9c1615d17c7a11695.jpg"
+  },
+  "certs/cert-iso45001": {
+    "id": "6354f7c2-571b-47de-9fd1-12a6bd5f5a4a",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/certs/2a3a20892eae41f6b2245196.jpg",
+    "alt": "ISO 45001:2018 Occupational Health and Safety Management System Certificate 79626S00252R101 for Wuxi Jindi Environmental Technic Co., Ltd.",
+    "objectKey": "tenants/jindiglobal/certs/2a3a20892eae41f6b2245196.jpg"
+  },
+  "banners/banner-2.jpg": {
+    "id": "b7428011-f588-4a6f-9dee-a47e234da573",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/banners/b1cab42a96bc8d784274d251.jpg",
+    "alt": "Wuxi Jindi industrial sludge dewatering press unit prior to export shipment",
+    "objectKey": "tenants/jindiglobal/banners/b1cab42a96bc8d784274d251.jpg"
+  },
+  "certs/cert-iso9001": {
+    "id": "d75d0876-126d-410e-a8be-4a995adc88bc",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/certs/70aea196c890b2a8da6edcd7.jpg",
+    "alt": "ISO 9001:2015 Quality Management System Certificate 79626Q00477R101 for Wuxi Jindi Environmental Technic Co., Ltd.",
+    "objectKey": "tenants/jindiglobal/certs/70aea196c890b2a8da6edcd7.jpg"
+  },
+  "certs/cert-cnas-p2": {
+    "id": "88c0a59b-bc81-4164-b034-7b2b34766cfc",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/certs/33158cbce6740588eba974b9.jpg",
+    "alt": "CNAS L1598 inspection report 2026FL017 page 2 test item summary for DNY2000C under JB/T 8102-2008",
+    "objectKey": "tenants/jindiglobal/certs/33158cbce6740588eba974b9.jpg"
+  },
+  "certs/cert-iso14001": {
+    "id": "a96a1fac-c883-4dbe-b3ad-5c24790394bd",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/certs/0b7d890f53dbb509f4dbf970.jpg",
+    "alt": "ISO 14001:2015 Environmental Management System Certificate 79626E00259R101 for Wuxi Jindi Environmental Technic Co., Ltd.",
+    "objectKey": "tenants/jindiglobal/certs/0b7d890f53dbb509f4dbf970.jpg"
+  },
+  "scenes/上海环博会.jpg": {
+    "id": "c9428234-1d67-4d3b-ab05-c6756a89b82b",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/05e98d6384ee769d107e0e83.jpg",
+    "alt": "Wuxi Jindi exhibition team at IE Expo China booth W4-D17",
+    "objectKey": "tenants/jindiglobal/scenes/05e98d6384ee769d107e0e83.jpg"
+  },
+  "scenes/厂区门头.jpg": {
+    "id": "c376c0c3-0e52-4d17-9315-4bd4af847709",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/24cfbeaeb303fb4ec46c7a75.jpg",
+    "alt": "Main entrance gate signage of Wuxi Jindi Environmental Technic Co., Ltd. in Wuxi, China",
+    "objectKey": "tenants/jindiglobal/scenes/24cfbeaeb303fb4ec46c7a75.jpg"
+  },
+  "certs/cert-cnas-p1": {
+    "id": "ecf55abf-1762-4b13-b1af-3dabd03af9f9",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/certs/013c2fe8f82587cc50c844c1.jpg",
+    "alt": "CNAS L1598 and CMA third-party inspection report 2026FL017 cover page for DNY2000C belt filter press with thickener",
+    "objectKey": "tenants/jindiglobal/certs/013c2fe8f82587cc50c844c1.jpg"
+  },
+  "scenes/客户工厂检验2.jpg": {
+    "id": "812055e9-6c7e-4115-a72c-5b984df35d8d",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/8aa61c7ade99e5305fe36b84.jpg",
+    "alt": "Customer factory acceptance walkaround beside stainless steel drum and belt filter press equipment",
+    "objectKey": "tenants/jindiglobal/scenes/8aa61c7ade99e5305fe36b84.jpg"
+  },
+  "scenes/客户工厂检验3.jpg": {
+    "id": "6db55c97-975a-4f05-a0c3-3a6aa688b42b",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/1f67a8cc6e2c407bfe6a418d.jpg",
+    "alt": "Jindi commissioning engineers checking electrical controls and pneumatic piping before shipment",
+    "objectKey": "tenants/jindiglobal/scenes/1f67a8cc6e2c407bfe6a418d.jpg"
+  },
+  "scenes/工厂.JPG": {
+    "id": "ce6dd5de-e306-42db-af89-99463b5b90c5",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/8d403dfd9c9ebceb7e9259e0.jpg",
+    "alt": "Wuxi Jindi manufacturing complex exterior offices and fabrication bay at No. 229 Xida Road",
+    "objectKey": "tenants/jindiglobal/scenes/8d403dfd9c9ebceb7e9259e0.jpg"
+  },
+  "scenes/客户现场考察.jpg": {
+    "id": "37a33e75-2926-486d-9c1c-fa1a22b8c48d",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/ba1e1b6ac301357e5f745035.jpg",
+    "alt": "International client delegation with Jindi engineering staff on thickened belt filter press inspection platform",
+    "objectKey": "tenants/jindiglobal/scenes/ba1e1b6ac301357e5f745035.jpg"
+  },
+  "scenes/环保展1.jpg": {
+    "id": "1ddca118-6cbd-47c0-bafd-ced2b02f38e7",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/17f933713371cda898c55a30.jpg",
+    "alt": "Environmental trade show technical consultation at Wuxi Jindi booth W4-D17",
+    "objectKey": "tenants/jindiglobal/scenes/17f933713371cda898c55a30.jpg"
+  },
+  "scenes/客户工厂检验1.jpg": {
+    "id": "9fdfc298-c3e0-4889-9f43-d39165184c6a",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/5e4bbef35d965bda8b2aafaf.jpg",
+    "alt": "Overseas visitors and Jindi engineers inspecting dual stainless steel screw conveyor troughs in the workshop",
+    "objectKey": "tenants/jindiglobal/scenes/5e4bbef35d965bda8b2aafaf.jpg"
+  },
+  "scenes/环保展2.jpg": {
+    "id": "14736fe8-191b-4ea5-9859-73d1e80e8ea8",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/dcd236ac17d968a0e5af7994.jpg",
+    "alt": "Domestic and international visitors discussing sludge dewatering equipment at booth W4-D17",
+    "objectKey": "tenants/jindiglobal/scenes/dcd236ac17d968a0e5af7994.jpg"
+  },
+  "scenes/环保展3.jpg": {
+    "id": "5767befc-8ac0-413c-ad39-c76c9f7ff9fd",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/5d55caa5e6ad641c799c095b.jpg",
+    "alt": "Wuxi Jindi booth W4-D17 facade displaying three-stage sludge dewatering and drying process flows",
+    "objectKey": "tenants/jindiglobal/scenes/5d55caa5e6ad641c799c095b.jpg"
+  },
+  "scenes/环保展4.JPG": {
+    "id": "c22cb419-2c0e-4830-8430-3ad6bffb3b3f",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/95c83a1ef51421e000e79f3d.jpg",
+    "alt": "Engineers inspecting live stainless steel rotary drum screen demonstration unit at exhibition booth",
+    "objectKey": "tenants/jindiglobal/scenes/95c83a1ef51421e000e79f3d.jpg"
+  },
+  "scenes/车间内部.JPG": {
+    "id": "71f8a73b-2a5e-48bb-b97b-8579ffe8fafe",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/scenes/07e96227da0eb386f0fe08fa.jpg",
+    "alt": "Jindi heavy-machinery assembly bay with 10-ton overhead crane and export crates",
+    "objectKey": "tenants/jindiglobal/scenes/07e96227da0eb386f0fe08fa.jpg"
+  },
+  "products/1-转鼓细格栅/内进流转鼓格栅IRDS/IRDS-4.JPG": {
+    "id": "647bd76c-c28c-4556-94f4-7d31f85d919b",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/87e46971fb94b68a6886a013.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (IRDS-4.JPG)",
+    "objectKey": "tenants/jindiglobal/products/87e46971fb94b68a6886a013.jpg"
+  },
+  "products/1-转鼓细格栅/内进流转鼓格栅IRDS/IRDS-2.JPG": {
+    "id": "ac052ff6-fa74-4ba6-8796-1f7c4bff881c",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/050de0e8a1682e821cce0545.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (IRDS-2.JPG)",
+    "objectKey": "tenants/jindiglobal/products/050de0e8a1682e821cce0545.jpg"
+  },
+  "products/1-转鼓细格栅/内进流转鼓格栅IRDS/IRDS-3.JPG": {
+    "id": "6f2c32f7-91be-454d-8e7f-c3b488ab4597",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/8da879fc80d24ce52b7d1074.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (IRDS-3.JPG)",
+    "objectKey": "tenants/jindiglobal/products/8da879fc80d24ce52b7d1074.jpg"
+  },
+  "products/1-转鼓细格栅/内进流转鼓格栅IRDS/IRDS-1.jpg": {
+    "id": "bd03e7d4-7e49-40e9-822c-900c14370633",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/ae4560421a753d6f1824cdd3.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (IRDS-1)",
+    "objectKey": "tenants/jindiglobal/products/ae4560421a753d6f1824cdd3.jpg"
+  },
+  "products/1-转鼓细格栅/内进流转鼓格栅IRDS/IRDS-5.JPG": {
+    "id": "cba6973b-75bc-465b-889a-082c0d0d24af",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/4ee6190f4dc703906aa9c4a4.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (IRDS-5.JPG)",
+    "objectKey": "tenants/jindiglobal/products/4ee6190f4dc703906aa9c4a4.jpg"
+  },
+  "products/1-转鼓细格栅/外进流转鼓格栅RDS/RDS-6.jpg": {
+    "id": "cf3c1bc0-323c-4f6f-8bde-5f8b896c9adc",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/a44915911e2d5c38a81f6985.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (RDS-6)",
+    "objectKey": "tenants/jindiglobal/products/a44915911e2d5c38a81f6985.jpg"
+  },
+  "products/1-转鼓细格栅/外进流转鼓格栅RDS/RDSA-1.jpg": {
+    "id": "334f9550-7a43-40fa-a734-26cc152b6e86",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/587097732074ea412a3a9cbf.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (RDSA-1)",
+    "objectKey": "tenants/jindiglobal/products/587097732074ea412a3a9cbf.jpg"
+  },
+  "products/2-沉淀池排泥设备/周边传动刮泥机BZG-1.jpg": {
+    "id": "ae213068-3839-4035-80b7-39b1111b6a51",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/8d5f45f3a9fb91170dffa458.jpg",
+    "alt": "Wuxi Jindi BZG industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/8d5f45f3a9fb91170dffa458.jpg"
+  },
+  "products/1-转鼓细格栅/外进流转鼓格栅RDS/RDSA-3.jpg": {
+    "id": "05f2b2ae-f22e-4662-9d02-80aa3d8adea4",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/e0fcf1a5141d3ee9f6acd489.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (RDSA-3)",
+    "objectKey": "tenants/jindiglobal/products/e0fcf1a5141d3ee9f6acd489.jpg"
+  },
+  "products/2-沉淀池排泥设备/周边传动刮泥机BZG-2.jpg": {
+    "id": "d520915b-37a7-4510-8936-43a472c5f5f2",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/1f91e8e98a38baa7729f8d8b.jpg",
+    "alt": "Wuxi Jindi BZG industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/1f91e8e98a38baa7729f8d8b.jpg"
+  },
+  "products/1-转鼓细格栅/外进流转鼓格栅RDS/RDSA-5.jpg": {
+    "id": "853dff73-b57f-4906-91b6-9e03fbcb39c6",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/582ddd51b0554321a68c5be1.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (RDSA-5)",
+    "objectKey": "tenants/jindiglobal/products/582ddd51b0554321a68c5be1.jpg"
+  },
+  "products/2-沉淀池排泥设备/垂架式中心传动刮泥机ZCG-1.jpg": {
+    "id": "c733f8bb-bfc3-45d9-a8b5-ab9ff5a2b2a6",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/c79aa97d8cdba5b6e0387eed.jpg",
+    "alt": "Wuxi Jindi ZCG industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/c79aa97d8cdba5b6e0387eed.jpg"
+  },
+  "products/2-沉淀池排泥设备/悬挂式中心传动刮泥机ZXG-1.jpg": {
+    "id": "33af14eb-65f2-47eb-9ed1-7eae0de15a25",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/b885155a0a506514ae4de1e5.jpg",
+    "alt": "Wuxi Jindi ZXG industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/b885155a0a506514ae4de1e5.jpg"
+  },
+  "products/1-转鼓细格栅/外进流转鼓格栅RDS/RDS-4.jpg": {
+    "id": "a71d8bd8-3102-4e69-abf5-74bff73de839",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/feb58c3a5102630081f7cf04.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (RDS-4)",
+    "objectKey": "tenants/jindiglobal/products/feb58c3a5102630081f7cf04.jpg"
+  },
+  "products/2-沉淀池排泥设备/悬挂式中心传动刮泥机ZXG-2.jpg": {
+    "id": "333ae20d-1a95-4016-bfdd-91f8182b9d8f",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/3b407e695440684b7a338443.jpg",
+    "alt": "Wuxi Jindi ZXG industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/3b407e695440684b7a338443.jpg"
+  },
+  "products/3-沉淀池设备/斜板沉淀池GXBC-1.jpeg": {
+    "id": "f9fbac31-4a2a-447e-8366-5f393a3a4fb4",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/665ade01f54d1f856279ed81.jpg",
+    "alt": "Wuxi Jindi GXBC industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/665ade01f54d1f856279ed81.jpg"
+  },
+  "products/2-沉淀池排泥设备/垂架式中心传动刮泥机ZCG-2.jpg": {
+    "id": "d844f26f-9f30-4bc6-91cc-74456bb8786f",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/e1af75b301241a745eda025b.jpg",
+    "alt": "Wuxi Jindi ZCG industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/e1af75b301241a745eda025b.jpg"
+  },
+  "products/3-沉淀池设备/斜板沉淀池GXBC-2.jpg": {
+    "id": "876a3ade-b005-457f-b44b-295c9fdb63c2",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/65f59afec9c18edd86918bed.jpg",
+    "alt": "Wuxi Jindi GXBC industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/65f59afec9c18edd86918bed.jpg"
+  },
+  "products/2-沉淀池排泥设备/悬挂式中心传动刮泥机ZXG-3.jpg": {
+    "id": "fccb4236-a6a3-4d45-9682-14b5b33828f8",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/5235e323f6628fc0b64cdb31.jpg",
+    "alt": "Wuxi Jindi ZXG industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/5235e323f6628fc0b64cdb31.jpg"
+  },
+  "products/3-沉淀池设备/斜板沉淀池GXBC-3.jpg": {
+    "id": "eb63cdb2-4afa-4e0b-8f00-2d3a4571b4e0",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/dbff3bc1e3322db9f8e60789.jpg",
+    "alt": "Wuxi Jindi GXBC industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/dbff3bc1e3322db9f8e60789.jpg"
+  },
+  "products/3-沉淀池设备/斜板沉淀池GXBC-5.jpg": {
+    "id": "c14bde11-a9e1-4233-9dcb-87fdd72ff586",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/b79607d2658a05e6ba97831e.jpg",
+    "alt": "Wuxi Jindi GXBC industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/b79607d2658a05e6ba97831e.jpg"
+  },
+  "products/4-污泥浓缩类设备/带式浓缩机DN/DN-1.jpg": {
+    "id": "feb9525a-cb25-49eb-9c4d-0ce0756651d3",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/6cfa86f527d6a2fa4dfc9c56.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DN-1)",
+    "objectKey": "tenants/jindiglobal/products/6cfa86f527d6a2fa4dfc9c56.jpg"
+  },
+  "products/3-沉淀池设备/斜板沉淀池GXBC-6.JPG": {
+    "id": "73a69031-254f-4235-922e-51765f66f15d",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/b8856d301dcb4b2cf22857b2.jpg",
+    "alt": "Wuxi Jindi GXBC industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/b8856d301dcb4b2cf22857b2.jpg"
+  },
+  "products/4-污泥浓缩类设备/带式浓缩机DN/DN-3.JPG": {
+    "id": "23410b12-b6b8-4710-b70a-abf70296cb01",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/403a155e100d7a6d8e2a3c00.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DN-3.JPG)",
+    "objectKey": "tenants/jindiglobal/products/403a155e100d7a6d8e2a3c00.jpg"
+  },
+  "products/4-污泥浓缩类设备/带式浓缩机DN/DN-4.jpg": {
+    "id": "18f4e56f-8b20-4450-b238-493c0392792b",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/54b71e7e471187e229287305.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DN-4)",
+    "objectKey": "tenants/jindiglobal/products/54b71e7e471187e229287305.jpg"
+  },
+  "products/4-污泥浓缩类设备/转鼓浓缩机TN/TN-1.jpg": {
+    "id": "49ea05cb-cf65-4a81-89f8-581e21370fc8",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/1b9a9af5cfeedf57b6809095.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TN-1)",
+    "objectKey": "tenants/jindiglobal/products/1b9a9af5cfeedf57b6809095.jpg"
+  },
+  "products/4-污泥浓缩类设备/带式浓缩机DN/DN-2.jpg": {
+    "id": "950949d4-9200-43bd-a32e-caa4198f8dea",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/89d07e362736b260aa3c18cb.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DN-2)",
+    "objectKey": "tenants/jindiglobal/products/89d07e362736b260aa3c18cb.jpg"
+  },
+  "products/3-沉淀池设备/斜板沉淀池GXBC-4.jpg": {
+    "id": "0ab74a2b-95fc-43da-a5b3-8e0f95be88c9",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/8ed5e9c1ef09ac15241cbe89.jpg",
+    "alt": "Wuxi Jindi GXBC industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/8ed5e9c1ef09ac15241cbe89.jpg"
+  },
+  "products/4-污泥浓缩类设备/转鼓浓缩机TN/TN-2.jpg": {
+    "id": "379fc006-1f7d-4acc-a848-966141e8fb2e",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/bbbffc9573885331dffe3999.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TN-2)",
+    "objectKey": "tenants/jindiglobal/products/bbbffc9573885331dffe3999.jpg"
+  },
+  "products/4-污泥浓缩类设备/转鼓浓缩机TN/TN-3.jpg": {
+    "id": "5bfb9872-06c9-443b-91b1-ea81efeaa08a",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/4385517e2a89ccfa8a8a9b3e.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TN-3)",
+    "objectKey": "tenants/jindiglobal/products/4385517e2a89ccfa8a8a9b3e.jpg"
+  },
+  "products/4-污泥浓缩类设备/转鼓浓缩机TN/TN-4.jpg": {
+    "id": "236ee24f-9ab3-408c-be35-3440222bf665",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/5453a267c53849160a1f85d9.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TN-4)",
+    "objectKey": "tenants/jindiglobal/products/5453a267c53849160a1f85d9.jpg"
+  },
+  "products/5-带式压滤机/DYA/DYA-1.jpg": {
+    "id": "5984a356-a04c-40f9-8efe-a34e39e7d00a",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/b05be39aaa03260c39f486b3.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYA-1)",
+    "objectKey": "tenants/jindiglobal/products/b05be39aaa03260c39f486b3.jpg"
+  },
+  "products/5-带式压滤机/DYA/DYA-2.jpg": {
+    "id": "928dfc0b-bc2b-4f24-9eb7-c90b8f417a10",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/73dd4b34da4de79ad2ea4c59.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYA-2)",
+    "objectKey": "tenants/jindiglobal/products/73dd4b34da4de79ad2ea4c59.jpg"
+  },
+  "products/5-带式压滤机/DYA/DYA-4.jpg": {
+    "id": "bcc55b94-60b3-43e8-967f-f5402aaa88ee",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/b995011952b9a594a120ece1.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYA-4)",
+    "objectKey": "tenants/jindiglobal/products/b995011952b9a594a120ece1.jpg"
+  },
+  "products/5-带式压滤机/DYB/DYB-1.JPG": {
+    "id": "ee879bb5-08b5-447d-96e4-1da10215b722",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/dea151861e9cc1481f37ec6a.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYB-1.JPG)",
+    "objectKey": "tenants/jindiglobal/products/dea151861e9cc1481f37ec6a.jpg"
+  },
+  "products/5-带式压滤机/DYA/DYA-3.jpg": {
+    "id": "07e76ecd-983e-49ea-ae55-c82e8b8aab78",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/77b3ba4f136257dd52646d37.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYA-3)",
+    "objectKey": "tenants/jindiglobal/products/77b3ba4f136257dd52646d37.jpg"
+  },
+  "products/5-带式压滤机/DYB/DYB-2.JPG": {
+    "id": "516e5c6b-b4c9-414e-8d4e-413921ae4e65",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/7fe644263057628ac33a4e2c.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYB-2.JPG)",
+    "objectKey": "tenants/jindiglobal/products/7fe644263057628ac33a4e2c.jpg"
+  },
+  "products/5-带式压滤机/DYA/DYA-5.JPG": {
+    "id": "1b1a053a-5988-4a18-98c9-db191c2decd4",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/9cbc8de5cfefc74a0d90fb67.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYA-5.JPG)",
+    "objectKey": "tenants/jindiglobal/products/9cbc8de5cfefc74a0d90fb67.jpg"
+  },
+  "products/5-带式压滤机/DYB/DYB（集装箱安装）-3.JPG": {
+    "id": "29ff6759-afa6-4f32-be89-af31c4d9e11b",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/f609bda15f5df2fe50c4e9d6.jpg",
+    "alt": "Wuxi Jindi DYB industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/f609bda15f5df2fe50c4e9d6.jpg"
+  },
+  "products/5-带式压滤机/DYB/DYB（集装箱安装）-5.JPG": {
+    "id": "c7ea5b96-ff76-4622-9244-22ea6c757604",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/cb96d5f2304b5b182f2a41d7.jpg",
+    "alt": "Wuxi Jindi DYB industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/cb96d5f2304b5b182f2a41d7.jpg"
+  },
+  "products/5-带式压滤机/DYB/DYB（集装箱安装）-4.JPG": {
+    "id": "866168a9-7a6c-464b-8f70-74cf94e82269",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/42d39305f4c5d996121ea79d.jpg",
+    "alt": "Wuxi Jindi DYB industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/42d39305f4c5d996121ea79d.jpg"
+  },
+  "products/5-带式压滤机/DYB/DYB（集装箱安装）-6.jpg": {
+    "id": "ecfd6a54-85c2-47b4-ba59-4116f167f8e1",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/23608fed04d102c77176ec45.jpg",
+    "alt": "Wuxi Jindi DYB industrial sludge and wastewater equipment",
+    "objectKey": "tenants/jindiglobal/products/23608fed04d102c77176ec45.jpg"
+  },
+  "products/5-带式压滤机/高压带机-DYG/DYG4.JPG": {
+    "id": "0ecbd55b-137e-4bc8-808a-f98691b602b3",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/dbbd28a71c2baa6cdf0d9944.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYG4.JPG)",
+    "objectKey": "tenants/jindiglobal/products/dbbd28a71c2baa6cdf0d9944.jpg"
+  },
+  "products/5-带式压滤机/高压带机-DYG/DYG3.jpg": {
+    "id": "d6c88a16-ca6f-4c0f-8bd6-2267ad0b14e2",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/549a3d1018f837cd29fac647.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYG3)",
+    "objectKey": "tenants/jindiglobal/products/549a3d1018f837cd29fac647.jpg"
+  },
+  "products/5-带式压滤机/高压带机-DYG/DYG2.jpg": {
+    "id": "38358650-1dd3-404b-9eaf-f1d456e2c130",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/35fd9efc84ae5b65dec3ee9b.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYG2)",
+    "objectKey": "tenants/jindiglobal/products/35fd9efc84ae5b65dec3ee9b.jpg"
+  },
+  "products/5-带式压滤机/高压带机-DYG/DYG6.jpg": {
+    "id": "57335b44-2062-4cee-9088-5809da8a6625",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/606d052d7c8ef8187bd86306.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYG6)",
+    "objectKey": "tenants/jindiglobal/products/606d052d7c8ef8187bd86306.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNY/2.jpg": {
+    "id": "c5f0b28d-6e78-44db-96a3-b18acc79839c",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/969d4fe92710ea91d89693a1.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (2)",
+    "objectKey": "tenants/jindiglobal/products/969d4fe92710ea91d89693a1.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNY/5.jpg": {
+    "id": "2c31bc90-6851-4fcb-a387-1a950074387a",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/271472c29b0d98ee7766e83f.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (5)",
+    "objectKey": "tenants/jindiglobal/products/271472c29b0d98ee7766e83f.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNY/4.jpg": {
+    "id": "ccf19e03-c3db-4271-93d3-f50725d7df57",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/f21c52ffa83af7c4acabd0e3.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (4)",
+    "objectKey": "tenants/jindiglobal/products/f21c52ffa83af7c4acabd0e3.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNY/6.jpg": {
+    "id": "17ed0804-f5ba-4100-a170-2401afd1d69e",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/23942d62361fe3d630ea152b.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (6)",
+    "objectKey": "tenants/jindiglobal/products/23942d62361fe3d630ea152b.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNY/3.jpg": {
+    "id": "022b746b-0842-4799-adce-d5d0d1523245",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/1cd3d9dbd54d30a9296b3ffb.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (3)",
+    "objectKey": "tenants/jindiglobal/products/1cd3d9dbd54d30a9296b3ffb.jpg"
+  },
+  "products/5-带式压滤机/高压带机-DYG/DYG5.jpg": {
+    "id": "6f05d9f4-4537-4569-a8ab-3123b6fe5215",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/55a1883f6b1714ca47e25147.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DYG5)",
+    "objectKey": "tenants/jindiglobal/products/55a1883f6b1714ca47e25147.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYF/DNYF-1.jpg": {
+    "id": "acdd01d1-fc8b-4664-88ac-9c2cd24ad83f",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/d8f899856daf00d306b6f9fc.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYF-1)",
+    "objectKey": "tenants/jindiglobal/products/d8f899856daf00d306b6f9fc.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNY/1.jpg": {
+    "id": "c4c1a9ac-ec29-4d7a-ba51-548e8c1289a0",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/d0cd3e7678bfac070d573b38.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (1)",
+    "objectKey": "tenants/jindiglobal/products/d0cd3e7678bfac070d573b38.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYF/DNYF-3.jpg": {
+    "id": "b324c01f-2d59-45b4-a8fe-a97ba981e242",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/16121b9176e58121e7578042.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYF-3)",
+    "objectKey": "tenants/jindiglobal/products/16121b9176e58121e7578042.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYGA/DNYGA-1.jpg": {
+    "id": "c400dd25-3421-43c2-bd3c-1b9d8a2983ce",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/7038f74ff9ceb1a6a1df9d45.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYGA-1)",
+    "objectKey": "tenants/jindiglobal/products/7038f74ff9ceb1a6a1df9d45.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYF/DNYF-4.JPG": {
+    "id": "e434875b-74c1-4bfb-92c8-851c474645ba",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/6a55dbc22bda5da51b98acb3.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYF-4.JPG)",
+    "objectKey": "tenants/jindiglobal/products/6a55dbc22bda5da51b98acb3.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYF/DNYF-2.jpg": {
+    "id": "7763ad8f-72bc-4e6c-9a9a-e1fa67b24cf7",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/2d3293f70e58e2cf46bd9ed8.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYF-2)",
+    "objectKey": "tenants/jindiglobal/products/2d3293f70e58e2cf46bd9ed8.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYGA/DNYGA-2.JPG": {
+    "id": "28ccc490-2e2c-4bf5-9f14-0b7217a894c7",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/cff705f16706df186adf3bfc.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYGA-2.JPG)",
+    "objectKey": "tenants/jindiglobal/products/cff705f16706df186adf3bfc.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYGA/DNYGA-3.JPG": {
+    "id": "4d5003a1-67db-4b7f-9453-94ad455b5d5a",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/d7720207d0cb6621d3dd3fda.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYGA-3.JPG)",
+    "objectKey": "tenants/jindiglobal/products/d7720207d0cb6621d3dd3fda.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYGA/DNYGA-4.JPG": {
+    "id": "b0b19d5f-5aab-48cf-bf19-3572afd3d671",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/c6bf614e7d73273618b967e9.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYGA-4.JPG)",
+    "objectKey": "tenants/jindiglobal/products/c6bf614e7d73273618b967e9.jpg"
+  },
+  "products/6-浓缩带式压滤机/DNYGA/DNYGA-5.jpg": {
+    "id": "21575d3c-b35a-45cf-b8b9-9cc8428dd39a",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/b8eafc42d8df0326dce48180.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (DNYGA-5)",
+    "objectKey": "tenants/jindiglobal/products/b8eafc42d8df0326dce48180.jpg"
+  },
+  "products/6-浓缩带式压滤机/TDY/TDY-3.jpg": {
+    "id": "02c12b70-7a48-4713-af64-6b4521452440",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/96ec6315717445d9244e69f7.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TDY-3)",
+    "objectKey": "tenants/jindiglobal/products/96ec6315717445d9244e69f7.jpg"
+  },
+  "products/6-浓缩带式压滤机/TDY/TDY-1.JPG": {
+    "id": "6bb72992-f378-4148-8be1-285367c87bf8",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/f6c58b3d99f6358921b505c0.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TDY-1.JPG)",
+    "objectKey": "tenants/jindiglobal/products/f6c58b3d99f6358921b505c0.jpg"
+  },
+  "products/6-浓缩带式压滤机/TDY/TDY-2.JPG": {
+    "id": "6e1829d2-7a97-452d-b18c-40c4bd925109",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/8c4d69296701c00431878ebc.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TDY-2.JPG)",
+    "objectKey": "tenants/jindiglobal/products/8c4d69296701c00431878ebc.jpg"
+  },
+  "products/6-浓缩带式压滤机/TDY/TDY-4.jpg": {
+    "id": "cc069d64-c57c-4c1c-be2b-8fde0a898ddd",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/594c8869fa2290b5b7eab373.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TDY-4)",
+    "objectKey": "tenants/jindiglobal/products/594c8869fa2290b5b7eab373.jpg"
+  },
+  "products/6-浓缩带式压滤机/TDY/TDY-5.jpg": {
+    "id": "0417da14-b23b-4470-bce2-171ce90ccbcd",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/f98e87d9e91f8e36b1ac25f3.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TDY-5)",
+    "objectKey": "tenants/jindiglobal/products/f98e87d9e91f8e36b1ac25f3.jpg"
+  },
+  "products/6-浓缩带式压滤机/TDYB/TDYB-1.jpg": {
+    "id": "516c642c-4fba-49a6-82a4-37fbfb41ede6",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/e329812e0b75ccfc3c1f3211.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TDYB-1)",
+    "objectKey": "tenants/jindiglobal/products/e329812e0b75ccfc3c1f3211.jpg"
+  },
+  "products/6-浓缩带式压滤机/TDYB/TDYB-2.JPG": {
+    "id": "031a3c18-b564-4535-8364-06ab97cadbe3",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/af24ab3c85f2372359b4ce95.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TDYB-2.JPG)",
+    "objectKey": "tenants/jindiglobal/products/af24ab3c85f2372359b4ce95.jpg"
+  },
+  "products/6-浓缩带式压滤机/TDYB/TDYB-3.JPG": {
+    "id": "15da3354-62f0-4e0d-a71d-61a75dedf3cf",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/a1582323712158167eb8bb7f.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (TDYB-3.JPG)",
+    "objectKey": "tenants/jindiglobal/products/a1582323712158167eb8bb7f.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/化学品投加/化学品投加-1.JPG": {
+    "id": "f00132ab-e10c-4f5c-bec3-f1c2aad99de9",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/5a6f655ef98f2cc6d68c93e1.jpg",
+    "alt": "Wuxi Jindi JY chemical dosing pump skid and storage tanks",
+    "objectKey": "tenants/jindiglobal/products/5a6f655ef98f2cc6d68c93e1.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/化学品投加/化学品投加-3.JPG": {
+    "id": "2f8d6608-1852-47d7-b219-1bec9cf59230",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/16f5ca6471408a8f718c0da4.jpg",
+    "alt": "Wuxi Jindi JY chemical dosing pump skid and storage tanks",
+    "objectKey": "tenants/jindiglobal/products/16f5ca6471408a8f718c0da4.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/化学品投加/化学品投加-4.jpg": {
+    "id": "9979ea88-f8d8-40e5-b705-d2d4d1bed34f",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/4ba58e43b9d059e2e025c2e6.jpg",
+    "alt": "Wuxi Jindi JY chemical dosing pump skid and storage tanks",
+    "objectKey": "tenants/jindiglobal/products/4ba58e43b9d059e2e025c2e6.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/化学品投加/化学品投加-6.jpg": {
+    "id": "dc779d24-e8aa-402d-9447-58424c581292",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/de89706cd3301ceef73916ca.jpg",
+    "alt": "Wuxi Jindi JY chemical dosing pump skid and storage tanks",
+    "objectKey": "tenants/jindiglobal/products/de89706cd3301ceef73916ca.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/化学品投加/化学品投加-5.jpg": {
+    "id": "029d4d3e-40c8-46e4-9632-84c62ad65176",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/87da955030d08390f546f548.jpg",
+    "alt": "Wuxi Jindi JY chemical dosing pump skid and storage tanks",
+    "objectKey": "tenants/jindiglobal/products/87da955030d08390f546f548.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/化学品投加/化学品投加-2.JPG": {
+    "id": "830c2cfe-41f8-46f9-88df-ab68397883db",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/9651e055c4c9e7a5645dbf9e.jpg",
+    "alt": "Wuxi Jindi JY chemical dosing pump skid and storage tanks",
+    "objectKey": "tenants/jindiglobal/products/9651e055c4c9e7a5645dbf9e.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/化学品投加/化学品投加4.jpg": {
+    "id": "3678e173-a0ba-4db2-962e-fefc04912fdd",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/64008b11bc319d07ffb2b866.jpg",
+    "alt": "Wuxi Jindi JY chemical dosing pump skid and storage tanks",
+    "objectKey": "tenants/jindiglobal/products/64008b11bc319d07ffb2b866.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/聚合物制备及投加装置/聚合物装置2.jpg": {
+    "id": "3c6ac908-e807-4ad5-98ff-a7b67bbfc971",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/569d75fa9a4a2ac01277bc45.jpg",
+    "alt": "Wuxi Jindi PT automatic polymer preparation and dosing skid",
+    "objectKey": "tenants/jindiglobal/products/569d75fa9a4a2ac01277bc45.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/聚合物制备及投加装置/聚合物装置3.JPG": {
+    "id": "28130425-6376-459f-87ce-6488bdbc6a45",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/94fc33fc31f7030d726258bb.jpg",
+    "alt": "Wuxi Jindi PT automatic polymer preparation and dosing skid",
+    "objectKey": "tenants/jindiglobal/products/94fc33fc31f7030d726258bb.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/聚合物制备及投加装置/1.jpg": {
+    "id": "646b7b5f-6bc7-4484-be67-b51532f7571f",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/260ac79a7c0f4455067be0a9.jpg",
+    "alt": "Wuxi Jindi industrial wastewater and sludge treatment unit (1)",
+    "objectKey": "tenants/jindiglobal/products/260ac79a7c0f4455067be0a9.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/聚合物制备及投加装置/聚合物装置4.JPG": {
+    "id": "f464e9df-0fc9-42b6-b678-b9624c0c897f",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/a630c4a34145157c45612dc4.jpg",
+    "alt": "Wuxi Jindi PT automatic polymer preparation and dosing skid",
+    "objectKey": "tenants/jindiglobal/products/a630c4a34145157c45612dc4.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/聚合物制备及投加装置/聚合物装置5.JPG": {
+    "id": "f99fec0b-277c-4430-95cf-b78fa46df0c1",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/f7b0e203cf45a3bf390dcbe5.jpg",
+    "alt": "Wuxi Jindi PT automatic polymer preparation and dosing skid",
+    "objectKey": "tenants/jindiglobal/products/f7b0e203cf45a3bf390dcbe5.jpg"
+  },
+  "products/7-絮凝剂和化学品投加设备/聚合物制备及投加装置/聚合物装置6.JPG": {
+    "id": "fdd2491a-59a8-4b63-88e3-d0c6a9d39c59",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/bd84c4c5edcb09691008fceb.jpg",
+    "alt": "Wuxi Jindi PT automatic polymer preparation and dosing skid",
+    "objectKey": "tenants/jindiglobal/products/bd84c4c5edcb09691008fceb.jpg"
+  },
+  "products/8-污泥干化设备/干化2.JPG": {
+    "id": "b590e811-8e2d-4c31-9041-853e286fb4f9",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/ae6d51fb584b7bf4dfbdb2c9.jpg",
+    "alt": "Wuxi Jindi BD closed-loop low-temperature belt sludge dryer",
+    "objectKey": "tenants/jindiglobal/products/ae6d51fb584b7bf4dfbdb2c9.jpg"
+  },
+  "products/8-污泥干化设备/干化6.JPG": {
+    "id": "a3ec476f-bb47-4335-b8b0-59edef33dccd",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/023d6912a37ef3b9bea76cad.jpg",
+    "alt": "Wuxi Jindi BD closed-loop low-temperature belt sludge dryer",
+    "objectKey": "tenants/jindiglobal/products/023d6912a37ef3b9bea76cad.jpg"
+  },
+  "products/8-污泥干化设备/干化3.jpg": {
+    "id": "a06b9330-7afd-4b7a-9eb5-0a1337dbe5ca",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/00fca43c15d7140da82409d5.jpg",
+    "alt": "Wuxi Jindi BD closed-loop low-temperature belt sludge dryer",
+    "objectKey": "tenants/jindiglobal/products/00fca43c15d7140da82409d5.jpg"
+  },
+  "products/8-污泥干化设备/干化4.jpg": {
+    "id": "94f46987-43cb-45ed-9110-430d58a456fb",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/efeac8a3005ddd0657d92a0a.jpg",
+    "alt": "Wuxi Jindi BD closed-loop low-temperature belt sludge dryer",
+    "objectKey": "tenants/jindiglobal/products/efeac8a3005ddd0657d92a0a.jpg"
+  },
+  "products/8-污泥干化设备/干化1.JPG": {
+    "id": "42bab800-05d5-42d5-a2a5-1db82c414a7f",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/f175475f04fc179855085d6d.jpg",
+    "alt": "Wuxi Jindi BD closed-loop low-temperature belt sludge dryer",
+    "objectKey": "tenants/jindiglobal/products/f175475f04fc179855085d6d.jpg"
+  },
+  "products/8-污泥干化设备/干化5.jpg": {
+    "id": "17477d5c-6920-4366-af30-5b0e7e7b0c1b",
+    "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/products/ef29f96ded5c99fb8d94c219.jpg",
+    "alt": "Wuxi Jindi BD closed-loop low-temperature belt sludge dryer",
+    "objectKey": "tenants/jindiglobal/products/ef29f96ded5c99fb8d94c219.jpg"
+  }
+}

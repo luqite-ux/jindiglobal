@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "scope": "ISOLATED_NEXT_PRODUCTION_BUILD",
+  "transport": "LOOPBACK_HTTP",
+  "pass": true,
+  "productionVerified": false,
+  "runtimeCacheMode": "COLD_PROBE",
+  "warmCacheRecoveryVerified": false,
+  "guardVersion": "1",
+  "guardHash": "3af772668c7a0e77abdc53a0fca5926cbe2f6ae2a1430ae22ea5b56975cab744",
+  "routingHash": "b07450329fb94c37e3580f1e5e60a508c60dbad9f55a9c448e1177fdc477dbf4",
+  "dependencyHashes": {
+    "lib/admin-session.ts": "60a21dd18fd8cb166b05f0471cfb4ea041ba2f1d9402d3bb1628daad40c72514",
+    "lib/site-content/preview-protection.ts": "82101e193ad9b3139a8ced28e697eee058124bbb229ff3da308bedca9882514d"
+  },
+  "protocolVersion": 1,
+  "externalResourcesCreated": 0,
+  "verifiedAt": "2026-11-30T13:31:19.258Z",
+  "checks": [
+    {
+      "scenario": "normal",
+      "route": "/",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "normal",
+      "route": "/products",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "normal",
+      "route": "/about",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "normal",
+      "route": "/quality",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "normal",
+      "route": "/cases",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "normal",
+      "route": "/news",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "normal",
+      "route": "/contact",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/products",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/about",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/quality",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/cases",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/news",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/contact",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "renewal",
+      "route": "/",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "renewal",
+      "route": "/products",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "renewal",
+      "route": "/about",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "renewal",
+      "route": "/quality",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "renewal",
+      "route": "/cases",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "renewal",
+      "route": "/news",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "renewal",
+      "route": "/contact",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "query_failed",
+      "route": "/",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "query_failed",
+      "route": "/products",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "query_failed",
+      "route": "/about",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "query_failed",
+      "route": "/quality",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "query_failed",
+      "route": "/cases",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "query_failed",
+      "route": "/news",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "query_failed",
+      "route": "/contact",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "timeout",
+      "route": "/",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": true,
+      "networkViolation": false
+    },
+    {
+      "scenario": "timeout",
+      "route": "/products",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": true,
+      "networkViolation": false
+    },
+    {
+      "scenario": "timeout",
+      "route": "/about",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": true,
+      "networkViolation": false
+    },
+    {
+      "scenario": "timeout",
+      "route": "/quality",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": true,
+      "networkViolation": false
+    },
+    {
+      "scenario": "timeout",
+      "route": "/cases",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": true,
+      "networkViolation": false
+    },
+    {
+      "scenario": "timeout",
+      "route": "/news",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": true,
+      "networkViolation": false
+    },
+    {
+      "scenario": "timeout",
+      "route": "/contact",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": true,
+      "networkViolation": false
+    },
+    {
+      "scenario": "http_error",
+      "route": "/",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "http_error",
+      "route": "/products",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "http_error",
+      "route": "/about",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "http_error",
+      "route": "/quality",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "http_error",
+      "route": "/cases",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "http_error",
+      "route": "/news",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "http_error",
+      "route": "/contact",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "invalid_payload",
+      "route": "/",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "invalid_payload",
+      "route": "/products",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "invalid_payload",
+      "route": "/about",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "invalid_payload",
+      "route": "/quality",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "invalid_payload",
+      "route": "/cases",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "invalid_payload",
+      "route": "/news",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "invalid_payload",
+      "route": "/contact",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "unsupported_version",
+      "route": "/",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "unsupported_version",
+      "route": "/products",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "unsupported_version",
+      "route": "/about",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "unsupported_version",
+      "route": "/quality",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "unsupported_version",
+      "route": "/cases",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "unsupported_version",
+      "route": "/news",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "unsupported_version",
+      "route": "/contact",
+      "pass": true,
+      "httpRequests": 1,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/admin",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/admin/products",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/admin/login",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/admin/logout",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/api/auth/login",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/_next/static/test.js",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/favicon.ico",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/images/test.png",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    },
+    {
+      "scenario": "expired",
+      "route": "/service-expired",
+      "pass": true,
+      "httpRequests": 0,
+      "timeoutAborted": false,
+      "networkViolation": false
+    }
+  ],
+  "fixtureClosed": true,
+  "runtimeCleanup": {
+    "processStopped": true,
+    "filesRemoved": true
+  }
+}

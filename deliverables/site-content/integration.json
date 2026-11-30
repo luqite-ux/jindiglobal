@@ -1,0 +1,17 @@
+{
+  "domain": "jindiglobal.com",
+  "adapterVersion": "1",
+  "capabilities": [
+    "preview",
+    "product_seo",
+    "article_order",
+    "redirects"
+  ],
+  "modules": [
+    "home.hero",
+    "home.navigation",
+    "home.heritage",
+    "home.faq",
+    "home.seo"
+  ]
+}

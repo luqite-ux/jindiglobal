@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "guardVersion": "1",
+  "publicStatusPath": "/api/public/service-status/",
+  "defaults": {
+    "serviceExpiryDate": null,
+    "enforcementEnabled": false
+  },
+  "failOpenScenarios": [
+    "query_failed",
+    "timeout",
+    "missing_expiry",
+    "enforcement_disabled",
+    "guard_version_unregistered"
+  ],
+  "excludedPaths": [
+    "/admin",
+    "/admin/login",
+    "/admin/logout",
+    "/api",
+    "/_next",
+    "/favicon.ico",
+    "static-assets",
+    "/service-expired"
+  ],
+  "publicRoutes": [
+    "/",
+    "/products",
+    "/about",
+    "/quality",
+    "/cases",
+    "/news",
+    "/contact"
+  ],
+  "guardFiles": [
+    "lib/service-status.ts"
+  ],
+  "integrationFiles": [
+    "middleware.ts"
+  ],
+  "expiredPageFiles": [
+    "app/service-expired/page.tsx"
+  ],
+  "dependencyFiles": [
+    "lib/admin-session.ts",
+    "lib/site-content/preview-protection.ts"
+  ],
+  "identity": {
+    "taskId": "e036dd32-7a7e-4b33-a841-dc191f7e81b3",
+    "siteId": "6c5aa51c-38e7-429e-b1e8-007b289015a0",
+    "tenantId": "29ddde95-3ee6-49a3-aa3b-0739871b4829"
+  }
+}

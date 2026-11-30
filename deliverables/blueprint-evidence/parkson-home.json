@@ -1,0 +1,101 @@
+{
+  "id": "parkson",
+  "name": "Parkson Corporation",
+  "country": "USA",
+  "url": "https://www.parkson.com/",
+  "httpStatus": 200,
+  "finalUrl": "https://www.parkson.com/",
+  "ok": true,
+  "shot": "D:\\Cursor\\Grand\\huanqiu-admin\\.delivery-state\\jindiglobal\\peer-captures\\parkson-desktop.png",
+  "title": "Parkson Corporation",
+  "h1": "",
+  "h2s": [
+    "Screening & Headworks",
+    "Aeration & Mixing",
+    "Biological",
+    "Biosolids",
+    "Clarification",
+    "Filtration",
+    "Enhanced Nutrient Removal",
+    "Pumps",
+    "Welcome to Parkson",
+    "Parkson Corp. & Pulsed Hydraulics",
+    "Introducing Granite AGS™",
+    "Schreiber Fuzzy Filter"
+  ],
+  "navLinks": [
+    {
+      "text": "VIDEOS",
+      "href": "/videos"
+    },
+    {
+      "text": "LITERATURE",
+      "href": "/literature"
+    },
+    {
+      "text": "NEWS",
+      "href": "/news"
+    },
+    {
+      "text": "OUR BRANDS",
+      "href": "/about-us/our-brands"
+    },
+    {
+      "text": "CONTACT US",
+      "href": "/contact-us"
+    },
+    {
+      "text": "Products",
+      "href": "/products"
+    },
+    {
+      "text": "Municipal",
+      "href": "/municipal"
+    },
+    {
+      "text": "Industrial",
+      "href": "/industrial"
+    },
+    {
+      "text": "Parts & Services",
+      "href": "/parts-services"
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us"
+    },
+    {
+      "text": "Videos",
+      "href": "/videos"
+    },
+    {
+      "text": "Literature",
+      "href": "/literature"
+    },
+    {
+      "text": "News",
+      "href": "/news"
+    },
+    {
+      "text": "Our Brands",
+      "href": "/about-us/our-brands"
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact-us"
+    },
+    {
+      "text": "Aqua Caiman® Vertical",
+      "href": "/products/aqua-caiman-vertical"
+    },
+    {
+      "text": "Aqua Caiman® HD",
+      "href": "/products/aqua-caiman-hd"
+    },
+    {
+      "text": "Aqua Caiman®",
+      "href": "/products/aqua-caiman"
+    }
+  ],
+  "sections": 1
+}

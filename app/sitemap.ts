@@ -1,0 +1,36 @@
+import type { MetadataRoute } from 'next'
+import { fetchProducts } from '@/lib/products-db'
+import { fetchPublishedArticles } from '@/lib/articles-db'
+import { SITE_URL } from '@/lib/seo-schema'
+
+export const dynamic = 'force-dynamic'
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const [products, articles] = await Promise.all([
+    fetchProducts('en'),
+    fetchPublishedArticles('en'),
+  ])
+
+  const staticRoutes = ['', '/products', '/about', '/quality', '/cases', '/news', '/contact'].map((route) => ({
+    url: `${SITE_URL}${route || '/'}`,
+    lastModified: new Date(),
+    changeFrequency: route === '' ? ('weekly' as const) : ('monthly' as const),
+    priority: route === '' ? 1.0 : 0.8,
+  }))
+
+  const productRoutes = products.map((p) => ({
+    url: `${SITE_URL}/products/${p.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
+  const articleRoutes = articles.map((a) => ({
+    url: `${SITE_URL}/news/${a.slug}`,
+    lastModified: a.publishedAt ? new Date(a.publishedAt) : new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
+
+  return [...staticRoutes, ...productRoutes, ...articleRoutes]
+}

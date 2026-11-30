@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-11-30T12:57:55.631Z",
+  "tenantId": "29ddde95-3ee6-49a3-aa3b-0739871b4829",
+  "deliveryTaskId": "e036dd32-7a7e-4b33-a841-dc191f7e81b3",
+  "deliverySiteId": "6c5aa51c-38e7-429e-b1e8-007b289015a0",
+  "adminEmail": "info@jindiglobal.com",
+  "adminGroup": null,
+  "seoEnabled": false,
+  "counts": {
+    "categories": 8,
+    "products": 19,
+    "articles": 4,
+    "mediaAssets": 111
+  },
+  "categoryMap": {
+    "fine-drum-screen": "23b2d444-7f99-4427-8eca-f38c8cfa3af8",
+    "clarifier-sludge-discharge-equipment": "8be31d46-2c02-4764-ac7d-b5be6bca699a",
+    "lamella-clarifier": "35f716ac-1524-42c7-830d-43820de26f2d",
+    "mechanical-sludge-thickener": "cc451a83-4c46-48f7-9ab8-1f8ccfee84a3",
+    "belt-filter-press": "d6e88130-872c-422d-87c6-a7d895cfc2cf",
+    "belt-filter-press-with-thickener": "6151b9e2-5c63-4bd0-943d-108cd128fde3",
+    "belt-low-temperature-dryer": "69c3e8e7-e250-4c0b-a028-54cb29cc6393",
+    "dosing-unit": "af817ec4-b2e0-46c9-b9ad-8403ca48ce8a"
+  },
+  "productMap": {
+    "RDS": "690ff7e7-f88c-4b71-99d3-74e7b8345c2f",
+    "IRDS": "d782747d-9cfa-4578-99c8-83160b162121",
+    "ZXG": "35edd6f8-f77a-4d1e-8a1d-cd78842726fd",
+    "ZCG": "9b23cec8-9238-4c2c-9008-a40c9498e272",
+    "ZG": "512c2356-f91a-4e36-99f0-f12ee4ece488",
+    "GXBC": "1870c57f-303a-4e1b-955f-464d3d229330",
+    "DN": "6ac35378-1ace-401e-9cc0-40e40c3bd434",
+    "TN": "be516e45-22f8-448e-84d3-5ea5a90eb46e",
+    "DYA": "379fbf29-fa7a-4148-856c-a09943d0e67c",
+    "DYB": "40902467-c5d9-4da4-b877-c3544e3a2a55",
+    "DYG": "dd2d790a-9391-42ca-a1bb-a53e15c4224b",
+    "DNYA": "0cdb460b-4012-4a74-8306-f98698e625bf",
+    "DNYGA": "4d781c11-1cd2-458f-99a7-8fc79df433a3",
+    "DNYF": "daa145f7-9268-4341-8c01-6b54b1593e72",
+    "TDY": "6c9fc36c-2fac-4de5-b0b0-b7c6598da94e",
+    "TDYB": "b04cd5d3-f5fa-4208-a257-cd75acb05883",
+    "BD": "45c0e417-3599-4a5c-8c7a-5bdd1843779e",
+    "PT": "6890941e-b3b4-4851-9eda-3d4e95b5f35f",
+    "JY": "94968ea4-47d9-4bf1-98a4-9dc61cdf5a9d"
+  },
+  "articleMap": {
+    "mechanical-vs-thermal-sludge-dewatering-guide": "d9e5937d-565c-4c04-8e4f-8d19c739f75a",
+    "gravity-thickener-vs-gravity-belt-thickener": "91a6a534-b398-47b0-8109-5b365cb7c7f9",
+    "sludge-dewatering-equipment-selection-guide": "084616bf-4109-4a28-9fd3-ec487c852c39",
+    "integrated-sludge-thickening-dewatering-drying-workflow": "7ffa60d5-fed3-4044-b224-12793c14d915"
+  },
+  "bannerUrls": [
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/banners/a22b1f9d4e142baf2f330cb8.jpg",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/banners/b1cab42a96bc8d784274d251.jpg",
+    "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/banners/4b0dc3f9c1615d17c7a11695.jpg"
+  ],
+  "logoUrl": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/brand/9da554d97d905891c23a98f7.png",
+  "faviconUrl": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal/brand/a47d8e856e5b6cf101f7de91.png"
+}

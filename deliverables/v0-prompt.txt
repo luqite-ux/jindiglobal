@@ -1,0 +1,70 @@
+Build an authoritative, conversion-focused, English-only (extensible for future i18n via data mapping & locale props) Next.js 16 App Router industrial website for **Wuxi Jindi Environmental Technic Co., Ltd.** (brand: **JINDI ENVIRONMENTAL**, formal domain: `jindiglobal.com`).
+
+## 1. Visual System, Light Theme & Three.js Engineering Interactivity (CRITICAL)
+- **Editorial Light Surface inspired by Google Antigravity (`antigravity.google`), NO BLACK OR DARK SECTIONS**:
+  - **Strict Pure-White Surface (`#FFFFFF`)**: Use `#ffffff` across `body`, main page background, all content `<section>` blocks, category cards, product cards, detail galleries, specification tables, Three.js 3D viewport stage, and FAQ/RFQ containers. Separate structural blocks using ultra-clean `1px solid #E2E8F0` hairline borders, crisp spatial breathing room, and subtle cobalt-to-azure brand accents (`#005EB8` cobalt primary, `#0EA5E9` azure accent, `#0F172A` high-contrast charcoal slate ink, `#475569` secondary slate copy).
+  - **STRICT PROHIBITION**: Do **NOT** use any black, obsidian, or full-bleed dark-grey theme sections on Home or inner pages (`<footer>` uses deep navy `#0B1F3A` with high-contrast white text only), and do **NOT** put cool pale-blue (`#f8fafc` / `#f1f5f9` / `#e8f0f9`) tints behind product cards or Three.js canvases.
+  - Typography: Crisp geometric sans (`Plus Jakarta Sans` headings + `Inter` UI + `JetBrains Mono` for tabular technical specs like `m³/h`, `kW`, `MPa`, `mm`). All nav buttons/links must use `whitespace-nowrap` with clean spacing on a single row (`1440px`), never wrapping onto 2 lines.
+- **Purposeful Three.js Scripts (`three` package, WebGL2 progressive enhancement)**:
+  1. **`JindiHeroFlowCanvas`**: Lightweight ambient Three.js spatial particle & streamline wave field overlaid purely inside the negative-space zones of the Hero section (`pointer-events-none`), echoing Google Antigravity's floating kinetic clarity in subtle `#005EB8`/`#0EA5E9` vectors. Auto-pauses when hero Carousel Pause is active or `prefers-reduced-motion: reduce`.
+  2. **`JindiThreeDProcessLab`**: Dedicated interactive Three.js 3D engineering explorer on Home (`#threejs-process-stage`) and Product Detail pages rendered on pure `#FFFFFF` WebGL clearColor with smooth drag orbit, camera presets (`Isometric`, `Side Elevation`, `Top Flow`), Play/Pause toggle, and 4 switchable interactive 3D assemblies:
+     - **6-Stage Wastewater & Sludge Treatment Line**: Sequenced 3D process flow (Drum Screen -> Lamella Clarifier -> Polymer/Chemical Dosing -> Thickener -> Belt Filter Press -> Low-Temperature Dryer) with flowing tracer particles along connecting process piping.
+     - **RDS / IRDS Rotary Drum Screen**: Rotating perforated drum cylinder + scraper discharge assembly + flow lines.
+     - **DNY / DYA Multi-Roller Belt Filter Press**: Inclined gravity-drainage bed, upper & lower twin filter belts, S-curve multi-roller pressing path in continuous synchronized rotation.
+     - **BD Heat-Pump Belt Low-Temperature Dryer**: Perforated multi-tier drying belt enclosure with closed-loop internal vapor/air heat-recovery flow arrows.
+     - Ensure crisp static initial render and immediate accessible state under `prefers-reduced-motion`.
+
+## 2. Verified Company Facts, Heritage & Standards (STRICTLY TRUTHFUL)
+- Legal Company Name: **Wuxi Jindi Environmental Technic Co., Ltd.**
+- Storefront Brand Name: **JINDI ENVIRONMENTAL** (`JINDI`)
+- Address: **No.229 Xida Road, Meicun Industrial Park, Xinwu District, Wuxi City, Jiangsu Province, P.R.China**
+- Official Phones: **+86 139 5157 6026**, **+86 150 0618 7827**
+- Official Contact Email: **info@jindiglobal.com**
+- Heritage & Industry Authority: Incorporated March 3, 2011; core technical founders have engineered sewage and sludge equipment since the 1990s (>30 years industry accumulation). Principals presided over Chinese belt filter press industry standards **JB/T 10502** and **JB/T 8102** and authored the belt filter press chapter in *Manual for the Selection of Industrial Centrifuges and Filters*.
+- Manufacturing Scale: **2,000 m²** campus across **No. 2 and No. 6 Factory Buildings**, 1 custom non-standard fabrication line (laser cutting, CNC shearing, bending, plate rolling, radial drilling, roller frames, band sawing, plasma/profile cutting, CO2/MIG/TIG/laser welding), **20 sets/month** output (~RMB 3M/month), **30–60 days** standard delivery (**60 calendar days** build schedule), **15-year** design service life, **MOQ 1 unit**, **OEM/ODM supported**, third-party inspection & factory QC reports supported.
+- Export Markets & Client Segments (Showcase truthfully, NEVER fabricate named client logos): Exported across **North America, Russia, the Middle East, Southeast Asia, and West Asia**. Four core engineering customer segments served: **Design Institutes / Engineering Advisors**, **Plant End-User Technical Teams**, **Wastewater EPC Contractors**, and **Sludge Dewatering Line Retrofits**, evidenced by authentic client factory inspection photography and IE Expo exhibition scenes.
+
+## 3. Logo, Favicon & 3-Banner Carousel Rules
+- **Logo & Favicon**:
+  - Render the official pure-English `JINDI ENVIRONMENTAL` logo / geometric mark (`object-contain`, natural aspect ratio preserved, clickable link back to `/`).
+  - Configure `app/icon.png`, `app/apple-icon.png`, and `metadata.icons` using the attached pure geometric Jindi circular mark (`official-favicon-mark`) — delete any v0 / Next.js default placeholder favicons so real browser tabs strictly display the Jindi mark.
+- **Hero Carousel (All 3 Customer Banners Attached — Preserve All 3, Do NOT Replace or Dim Subjects)**:
+  - Slide 1 (`customer-banner-1-subject-right`): Modern campus buildings on RIGHT (`objectPosition: "72% center"`). Place H1 (`Municipal & Industrial Sludge Dewatering Equipment Manufacturer`), concise subcopy, and primary CTA (`Explore Equipment` -> `/products`) cleanly in the BRIGHT LEFT SKY/WHITE NEGATIVE SPACE with dark charcoal ink (`#0F172A`).
+  - Slide 2 (`customer-banner-2-subject-left`): CNC workshop & engineers on LEFT (`objectPosition: "28% center"`). Place headline (`2,000 m² Wuxi Workshop & Non-Standard Fabrication Line`), subcopy, and CTA (`Factory Capabilities` -> `/about#manufacturing`) in the BRIGHT UPPER-RIGHT NEGATIVE SPACE with dark charcoal ink (`#0F172A`) — ensure high contrast and zero overlap with machinery or bottom swooshes.
+  - Slide 3 (`customer-banner-3-subject-right`): Drum screen, belt filter press, clarifiers & dosing skid on RIGHT (`objectPosition: "74% center"`). Place headline (`JB/T Standard Engineering from Screening to Thermal Drying`), subcopy, and CTA (`Request Project Quote` -> `/contact`) cleanly in the BRIGHT LEFT NEGATIVE SPACE with dark charcoal ink (`#0F172A`).
+  - Never add full-width grey/black scrim overlays over banner photos; keep Prev / Next / Pause / Slide dots inside the carousel container bounds (`VIS-DOM-GEOMETRY-HARD-GATES`). On 390px mobile, render an unobstructed visual top frame followed cleanly by `#FFFFFF` high-contrast headline/CTA panel below.
+
+## 4. Complete Data-Driven Routes & Enterprise Peer Architecture
+Provide modular TypeScript data files under `lib/data/` + dynamic routes ready to swap cleanly onto live Supabase backend (NO hardcoded small arrays blocking extension beyond the 19 full models / 89 photos):
+- **Header & Navigation**: Explicit `Home`, `Products` (desktop Mega Menu showing all 8 process categories + quick search bar, bounded strictly inside viewport `rect.right <= window.innerWidth`), `Cases`, `Quality`, `About`, `News` (exact label `"News"`), `Contact` + Quote List drawer badge + `Request Quote` CTA.
+- **Quote Cart**: Shared client Context + Drawer allowing buyers to add/remove equipment models across `/` Hero Quick Finder, `/products`, and `/products/[slug]`, prefilling selected model codes directly into the `/contact` RFQ form.
+- **Routes Required**:
+  1. `/` (**Home** — 10 Effective Architectural Sections):
+     1. Hero Carousel (3 banners + Three.js light particle stream)
+     2. Hero Quick Finder (jump bar across 8 categories / flowrate search -> `/products`)
+     3. Heritage & Engineering Authority Strip (1990s/2011, `JB/T 10502 & 8102`, 2,000 m², 20 sets/mo, 15-year design life)
+     4. 8 Equipment Process Categories Grid (clickable links into `/products?category=...`)
+     5. Interactive Three.js 3D Separation & Dewatering Process Lab (`#threejs-process-stage`)
+     6. Featured Equipment Showcase (instant category filter tabs, capacity/power highlights, Add to Quote Cart, Link to detail)
+     7. Client Segments, Export Regions & Field Cases Preview (4 buyer groups, 5 export regions, real client factory inspection & IE Expo scenes linking to `/cases`)
+     8. Individual Certifications & CNAS Testing Lab Showcase (separate cards for ISO 9001, ISO 14001, ISO 45001, and CNAS Report 2026FL017 with Lightbox zoom & link to `/quality`)
+     9. Two-Column Grouped Procurement & Engineering FAQ Accordion
+     10. Balanced Two-Column Engineering RFQ & Verified Contact Section (Address, `+86 139 5157 6026`, `+86 150 0618 7827`, `info@jindiglobal.com` on left; CAPTCHA-ready RFQ on right)
+  2. **`/products`** (**Catalog & Parametric Selector**): Left 8-category tree + Parametric filter (process stage, flowrate range, belt width) + Search + full model cards (render all cards visibly with ZERO `opacity:0` scroll traps when filtering). Include complete seed dataset covering representative categories (`fine-drum-screen`, `clarifier-sludge-discharge-equipment`, `lamella-clarifier`, `mechanical-sludge-thickener`, `belt-filter-press`, `belt-filter-press-with-thickener`, `belt-low-temperature-dryer`, `dosing-unit`).
+  3. **`/products/[slug]`** (**Product Detail**): Max 3 main images in primary above-the-fold switcher + click-to-zoom Lightbox (`Esc`, arrows, prev/next) + dedicated "Product Visual Details" multi-image grid below + HTML engineering specification `<table>` + interactive Three.js preview + Quote Cart + direct RFQ section.
+  4. **`/about`** (**Company & Wuxi Workshop**): Incorporated 2011 / 1990s engineering origins, JB/T standard authorship, 2,000 m² No. 2 & No. 6 factory buildings, full machining/welding equipment inventory, capacity & inspection scenes.
+  5. **`/quality`** (**Certifications & CNAS Testing — Each Highlighted Individually**): Dedicated standalone cards with metadata tables & Lightbox inspection for:
+     - ISO 9001:2015 / GB/T 19001-2016 (`79626Q00477R101`, Valid until Feb 14, 2029)
+     - ISO 14001:2015 / GB/T 24001-2016 (`79626E00259R101`, Valid until Nov 30, 2028)
+     - ISO 45001:2018 / GB/T 45001-2020 (`79626S00252R101`, Valid until Nov 30, 2028)
+     - CNAS Test Report `2026FL017` (Hefei General Machinery Inspection Institute `CNAS L1598`, Model `DNY2000C`, Standard `JB/T 8102-2008`, 11 test parameters)
+  6. **`/cases`** (**Engineering Cases, Export Regions & Customer Collaboration**): 6-stage sludge & wastewater application pathways (`A-F`), 4 client buyer personas, 5 export markets, containerized DYB case study, customer factory inspections & IE Expo photos.
+  7. **`/news`** & **`/news/[slug]`** (**News**): Clean data-driven engineering briefings list (`News` label only — never `"Insights"`) with clean empty state & full article detail route.
+  8. **`/contact`** (**RFQ & Contact**): Left column with exact Wuxi address, phones `+86 139 5157 6026` & `+86 150 0618 7827`, `info@jindiglobal.com`, MOQ/lead-time guidance; right column with Quote Cart summary + low-friction RFQ form (Name, Business Email, Selected Equipment/Category, Project Message required; flowrate/sludge solids/company optional + 4-digit CAPTCHA input box UI + `/api/inquiries` submit handler).
+
+## 5. Strict Safety, Compliance & Authenticity Constraints (ZERO EXCEPTIONS)
+- **ZERO Warranty / Guarantee Wording**: Never use `warranty`, `warranties`, `guarantee`, `guaranteed`, or synonyms anywhere (copy, FAQ, metadata, specs, footer). State only neutral facts ("Technical support & spare-parts coordination per contract specifications").
+- **ZERO CJK Characters on Storefront**: Every visible character, spec, footer legal string (`© {currentYear} Wuxi Jindi Environmental Technic Co., Ltd. All rights reserved.`), metadata, and code comment rendered to users must be pure natural English (`[\u4e00-\u9fff]` strictly 0).
+- **No Internal Provenance / Audit Phrasing / Marketing Jargon**: Never write "provided by client", "verified against Excel", "PDF page", or the word `"B2B"` in customer-facing headings, copy, buttons, or SEO titles/descriptions.
+- **No E-Commerce Pricing/Checkout & No Fake News/Socials**: No prices, no cart checkout, no empty social link bars, no demo news posts.
+- **Important Fact Note**: The attached product photos are representative category samples; design data structures cleanly (`src/lib/catalog.ts`) so the full 19-model catalog and all 89 photos populate cleanly from structured data/backend. Never invent unverified partner company logos or certifications beyond ISO 9001, 14001, 45001, and CNAS Report `2026FL017`.

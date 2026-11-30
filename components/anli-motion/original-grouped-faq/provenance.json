@@ -1,0 +1,14 @@
+{
+  "implementation": "original",
+  "license": "MIT",
+  "reference": {
+    "url": "https://jieshilongglobal.com/#faq",
+    "role": "interaction-reference",
+    "observed": "2026-10-28"
+  },
+  "retained": "Independent viewport entry, grouped single-open accordion and rotating chevron. Updated to four vertically stacked topics with independent entry.",
+  "replaced": "All copy, branding, colours and implementation. No reference images, customer source or Q&A redistributed.",
+  "assets": "No external assets or fonts. Original chevron SVG.",
+  "dependencies": {},
+  "productionValidation": "unknown"
+}

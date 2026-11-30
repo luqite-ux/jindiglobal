@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "queries": [
+    {
+      "query": "scroll",
+      "at": "2026-11-30T11:32:11.950Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-scroll-motion",
+        "original-parallax-motion",
+        "original-header-motion"
+      ]
+    },
+    {
+      "query": "faq",
+      "at": "2026-11-30T11:37:06.621Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": []
+    },
+    {
+      "query": "hero",
+      "at": "2026-11-30T11:37:06.935Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-energy-hero",
+        "original-product-motion",
+        "original-hero-motion"
+      ]
+    },
+    {
+      "query": "",
+      "at": "2026-11-30T12:12:14.581Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-energy-hero",
+        "original-rail-motion",
+        "original-cinema-motion",
+        "original-fashion-motion",
+        "original-material-motion",
+        "original-machine-motion",
+        "original-product-motion",
+        "original-hero-motion",
+        "original-scroll-motion",
+        "original-cards-motion",
+        "original-hover-motion",
+        "original-image-motion",
+        "original-parallax-motion",
+        "original-text-motion",
+        "original-counter-motion",
+        "original-header-motion",
+        "original-menu-motion",
+        "original-cta-motion",
+        "original-accordion-motion",
+        "original-wipe-motion",
+        "original-ticker-motion",
+        "original-certificate-motion",
+        "original-why-us-bento"
+      ]
+    }
+  ],
+  "decision": "undecided",
+  "items": []
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "sectionId": "hero-carousel",
+      "query": "three.js 3d interactive industrial equipment process hero light white",
+      "candidates": [
+        {
+          "id": "original-energy-hero",
+          "productionReady": true,
+          "confidence": 0.78
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Customer supplied 3 specific 3840x1600 wide banners with distinct left/right negative-space safe zones; built custom Three.js light fluid stream overlay inspired by antigravity.google instead of generic wave canvas.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    },
+    {
+      "sectionId": "hero-quick-finder",
+      "query": "category search filter navigation",
+      "candidates": [
+        {
+          "id": "react-bits:card-nav",
+          "productionReady": true,
+          "confidence": 0.6
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Top hero bottom bar requires single-row pure-white hairline horizontal quick-jump pills & capacity search into /products without drawer nesting.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    },
+    {
+      "sectionId": "trust-heritage-strip",
+      "query": "metrics trust partners certifications gallery",
+      "candidates": [],
+      "decision": "no-match",
+      "reason": "No bespoke KPI strip component matched JB/T 10502/8102 standards and 2,000 m² workshop facts; authored pure-white architectural stat band.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    },
+    {
+      "sectionId": "equipment-categories-grid",
+      "query": "category search filter navigation",
+      "candidates": [
+        {
+          "id": "react-bits:card-nav",
+          "productionReady": true,
+          "confidence": 0.65
+        }
+      ],
+      "decision": "rejected",
+      "reason": "8 separation process families (RDS -> BD -> PT/JY) need an equal-height 4x2 pure-#FFFFFF visual category grid preserving uncropped equipment photos.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    },
+    {
+      "sectionId": "threejs-process-stage",
+      "query": "three.js 3d interactive industrial equipment process hero light white",
+      "candidates": [
+        {
+          "id": "animata:orbiting-items-3-d",
+          "productionReady": true,
+          "confidence": 0.55
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Need authentic 3D rotating drum screen, multi-roller belt filter press, heat-pump dryer, and 6-stage process flow in real Three.js WebGL rather than orbiting CSS cards.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    },
+    {
+      "sectionId": "featured-equipment-catalog",
+      "query": "product table specification filter tabs faq card",
+      "candidates": [
+        {
+          "id": "original-cards-motion",
+          "productionReady": true,
+          "confidence": 0.85
+        }
+      ],
+      "decision": "rejected",
+      "reason": "VIS-DOM-GEOMETRY-HARD-GATES forbids hiding dynamically filtered product ul>li lists with opacity:0; using direct accessible state filtering + native CSS transitions instead.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    },
+    {
+      "sectionId": "client-segments-and-cases",
+      "query": "metrics trust partners certifications gallery",
+      "candidates": [
+        {
+          "id": "react-bits:dome-gallery",
+          "productionReady": true,
+          "confidence": 0.52
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Real customer factory inspections and IE Expo booths require undistorted 4:3 clarity alongside export region summary rather than spherical distortion.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    },
+    {
+      "sectionId": "certifications-and-cnas-lab",
+      "query": "metrics trust partners certifications gallery",
+      "candidates": [
+        {
+          "id": "react-bits:dome-gallery",
+          "productionReady": true,
+          "confidence": 0.45
+        }
+      ],
+      "decision": "rejected",
+      "reason": "ISO 9001, 14001, 45001 and CNAS Report 2026FL017 must each be individually spotlighted with sharp readable certificate numbers and lightbox zoom.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    },
+    {
+      "sectionId": "grouped-engineering-faq",
+      "query": "product table specification filter tabs faq card",
+      "candidates": [
+        {
+          "id": "original-grouped-faq",
+          "productionReady": true,
+          "confidence": 0.92
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-grouped-faq",
+      "version": "1.0.0+2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
+      "packageHash": "2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
+      "location": "components/anli-motion/original-grouped-faq.tsx",
+      "importPath": "@/components/anli-motion/original-grouped-faq"
+    },
+    {
+      "sectionId": "engineering-rfq-contact",
+      "query": "contact inquiry rfq cta",
+      "candidates": [
+        {
+          "id": "original-cta-motion",
+          "productionReady": true,
+          "confidence": 0.72
+        }
+      ],
+      "decision": "rejected",
+      "reason": "Home RFQ block integrates 4-digit CAPTCHA image input, Quote Cart summary, and verified channels in a balanced two-column panel.",
+      "receipt": "anli_library:search_components:jindiglobal-20261130"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "eyebrow": "Procurement & Engineering FAQ",
+  "title": "Answers before you request a quote",
+  "description": "Sizing inputs, manufacturing schedule, testing standards and export collaboration.",
+  "note": "One open question per topic. Tab, Enter, Space and Arrow keys supported.",
+  "groups": [
+    {
+      "title": "Procurement",
+      "items": [
+        {
+          "question": "What is the minimum order quantity?",
+          "answer": "MOQ is 1 unit. OEM and ODM configurations are supported."
+        },
+        {
+          "question": "What are typical delivery times?",
+          "answer": "Standard delivery is 30-60 days, based on a 60 calendar day build schedule for custom units."
+        },
+        {
+          "question": "Which regions do you export to?",
+          "answer": "North America, Russia, the Middle East, Southeast Asia and West Asia."
+        },
+        {
+          "question": "Can third parties inspect equipment before shipment?",
+          "answer": "Yes. Third-party inspection and factory QC reports are supported."
+        }
+      ]
+    },
+    {
+      "title": "Engineering",
+      "items": [
+        {
+          "question": "What information do you need to size a belt filter press?",
+          "answer": "Sludge type, solids concentration, daily volume or flowrate, target cake dryness and available floor space."
+        },
+        {
+          "question": "Which standards apply to your belt filter presses?",
+          "answer": "Our principals presided over JB/T 10502 and JB/T 8102. A DNY2000C unit was tested to JB/T 8102-2008 under CNAS Report 2026FL017."
+        },
+        {
+          "question": "What is the design service life?",
+          "answer": "Equipment is designed for a 15-year service life."
+        },
+        {
+          "question": "What support follows delivery?",
+          "answer": "Technical support & spare-parts coordination per contract specifications."
+        }
+      ]
+    }
+  ]
+}
