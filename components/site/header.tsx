@@ -31,8 +31,9 @@ export function Header({
   const [mobileProductsOpen, setMobileProductsOpen] = useState(false)
   const megaTriggerRef = useRef<HTMLButtonElement | null>(null)
   const megaContainerRef = useRef<HTMLDivElement | null>(null)
+  const mobileTriggerRef = useRef<HTMLButtonElement | null>(null)
   const headerRef = useRef<HTMLElement | null>(null)
-  const hoverOpenedAtRef = useRef<number>(0)
+  const openedByHoverRef = useRef<boolean>(false)
   const { codes, setOpen } = useQuote()
 
   const ctaLabel =
@@ -47,6 +48,7 @@ export function Header({
   const ctaStyle = siteTypographyStyle(navStyles, 'cta_label')
 
   useEffect(() => {
+    openedByHoverRef.current = false
     setMegaOpen(false)
     setSuppressedUntilLeave(false)
     setMobileOpen(false)
@@ -66,12 +68,14 @@ export function Header({
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         if (megaOpen) {
+          openedByHoverRef.current = false
           setMegaOpen(false)
           megaTriggerRef.current?.focus()
         }
         if (mobileOpen) {
           setMobileOpen(false)
           setMobileProductsOpen(false)
+          mobileTriggerRef.current?.focus()
         }
       }
     }
@@ -79,6 +83,7 @@ export function Header({
       const target = event.target as Node | null
       if (!target) return
       if (megaOpen && megaContainerRef.current && !megaContainerRef.current.contains(target)) {
+        openedByHoverRef.current = false
         setMegaOpen(false)
       }
       if (mobileOpen && headerRef.current && !headerRef.current.contains(target)) {
@@ -110,11 +115,12 @@ export function Header({
                   className="relative"
                   onMouseEnter={() => {
                     if (!megaOpen && !suppressedUntilLeave) {
-                      hoverOpenedAtRef.current = Date.now()
+                      openedByHoverRef.current = true
                       setMegaOpen(true)
                     }
                   }}
                   onMouseLeave={() => {
+                    openedByHoverRef.current = false
                     setMegaOpen(false)
                     setSuppressedUntilLeave(false)
                   }}
@@ -126,9 +132,12 @@ export function Header({
                     aria-controls="products-mega-menu"
                     onClick={() => {
                       setSuppressedUntilLeave(false)
-                      if (megaOpen && Date.now() - hoverOpenedAtRef.current < 350) {
+                      if (megaOpen && openedByHoverRef.current) {
+                        // Convert transient hover-open into explicit click-open without toggling closed
+                        openedByHoverRef.current = false
                         return
                       }
+                      openedByHoverRef.current = false
                       setMegaOpen((v) => !v)
                     }}
                     className={`inline-flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium transition-colors ${
@@ -156,6 +165,7 @@ export function Header({
                           <Link
                             href="/products"
                             onClick={() => {
+                              openedByHoverRef.current = false
                               setMegaOpen(false)
                               setSuppressedUntilLeave(true)
                             }}
@@ -170,6 +180,7 @@ export function Header({
                               key={cat.slug}
                               href={`/products?category=${cat.slug}`}
                               onClick={() => {
+                                openedByHoverRef.current = false
                                 setMegaOpen(false)
                                 setSuppressedUntilLeave(true)
                               }}
@@ -235,6 +246,7 @@ export function Header({
           </Link>
 
           <button
+            ref={mobileTriggerRef}
             type="button"
             onClick={() => setMobileOpen((v) => !v)}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
