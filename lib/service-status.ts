@@ -37,7 +37,7 @@ export async function isWebsiteServiceAvailable(_request?: NextRequest): Promise
       version?: unknown
     } | null
     const expectedVer = Number(SERVICE_GUARD_VERSION)
-    if (!payload || Number(payload.version) !== expectedVer) return true
+    if (!payload || payload.version !== 1 || Number(payload.version) !== expectedVer) return true
     if (payload.available === false && payload.status === 'expired') {
       return false
     }
