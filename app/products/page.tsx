@@ -9,7 +9,7 @@ import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'All 19 Wastewater & Sludge Treatment Equipment Series',
+  title: '19 Sludge Treatment Equipment Series',
   description:
     'Browse 8 categories and 19 stainless steel models across rotary drum fine screens, clarifier scrapers, lamella clarifiers, thickeners, belt presses, and heat-pump dryers.',
   alternates: { canonical: `${SITE_URL}/products` },

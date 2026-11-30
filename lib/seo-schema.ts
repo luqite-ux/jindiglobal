@@ -80,7 +80,31 @@ export function buildProductSchema(input: {
   sku?: string
   category?: string
   brand?: string
+  specs?: Record<string, string>
 }) {
+  const specProps = Object.entries(input.specs ?? {})
+    .filter(([k, v]) => k.trim() && String(v).trim())
+    .slice(0, 20)
+    .map(([name, value]) => ({
+      '@type': 'PropertyValue',
+      name,
+      value: String(value),
+    }))
+  const additionalProperty =
+    specProps.length > 0
+      ? specProps
+      : [
+          {
+            '@type': 'PropertyValue',
+            name: 'Model',
+            value: input.sku || input.name,
+          },
+          {
+            '@type': 'PropertyValue',
+            name: 'Construction Material',
+            value: 'SS304 / SS316L Stainless Steel',
+          },
+        ]
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -94,6 +118,7 @@ export function buildProductSchema(input: {
       '@type': 'Brand',
       name: input.brand || 'Jindi Environmental',
     },
+    additionalProperty,
   }
 }
 

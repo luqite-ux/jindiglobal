@@ -26,8 +26,11 @@ export const dynamic = 'force-dynamic'
 
 export async function generateMetadata(): Promise<Metadata> {
   const cmsMeta = await siteContentMetadata('/', 'en')
+  const rawTitle = cmsMeta.title || 'Sludge Dewatering Equipment | Wuxi Jindi'
   return {
-    title: cmsMeta.title || 'Sludge Dewatering & Wastewater Equipment | Jindi Environmental',
+    title: {
+      absolute: rawTitle.length > 62 ? `${rawTitle.slice(0, 59).trimEnd()}...` : rawTitle,
+    },
     description:
       cmsMeta.description ||
       'Wuxi Jindi Environmental Technic Co., Ltd. engineers rotary drum screens, clarifiers, belt filter presses, thickener-presses, dosing units, and low-temperature belt dryers.',

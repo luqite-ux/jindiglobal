@@ -8,7 +8,7 @@ import { EXPORT_REGIONS } from '@/lib/data/site'
 import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
 
 export const metadata: Metadata = {
-  title: 'Application Pathways, Client Collaborations & Exhibition Records',
+  title: 'Application Pathways, Cases & Exports',
   description:
     'Municipal and industrial wastewater treatment pathways A–F, buyer partnerships, IE Expo W4-D17 consultations, and international client inspection delegations.',
   alternates: { canonical: `${SITE_URL}/cases` },

@@ -24,8 +24,10 @@ export async function generateMetadata({
   const { slug } = await params
   const dbProd = await fetchProductBySlug(slug, 'en')
   if (!dbProd) return { title: 'Equipment Not Found' }
+  const rawTitle = dbProd.seoTitle || `${dbProd.name} (${dbProd.model})`
+  const conciseTitle = rawTitle.length > 54 ? `${rawTitle.slice(0, 51).trimEnd()}...` : rawTitle
   return {
-    title: dbProd.seoTitle || `${dbProd.name} (${dbProd.model})`,
+    title: conciseTitle,
     description: dbProd.seoDescription || dbProd.description,
     alternates: { canonical: `${SITE_URL}/products/${dbProd.slug}` },
     openGraph: {
@@ -79,6 +81,7 @@ export default async function ProductDetailPage({
     image: product.images[0],
     sku: product.code,
     category: category?.name ?? product.category,
+    specs: product.specs,
   })
 
   return (

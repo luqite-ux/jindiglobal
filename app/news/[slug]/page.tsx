@@ -18,8 +18,10 @@ export async function generateMetadata({
   const { slug } = await params
   const post = await fetchArticleBySlug(slug, 'en')
   if (!post) return { title: 'Article Not Found' }
+  const rawTitle = post.seoTitle || post.title
+  const conciseTitle = rawTitle.length > 54 ? `${rawTitle.slice(0, 51).trimEnd()}...` : rawTitle
   return {
-    title: post.seoTitle || post.title,
+    title: conciseTitle,
     description: post.seoDescription || post.excerpt,
     alternates: { canonical: `${SITE_URL}/news/${post.slug}` },
     openGraph: {

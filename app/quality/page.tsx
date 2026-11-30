@@ -7,7 +7,7 @@ import { galleryScenes } from '@/lib/data/content'
 import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
 
 export const metadata: Metadata = {
-  title: 'ISO 9001, 14001, 45001 & CNAS Report 2026FL017 Quality Verification',
+  title: 'ISO 9001/14001/45001 & CNAS 2026FL017',
   description:
     'Inspect full ISO 9001, ISO 14001, ISO 45001 certificates and third-party CNAS L1598 laboratory test report 2026FL017 for Model DNY2000C under JB/T 8102-2008.',
   alternates: { canonical: `${SITE_URL}/quality` },

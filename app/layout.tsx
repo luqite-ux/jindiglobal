@@ -37,7 +37,7 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(SITE_URL),
     title: {
       default: `${settings.seoTitle || SITE.legalName}`,
-      template: `%s | Wuxi Jindi Environmental`,
+      template: `%s | JINDI`,
     },
     description: settings.seoDescription || SITE.description,
     keywords: [
