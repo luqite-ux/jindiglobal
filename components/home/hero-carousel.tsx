@@ -126,7 +126,7 @@ export function HeroCarousel({
                   alt={s.headline}
                   width={1920}
                   height={1080}
-                  loading={i === 0 ? 'eager' : 'lazy'}
+                  loading="eager"
                   fetchPriority={i === 0 ? 'high' : undefined}
                   className="h-full w-full object-cover object-center"
                 />
@@ -160,7 +160,7 @@ export function HeroCarousel({
                   alt={s.headline}
                   width={1200}
                   height={750}
-                  loading={i === 0 ? 'eager' : 'lazy'}
+                  loading="eager"
                   fetchPriority={i === 0 ? 'high' : undefined}
                   className={`h-full w-full object-cover ${s.mobileObjectPosition}`}
                 />
