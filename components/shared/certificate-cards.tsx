@@ -40,59 +40,81 @@ export function CertificateCards({
               </div>
 
               {showGallery && (
-                <div className={`mt-4 grid gap-3 ${cert.secondaryImage ? 'grid-cols-2' : 'grid-cols-1'}`}>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setActive({ cert, imageSrc: cert.image, label: cert.title })
+                <div className="mt-4 flex flex-col gap-4 sm:flex-row sm:items-start">
+                  <div
+                    className={
+                      cert.secondaryImage
+                        ? 'grid shrink-0 grid-cols-2 gap-3 sm:w-[272px]'
+                        : 'w-[144px] shrink-0 sm:w-[152px]'
                     }
-                    className="group relative flex h-44 w-full items-center justify-center overflow-hidden rounded-lg border border-[#E2E8F0] bg-white p-2 text-left transition-colors hover:border-[#005EB8]"
                   >
-                    <img
-                      src={cert.image}
-                      alt={cert.title}
-                      width={600}
-                      height={800}
-                      loading={prioritizeFirst && idx === 0 ? 'eager' : 'lazy'}
-                      fetchPriority={prioritizeFirst && idx === 0 ? 'high' : undefined}
-                      className="h-full w-full object-contain"
-                    />
-                    <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-white px-2.5 py-1 text-[11px] font-medium text-[#0F172A] shadow-sm transition-colors group-hover:border-[#005EB8] group-hover:text-[#005EB8]">
-                      <ZoomIn className="size-3.5" />
-                      {cert.secondaryImage ? 'Page 1 Cover' : 'Inspect Scan'}
-                    </span>
-                  </button>
-
-                  {cert.secondaryImage ? (
                     <button
                       type="button"
                       onClick={() =>
-                        setActive({
-                          cert,
-                          imageSrc: cert.secondaryImage!,
-                          label: `${cert.title} — ${cert.secondaryCaption || 'Page 2'}`,
-                        })
+                        setActive({ cert, imageSrc: cert.image, label: cert.title })
                       }
-                      className="group relative flex h-44 w-full items-center justify-center overflow-hidden rounded-lg border border-[#E2E8F0] bg-white p-2 text-left transition-colors hover:border-[#005EB8]"
+                      className="group relative block aspect-[3/4] w-full overflow-hidden rounded-lg border border-[#E2E8F0] bg-white p-1 text-left transition-colors hover:border-[#005EB8]"
                     >
                       <img
-                        src={cert.secondaryImage}
-                        alt={cert.secondaryCaption || `${cert.title} Page 2`}
+                        src={cert.image}
+                        alt={cert.title}
                         width={600}
-                        height={800}
-                        loading="lazy"
+                        height={840}
+                        loading={prioritizeFirst && idx === 0 ? 'eager' : 'lazy'}
+                        fetchPriority={prioritizeFirst && idx === 0 ? 'high' : undefined}
                         className="h-full w-full object-contain"
                       />
-                      <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-white px-2.5 py-1 text-[11px] font-medium text-[#0F172A] shadow-sm transition-colors group-hover:border-[#005EB8] group-hover:text-[#005EB8]">
-                        <ZoomIn className="size-3.5" />
-                        Page 2 Params
+                      <span className="absolute right-1.5 bottom-1.5 inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-white/95 px-2 py-0.5 text-[10px] font-medium text-[#0F172A] shadow-xs transition-colors group-hover:border-[#005EB8] group-hover:text-[#005EB8]">
+                        <ZoomIn className="size-3" />
+                        {cert.secondaryImage ? 'Page 1' : 'Inspect'}
                       </span>
                     </button>
-                  ) : null}
+
+                    {cert.secondaryImage ? (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setActive({
+                            cert,
+                            imageSrc: cert.secondaryImage!,
+                            label: `${cert.title} — ${cert.secondaryCaption || 'Page 2'}`,
+                          })
+                        }
+                        className="group relative block aspect-[3/4] w-full overflow-hidden rounded-lg border border-[#E2E8F0] bg-white p-1 text-left transition-colors hover:border-[#005EB8]"
+                      >
+                        <img
+                          src={cert.secondaryImage}
+                          alt={cert.secondaryCaption || `${cert.title} Page 2`}
+                          width={600}
+                          height={840}
+                          loading="lazy"
+                          className="h-full w-full object-contain"
+                        />
+                        <span className="absolute right-1.5 bottom-1.5 inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-white/95 px-2 py-0.5 text-[10px] font-medium text-[#0F172A] shadow-xs transition-colors group-hover:border-[#005EB8] group-hover:text-[#005EB8]">
+                          <ZoomIn className="size-3" />
+                          Page 2
+                        </span>
+                      </button>
+                    ) : null}
+                  </div>
+
+                  <div className="min-w-0 flex-1 space-y-3">
+                    <p className="text-sm leading-relaxed text-[#475569]">{cert.summary}</p>
+                    <button
+                      type="button"
+                      onClick={() => setActive({ cert, imageSrc: cert.image, label: cert.title })}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#CBD5E1] bg-white px-3.5 py-1.5 text-xs font-medium text-[#0F172A] transition-colors hover:border-[#005EB8] hover:text-[#005EB8]"
+                    >
+                      <ZoomIn className="size-3.5 text-[#005EB8]" />
+                      View Full Certificate Scan
+                    </button>
+                  </div>
                 </div>
               )}
 
-              <p className="mt-4 text-sm leading-relaxed text-[#475569]">{cert.summary}</p>
+              {!showGallery && (
+                <p className="mt-4 text-sm leading-relaxed text-[#475569]">{cert.summary}</p>
+              )}
 
               <dl className="mt-4 divide-y divide-[#E2E8F0] border-t border-[#E2E8F0] text-sm">
                 {cert.rows.map((r) => (

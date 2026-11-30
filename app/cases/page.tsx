@@ -122,19 +122,23 @@ export default function CasesPage() {
               eyebrow="IE Expo China · Booth W4-D17"
               title="Environmental Exhibition & Technical Consultations"
             />
-            <div className="grid gap-6 md:grid-cols-3">
+            <div className="grid gap-6 md:grid-cols-6">
               {exhibitions.map((item, idx) => (
-                <RevealSection key={item.id} delayMs={(idx % 3) * 55} className="h-full">
-                  <figure className="h-full overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
+                <RevealSection
+                  key={item.id}
+                  delayMs={(idx % 3) * 55}
+                  className={`h-full ${idx < 2 ? 'md:col-span-3' : 'md:col-span-2'}`}
+                >
+                  <figure className="flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
                     <img
                       src={item.src}
                       alt={item.caption}
                       width={800}
                       height={600}
                       loading="lazy"
-                      className="aspect-[4/3] w-full object-cover"
+                      className={`${idx < 2 ? 'aspect-[16/10]' : 'aspect-[4/3]'} w-full object-cover`}
                     />
-                    <figcaption className="p-5">
+                    <figcaption className="flex-1 p-5">
                       <p className="font-display text-base font-medium text-[#0F172A]">{item.title}</p>
                       <p className="mt-1 text-sm text-[#475569]">{item.caption}</p>
                     </figcaption>

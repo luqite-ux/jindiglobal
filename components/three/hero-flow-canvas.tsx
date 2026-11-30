@@ -8,9 +8,9 @@ interface Props {
   zone: 'left' | 'right'
 }
 
-const COUNT = 520
-const LINES = 7
-const SEG = 90
+const COUNT = 320
+const LINES = 5
+const SEG = 84
 
 export function JindiHeroFlowCanvas({ paused, zone }: Props) {
   const ref = useRef<HTMLDivElement>(null)
@@ -76,7 +76,7 @@ export function JindiHeroFlowCanvas({ paused, zone }: Props) {
     pGeo.setAttribute('color', new THREE.BufferAttribute(col, 3))
     const points = new THREE.Points(
       pGeo,
-      new THREE.PointsMaterial({ size: 5, vertexColors: true, map: dot, transparent: true, opacity: 0.8, depthWrite: false, sizeAttenuation: false, alphaTest: 0.02 }),
+      new THREE.PointsMaterial({ size: 4, vertexColors: true, map: dot, transparent: true, opacity: 0.42, depthWrite: false, sizeAttenuation: false, alphaTest: 0.02 }),
     )
     scene.add(points)
 
@@ -86,13 +86,13 @@ export function JindiHeroFlowCanvas({ paused, zone }: Props) {
     const idx: number[] = []
     for (let l = 0; l < LINES; l++) for (let s = 0; s < SEG - 1; s++) idx.push(l * SEG + s, l * SEG + s + 1)
     lineGeo.setIndex(idx)
-    const lines = new THREE.LineSegments(lineGeo, new THREE.LineBasicMaterial({ color: 0x0ea5e9, transparent: true, opacity: 0.28 }))
+    const lines = new THREE.LineSegments(lineGeo, new THREE.LineBasicMaterial({ color: 0x0ea5e9, transparent: true, opacity: 0.16 }))
     scene.add(lines)
 
-    const laneY = (l: number) => -0.62 + (l / (LINES - 1)) * 1.24
-    const wave = (x: number, l: number, t: number) => laneY(l) + Math.sin(x * 3.2 + t * 0.7 + l * 0.9) * 0.07 + Math.sin(x * 1.3 - t * 0.4 + l) * 0.05
+    const laneY = (l: number) => -0.94 + (l / (LINES - 1)) * 0.42
+    const wave = (x: number, l: number, t: number) => laneY(l) + Math.sin(x * 2.8 + t * 0.65 + l * 0.85) * 0.045 + Math.sin(x * 1.2 - t * 0.35 + l) * 0.03
 
-    const range = () => (zoneRef.current === 'left' ? [-0.97, -0.05] : [0.1, 0.97])
+    const range = () => (zoneRef.current === 'left' ? [-0.98, 0.25] : [-0.25, 0.98])
 
     const fill = (t: number) => {
       const [x0, x1] = range()

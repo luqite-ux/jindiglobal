@@ -38,21 +38,21 @@ export function ProductCard({
 
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-center justify-between gap-2 text-xs text-[#64748B]">
-          <span>{category?.name ?? product.category ?? product.stage}</span>
-          <span className="font-mono">{product.stage}</span>
+          <span className="truncate">{category?.name ?? product.category ?? product.stage}</span>
+          <span className="shrink-0 font-mono">{product.stage}</span>
         </div>
 
-        <h3 className="mt-2 font-display text-lg font-medium leading-snug tracking-tight text-[#0F172A]">
-          <Link href={`/products/${product.slug}`} className="hover:text-[#005EB8] transition-colors">
+        <h3 className="mt-2 min-h-[3.25rem] font-display text-lg font-medium leading-snug tracking-tight text-[#0F172A]">
+          <Link href={`/products/${product.slug}`} className="line-clamp-2 hover:text-[#005EB8] transition-colors">
             {product.name}
           </Link>
         </h3>
 
-        <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-[#475569]">
+        <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-[#475569]">
           {product.tagline}
         </p>
 
-        <dl className="mt-4 grid grid-cols-2 gap-3 border-t border-[#E2E8F0] pt-4 text-xs">
+        <dl className="mt-auto grid grid-cols-2 gap-3 border-t border-[#E2E8F0] pt-4 text-xs">
           <div>
             <dt className="font-mono text-[#64748B]">Capacity</dt>
             <dd className="mt-0.5 font-medium text-[#0F172A]">{formatCapacity(product)}</dd>
@@ -63,7 +63,7 @@ export function ProductCard({
           </div>
         </dl>
 
-        <div className="mt-auto flex items-center justify-between gap-2 border-t border-[#E2E8F0] pt-4">
+        <div className="mt-4 flex items-center justify-between gap-2 border-t border-[#E2E8F0] pt-4">
           <AddToQuoteButton code={product.code} variant="outline" size="sm" />
           <Link
             href={`/products/${product.slug}`}

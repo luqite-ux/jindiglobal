@@ -53,18 +53,32 @@ export function Footer({
             <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
               Equipment Lines
             </p>
-            <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-              {categories.map((cat) => (
-                <li key={cat.slug}>
-                  <Link
-                    href={`/products?category=${cat.slug}`}
-                    className="text-sm text-[#475569] hover:text-[#005EB8] transition-colors"
-                  >
-                    {cat.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <div className="mt-4 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
+              <ul className="space-y-2">
+                {categories.slice(0, Math.ceil(categories.length / 2)).map((cat) => (
+                  <li key={cat.slug}>
+                    <Link
+                      href={`/products?category=${cat.slug}`}
+                      className="block text-sm leading-snug text-[#475569] hover:text-[#005EB8] transition-colors"
+                    >
+                      {cat.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <ul className="space-y-2">
+                {categories.slice(Math.ceil(categories.length / 2)).map((cat) => (
+                  <li key={cat.slug}>
+                    <Link
+                      href={`/products?category=${cat.slug}`}
+                      className="block text-sm leading-snug text-[#475569] hover:text-[#005EB8] transition-colors"
+                    >
+                      {cat.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
           <div className="lg:col-span-2">

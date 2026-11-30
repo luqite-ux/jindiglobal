@@ -103,14 +103,14 @@ export function ProductBrowser({
                 <button
                   type="button"
                   onClick={() => setCategorySlug(c.slug)}
-                  className={`flex w-full items-center justify-between gap-2 rounded-md px-2.5 py-1.5 text-left text-sm transition-colors ${
+                  className={`flex w-full items-start justify-between gap-2 rounded-md px-2.5 py-1.5 text-left text-sm transition-colors ${
                     categorySlug === c.slug
                       ? 'border border-[#005EB8] bg-white font-medium text-[#005EB8]'
                       : 'text-[#475569] hover:bg-white hover:text-[#0F172A]'
                   }`}
                 >
-                  <span className="truncate">{c.name}</span>
-                  <span className="font-mono text-xs">{count}</span>
+                  <span className="leading-snug">{c.name}</span>
+                  <span className="shrink-0 pt-0.5 font-mono text-xs">{count}</span>
                 </button>
               </li>
             )
