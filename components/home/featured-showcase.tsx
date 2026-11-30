@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
+import { RevealSection } from '@/components/shared/reveal-section'
 import { formatCapacity, type Category, type Product } from '@/lib/catalog-adapter'
 
 export function FeaturedShowcase({
@@ -37,24 +38,25 @@ export function FeaturedShowcase({
         {featured.map((p, idx) => {
           const isActive = idx === active
           return (
-            <button
-              key={p.slug}
-              type="button"
-              onClick={() => setActive(idx)}
-              className={`group rounded-xl border p-4 text-left transition-colors ${
-                isActive
-                  ? 'border-[#005EB8] bg-white shadow-xs'
-                  : 'border-[#E2E8F0] bg-white hover:border-[#005EB8]'
-              }`}
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="font-mono text-xs font-semibold text-[#005EB8]">{p.code}</span>
-                <span className="font-mono text-xs text-[#64748B]">{formatCapacity(p)}</span>
-              </div>
-              <p className="mt-1 font-display text-base font-medium text-[#0F172A]">
-                {p.name}
-              </p>
-            </button>
+            <RevealSection key={p.slug} delayMs={(idx % 3) * 45}>
+              <button
+                type="button"
+                onClick={() => setActive(idx)}
+                className={`group w-full rounded-xl border p-4 text-left transition-colors ${
+                  isActive
+                    ? 'border-[#005EB8] bg-white shadow-xs'
+                    : 'border-[#E2E8F0] bg-white hover:border-[#005EB8]'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-mono text-xs font-semibold text-[#005EB8]">{p.code}</span>
+                  <span className="font-mono text-xs text-[#64748B]">{formatCapacity(p)}</span>
+                </div>
+                <p className="mt-1 font-display text-base font-medium text-[#0F172A]">
+                  {p.name}
+                </p>
+              </button>
+            </RevealSection>
           )
         })}
       </div>

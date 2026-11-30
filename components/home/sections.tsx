@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ArrowRight, Check, Factory, Globe2, ShieldCheck, Calendar } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { CertificateCards } from '@/components/shared/certificate-cards'
+import { RevealSection } from '@/components/shared/reveal-section'
 import { RfqForm } from '@/components/shared/rfq-form'
 import { SectionHeading } from '@/components/shared/section-heading'
 import { OriginalGroupedFaqMotion } from '@/components/anli-motion/original-grouped-faq'
@@ -47,46 +48,47 @@ export function CategoryGridSection({
         />
 
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {categories.map((cat) => {
+          {categories.map((cat, idx) => {
             const catProds = products.filter((p) => p.categorySlug === cat.slug)
             const cover = catProds[0]?.images[0]
             return (
-              <Link
-                key={cat.slug}
-                href={`/products?category=${cat.slug}`}
-                className="group flex flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white transition-colors hover:border-[#005EB8]"
-              >
-                <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
-                  {cover ? (
-                    <img
-                      src={cover}
-                      alt={cat.name}
-                      width={640}
-                      height={480}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                  ) : null}
-                  <span className="absolute top-3 left-3 rounded-md bg-white/95 px-2 py-0.5 font-mono text-[11px] font-semibold text-[#005EB8]">
-                    Stage {cat.pathway}
-                  </span>
-                </div>
-                <div className="flex flex-1 flex-col p-5">
-                  <div className="flex items-center justify-between gap-2 text-xs text-[#64748B]">
-                    <span>{cat.stage}</span>
-                    <span className="font-mono">{catProds.length} models</span>
+              <RevealSection key={cat.slug} delayMs={(idx % 4) * 55} className="h-full">
+                <Link
+                  href={`/products?category=${cat.slug}`}
+                  className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white transition-colors hover:border-[#005EB8]"
+                >
+                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
+                    {cover ? (
+                      <img
+                        src={cover}
+                        alt={cat.name}
+                        width={640}
+                        height={480}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
+                    ) : null}
+                    <span className="absolute top-3 left-3 rounded-md bg-white/95 px-2 py-0.5 font-mono text-[11px] font-semibold text-[#005EB8]">
+                      Stage {cat.pathway}
+                    </span>
                   </div>
-                  <h3 className="mt-1.5 font-display text-lg font-medium tracking-tight text-[#0F172A] group-hover:text-[#005EB8]">
-                    {cat.name}
-                  </h3>
-                  <p className="mt-1.5 line-clamp-2 text-sm text-[#475569]">{cat.tagline}</p>
-                  {catProds[0] ? (
-                    <p className="mt-auto pt-4 font-mono text-xs text-[#005EB8]">
-                      e.g. {catProds[0].code} · {formatCapacity(catProds[0])} →
-                    </p>
-                  ) : null}
-                </div>
-              </Link>
+                  <div className="flex flex-1 flex-col p-5">
+                    <div className="flex items-center justify-between gap-2 text-xs text-[#64748B]">
+                      <span>{cat.stage}</span>
+                      <span className="font-mono">{catProds.length} models</span>
+                    </div>
+                    <h3 className="mt-1.5 font-display text-lg font-medium tracking-tight text-[#0F172A] group-hover:text-[#005EB8]">
+                      {cat.name}
+                    </h3>
+                    <p className="mt-1.5 line-clamp-2 text-sm text-[#475569]">{cat.tagline}</p>
+                    {catProds[0] ? (
+                      <p className="mt-auto pt-4 font-mono text-xs text-[#005EB8]">
+                        e.g. {catProds[0].code} · {formatCapacity(catProds[0])} →
+                      </p>
+                    ) : null}
+                  </div>
+                </Link>
+              </RevealSection>
             )
           })}
         </div>
@@ -319,11 +321,13 @@ export function BuyerPersonasSection() {
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
-            {personas.map((persona) => (
-              <div key={persona.title} className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-                <h3 className="font-display text-lg font-medium text-[#0F172A]">{persona.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#475569]">{persona.body}</p>
-              </div>
+            {personas.map((persona, idx) => (
+              <RevealSection key={persona.title} delayMs={(idx % 2) * 55} className="h-full">
+                <div className="h-full rounded-xl border border-[#E2E8F0] bg-white p-6">
+                  <h3 className="font-display text-lg font-medium text-[#0F172A]">{persona.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#475569]">{persona.body}</p>
+                </div>
+              </RevealSection>
             ))}
             <div className="sm:col-span-2 overflow-hidden rounded-xl border border-[#E2E8F0] bg-white grid sm:grid-cols-2">
               <img
@@ -369,40 +373,42 @@ export function NewsHighlightsSection({ articles }: { articles: DbArticle[] }) {
         />
 
         <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {top.map((post) => (
-            <article key={post.id} className="flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white transition-colors hover:border-[#005EB8]">
-              {post.featuredImage ? (
-                <Link href={`/news/${post.slug}`} className="block aspect-[16/10] w-full overflow-hidden bg-white">
-                  <img
-                    src={post.featuredImage}
-                    alt={post.title}
-                    width={800}
-                    height={500}
-                    loading="lazy"
-                    className="h-full w-full object-cover"
-                  />
-                </Link>
-              ) : null}
-              <div className="flex flex-1 flex-col p-6">
-                {post.publishedAt ? (
-                  <p className="inline-flex items-center gap-1.5 font-mono text-xs text-[#64748B]">
-                    <Calendar className="size-3.5" />
-                    {post.publishedAt.slice(0, 10)}
-                  </p>
+          {top.map((post, idx) => (
+            <RevealSection key={post.id} delayMs={idx * 60} className="h-full">
+              <article className="flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white transition-colors hover:border-[#005EB8]">
+                {post.featuredImage ? (
+                  <Link href={`/news/${post.slug}`} className="block aspect-[16/10] w-full overflow-hidden bg-white">
+                    <img
+                      src={post.featuredImage}
+                      alt={post.title}
+                      width={800}
+                      height={500}
+                      loading="lazy"
+                      className="h-full w-full object-cover"
+                    />
+                  </Link>
                 ) : null}
-                <h3 className="mt-2 font-display text-lg font-medium leading-snug text-[#0F172A] line-clamp-2">
-                  <Link href={`/news/${post.slug}`} className="hover:text-[#005EB8]">
-                    {post.title}
-                  </Link>
-                </h3>
-                <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#475569]">{post.excerpt}</p>
-                <div className="mt-auto pt-4">
-                  <Link href={`/news/${post.slug}`} className="text-sm font-medium text-[#005EB8] hover:underline">
-                    Read Engineering Note →
-                  </Link>
+                <div className="flex flex-1 flex-col p-6">
+                  {post.publishedAt ? (
+                    <p className="inline-flex items-center gap-1.5 font-mono text-xs text-[#64748B]">
+                      <Calendar className="size-3.5" />
+                      {post.publishedAt.slice(0, 10)}
+                    </p>
+                  ) : null}
+                  <h3 className="mt-2 font-display text-lg font-medium leading-snug text-[#0F172A] line-clamp-2">
+                    <Link href={`/news/${post.slug}`} className="hover:text-[#005EB8]">
+                      {post.title}
+                    </Link>
+                  </h3>
+                  <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#475569]">{post.excerpt}</p>
+                  <div className="mt-auto pt-4">
+                    <Link href={`/news/${post.slug}`} className="text-sm font-medium text-[#005EB8] hover:underline">
+                      Read Engineering Note →
+                    </Link>
+                  </div>
                 </div>
-              </div>
-            </article>
+              </article>
+            </RevealSection>
           ))}
         </div>
       </div>

@@ -4,6 +4,7 @@ import { notFound, permanentRedirect } from 'next/navigation'
 import { ArrowLeft, CheckCircle2, ShieldCheck } from 'lucide-react'
 import { AddToQuoteButton } from '@/components/quote/add-to-quote'
 import { ProductCard } from '@/components/shared/product-card'
+import { RevealSection } from '@/components/shared/reveal-section'
 import { ProductGallery, VisualDetails } from '@/components/products/product-gallery'
 import { RfqForm } from '@/components/shared/rfq-form'
 import { ProcessLabLazy } from '@/components/three/process-lab-lazy'
@@ -153,98 +154,110 @@ export default async function ProductDetailPage({
           </div>
         </div>
 
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
-          {product.features.length > 0 ? (
-            <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-              <h2 className="font-display text-lg font-medium text-[#0F172A]">Design Highlights</h2>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
-                {product.features.map((f) => (
-                  <li key={f} className="flex items-start gap-2">
-                    <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
-                    <span>{f}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : null}
+        <RevealSection>
+          <div className="mt-14 grid gap-6 md:grid-cols-3">
+            {product.features.length > 0 ? (
+              <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
+                <h2 className="font-display text-lg font-medium text-[#0F172A]">Design Highlights</h2>
+                <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
+                  {product.features.map((f) => (
+                    <li key={f} className="flex items-start gap-2">
+                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
+                      <span>{f}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
 
-          {product.applications.length > 0 ? (
-            <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-              <h2 className="font-display text-lg font-medium text-[#0F172A]">Process Applications</h2>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
-                {product.applications.map((a) => (
-                  <li key={a} className="flex items-start gap-2">
-                    <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
-                    <span>{a}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : null}
+            {product.applications.length > 0 ? (
+              <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
+                <h2 className="font-display text-lg font-medium text-[#0F172A]">Process Applications</h2>
+                <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
+                  {product.applications.map((a) => (
+                    <li key={a} className="flex items-start gap-2">
+                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
+                      <span>{a}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
 
-          {product.advantages.length > 0 ? (
-            <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-              <h2 className="font-display text-lg font-medium text-[#0F172A]">Engineering Details</h2>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
-                {product.advantages.map((d) => (
-                  <li key={d} className="flex items-start gap-2">
-                    <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
-                    <span>{d}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : null}
-        </div>
+            {product.advantages.length > 0 ? (
+              <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
+                <h2 className="font-display text-lg font-medium text-[#0F172A]">Engineering Details</h2>
+                <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
+                  {product.advantages.map((d) => (
+                    <li key={d} className="flex items-start gap-2">
+                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
+                      <span>{d}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+          </div>
+        </RevealSection>
 
         {product.images.length > 1 ? (
-          <div className="mt-14">
-            <h2 className="mb-5 font-display text-2xl font-medium text-[#0F172A]">
-              Workshop Assembly & Field Views ({product.images.length} Photos)
-            </h2>
-            <VisualDetails
-              name={product.name}
-              details={product.images.map((src, i) => ({
-                src,
-                caption: `${product.code} · View ${i + 1}`,
-              }))}
-            />
-          </div>
+          <RevealSection>
+            <div className="mt-14">
+              <h2 className="mb-5 font-display text-2xl font-medium text-[#0F172A]">
+                Workshop Assembly & Field Views ({product.images.length} Photos)
+              </h2>
+              <VisualDetails
+                name={product.name}
+                details={product.images.map((src, i) => ({
+                  src,
+                  caption: `${product.code} · View ${i + 1}`,
+                }))}
+              />
+            </div>
+          </RevealSection>
         ) : null}
 
         {product.assembly ? (
-          <div className="mt-14">
-            <ProcessLabLazy initial={product.assembly} />
-          </div>
+          <RevealSection>
+            <div className="mt-14">
+              <ProcessLabLazy initial={product.assembly} />
+            </div>
+          </RevealSection>
         ) : null}
 
-        <div id="product-rfq" className="mt-14 rounded-2xl border border-[#E2E8F0] bg-white p-6 sm:p-10">
-          <div className="max-w-2xl mb-6">
-            <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
-              Project Inquiry · {product.code}
-            </p>
-            <h2 className="mt-1 font-display text-2xl font-medium text-[#0F172A]">
-              Request Sizing & GA Drawings for {product.name}
-            </h2>
+        <RevealSection>
+          <div id="product-rfq" className="mt-14 rounded-2xl border border-[#E2E8F0] bg-white p-6 sm:p-10">
+            <div className="max-w-2xl mb-6">
+              <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
+                Project Inquiry · {product.code}
+              </p>
+              <h2 className="mt-1 font-display text-2xl font-medium text-[#0F172A]">
+                Request Sizing & GA Drawings for {product.name}
+              </h2>
+            </div>
+            <RfqForm
+              captchaScope={`product-${product.code.toLowerCase()}-rfq`}
+              source={`product-${product.code}`}
+              defaultEquipment={`${product.code} (${product.name})`}
+            />
           </div>
-          <RfqForm
-            captchaScope={`product-${product.code.toLowerCase()}-rfq`}
-            source={`product-${product.code}`}
-            defaultEquipment={`${product.code} (${product.name})`}
-          />
-        </div>
+        </RevealSection>
 
         {related.length > 0 ? (
-          <div className="mt-16 border-t border-[#E2E8F0] pt-12">
-            <h2 className="font-display text-2xl font-medium text-[#0F172A]">
-              Related Equipment in {category?.name}
-            </h2>
-            <div className="mt-6 grid gap-6 md:grid-cols-3">
-              {related.map((item) => (
-                <ProductCard key={item.slug} product={item} category={category} />
-              ))}
+          <RevealSection>
+            <div className="mt-16 border-t border-[#E2E8F0] pt-12">
+              <h2 className="font-display text-2xl font-medium text-[#0F172A]">
+                Related Equipment in {category?.name}
+              </h2>
+              <div className="mt-6 grid gap-6 md:grid-cols-3">
+                {related.map((item, idx) => (
+                  <RevealSection key={item.slug} delayMs={idx * 60} className="h-full">
+                    <ProductCard product={item} category={category} />
+                  </RevealSection>
+                ))}
+              </div>
             </div>
-          </div>
+          </RevealSection>
         ) : null}
       </div>
     </div>

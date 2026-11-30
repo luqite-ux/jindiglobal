@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation'
 import { Filter, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { ProductCard } from '@/components/shared/product-card'
+import { RevealSection } from '@/components/shared/reveal-section'
 import { BELT_WIDTH_OPTIONS, type Category, type ProcessStage, type Product } from '@/lib/catalog-adapter'
 
 const STAGES: ProcessStage[] = [
@@ -257,7 +258,9 @@ export function ProductBrowser({
           <ul className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
             {filtered.map((product, idx) => (
               <li key={product.slug} className="h-full">
-                <ProductCard product={product} category={catMap.get(product.categorySlug)} priority={idx === 0} />
+                <RevealSection delayMs={(idx % 3) * 55} className="h-full">
+                  <ProductCard product={product} category={catMap.get(product.categorySlug)} priority={idx === 0} />
+                </RevealSection>
               </li>
             ))}
           </ul>

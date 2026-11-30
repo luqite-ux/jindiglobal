@@ -28,7 +28,10 @@ export function Header({
   const [megaOpen, setMegaOpen] = useState(false)
   const [suppressedUntilLeave, setSuppressedUntilLeave] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [mobileProductsOpen, setMobileProductsOpen] = useState(false)
   const megaTriggerRef = useRef<HTMLButtonElement | null>(null)
+  const megaContainerRef = useRef<HTMLDivElement | null>(null)
+  const headerRef = useRef<HTMLElement | null>(null)
   const { codes, setOpen } = useQuote()
 
   const ctaLabel =
@@ -46,7 +49,16 @@ export function Header({
     setMegaOpen(false)
     setSuppressedUntilLeave(false)
     setMobileOpen(false)
+    setMobileProductsOpen(false)
   }, [pathname])
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return
+    document.body.style.overflow = mobileOpen ? 'hidden' : ''
+    return () => {
+      document.body.style.overflow = ''
+    }
+  }, [mobileOpen])
 
   useEffect(() => {
     if (!megaOpen && !mobileOpen) return
@@ -56,15 +68,33 @@ export function Header({
           setMegaOpen(false)
           megaTriggerRef.current?.focus()
         }
+        if (mobileOpen) {
+          setMobileOpen(false)
+          setMobileProductsOpen(false)
+        }
+      }
+    }
+    const onPointerDown = (event: PointerEvent) => {
+      const target = event.target as Node | null
+      if (!target) return
+      if (megaOpen && megaContainerRef.current && !megaContainerRef.current.contains(target)) {
+        setMegaOpen(false)
+      }
+      if (mobileOpen && headerRef.current && !headerRef.current.contains(target)) {
         setMobileOpen(false)
+        setMobileProductsOpen(false)
       }
     }
     window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
+    document.addEventListener('pointerdown', onPointerDown)
+    return () => {
+      window.removeEventListener('keydown', onKeyDown)
+      document.removeEventListener('pointerdown', onPointerDown)
+    }
   }, [megaOpen, mobileOpen])
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#E2E8F0] bg-white/95 backdrop-blur-md">
+    <header ref={headerRef} className="sticky top-0 z-50 border-b border-[#E2E8F0] bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-2 px-4 sm:px-6 lg:h-[72px] lg:px-10">
         <Logo compact logoUrl={logoUrl} companyName={companyName} />
 
@@ -75,6 +105,7 @@ export function Header({
               return (
                 <div
                   key={item.href}
+                  ref={megaContainerRef}
                   className="relative"
                   onMouseEnter={() => {
                     if (!suppressedUntilLeave) setMegaOpen(true)
@@ -209,15 +240,65 @@ export function Header({
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-[#E2E8F0] bg-white px-4 py-4 lg:hidden">
+        <div id="mobile-nav-drawer" className="border-t border-[#E2E8F0] bg-white px-4 py-4 lg:hidden">
           <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
             {NAV.map((item) => {
               const active = item.href === '/' ? pathname === '/' : pathname.startsWith(item.href)
+              if (item.mega) {
+                return (
+                  <div key={item.href} className="flex flex-col">
+                    <button
+                      type="button"
+                      aria-expanded={mobileProductsOpen}
+                      aria-controls="mobile-products-submenu"
+                      onClick={() => setMobileProductsOpen((v) => !v)}
+                      className={`flex items-center justify-between rounded-lg px-3 py-2.5 text-left text-sm font-medium ${
+                        active || mobileProductsOpen
+                          ? 'border border-[#005EB8] bg-white text-[#005EB8]'
+                          : 'text-[#0F172A] hover:bg-white'
+                      }`}
+                    >
+                      <span>{localize(item.label)}</span>
+                      <ChevronDown className={`size-4 transition-transform ${mobileProductsOpen ? 'rotate-180' : ''}`} />
+                    </button>
+                    {mobileProductsOpen && (
+                      <div id="mobile-products-submenu" className="mt-1 ml-3 flex flex-col gap-1 border-l border-[#E2E8F0] pl-3">
+                        <Link
+                          href="/products"
+                          onClick={() => {
+                            setMobileProductsOpen(false)
+                            setMobileOpen(false)
+                          }}
+                          className="rounded-md px-2 py-1.5 text-xs font-semibold text-[#005EB8]"
+                        >
+                          All 19 Equipment Series
+                        </Link>
+                        {categories.map((cat) => (
+                          <Link
+                            key={cat.slug}
+                            href={`/products?category=${cat.slug}`}
+                            onClick={() => {
+                              setMobileProductsOpen(false)
+                              setMobileOpen(false)
+                            }}
+                            className="rounded-md px-2 py-1.5 text-xs text-[#475569] hover:text-[#005EB8]"
+                          >
+                            {cat.name}
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )
+              }
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  onClick={() => setMobileOpen(false)}
+                  onClick={() => {
+                    setMobileProductsOpen(false)
+                    setMobileOpen(false)
+                  }}
                   className={`rounded-lg px-3 py-2.5 text-sm font-medium ${
                     active ? 'border border-[#005EB8] bg-white text-[#005EB8]' : 'text-[#0F172A] hover:bg-white'
                   }`}

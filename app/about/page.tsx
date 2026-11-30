@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { Check, Factory } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { SectionHeading } from '@/components/shared/section-heading'
+import { RevealSection } from '@/components/shared/reveal-section'
 import { galleryScenes } from '@/lib/data/content'
 import { HERITAGE_STATS, IMG, MANUFACTURING, SITE } from '@/lib/data/site'
 import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
@@ -64,83 +65,93 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
-          {HERITAGE_STATS.map((s) => (
-            <div key={s.label} className="rounded-xl border border-[#E2E8F0] bg-white p-5">
-              <p className="font-mono text-xl font-semibold text-[#005EB8]">{s.value}</p>
-              <p className="mt-1.5 text-xs leading-snug text-[#475569]">{s.label}</p>
-            </div>
-          ))}
-        </div>
-
-        <section className="space-y-8 border-t border-[#E2E8F0] pt-14">
-          <SectionHeading
-            eyebrow="Production Base"
-            title="Buildings No. 2 & No. 6 · 2,000 m² Custom Fabrication"
-            description="20 sets per month across dedicated stainless plate cutting, CNC forming, precision roller framing, welding, and FAT test bays."
-          />
-
-          <div className="grid gap-6 md:grid-cols-3">
-            {facilityScenes.map((scene) => (
-              <figure key={scene.id} className="overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
-                <img
-                  src={scene.src}
-                  alt={scene.caption}
-                  width={800}
-                  height={600}
-                  loading="lazy"
-                  className="aspect-[4/3] w-full object-cover"
-                />
-                <figcaption className="p-5">
-                  <p className="font-display text-base font-medium text-[#0F172A]">{scene.title}</p>
-                  <p className="mt-1 text-sm text-[#475569]">{scene.caption}</p>
-                </figcaption>
-              </figure>
+        <RevealSection>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+            {HERITAGE_STATS.map((s) => (
+              <div key={s.label} className="rounded-xl border border-[#E2E8F0] bg-white p-5">
+                <p className="font-mono text-xl font-semibold text-[#005EB8]">{s.value}</p>
+                <p className="mt-1.5 text-xs leading-snug text-[#475569]">{s.label}</p>
+              </div>
             ))}
           </div>
+        </RevealSection>
 
-          <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-            <div className="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
-              <Factory className="size-4" />
-              Workshop Machining & Welding Assets
-            </div>
-            <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {MANUFACTURING.equipment.map((item) => (
-                <div key={item} className="flex items-center gap-2 rounded-lg border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A]">
-                  <Check className="size-4 text-[#005EB8] shrink-0" />
-                  <span>{item}</span>
-                </div>
+        <RevealSection>
+          <section className="space-y-8 border-t border-[#E2E8F0] pt-14">
+            <SectionHeading
+              eyebrow="Production Base"
+              title="Buildings No. 2 & No. 6 · 2,000 m² Custom Fabrication"
+              description="20 sets per month across dedicated stainless plate cutting, CNC forming, precision roller framing, welding, and FAT test bays."
+            />
+
+            <div className="grid gap-6 md:grid-cols-3">
+              {facilityScenes.map((scene, idx) => (
+                <RevealSection key={scene.id} delayMs={(idx % 3) * 55} className="h-full">
+                  <figure className="h-full overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
+                    <img
+                      src={scene.src}
+                      alt={scene.caption}
+                      width={800}
+                      height={600}
+                      loading="lazy"
+                      className="aspect-[4/3] w-full object-cover"
+                    />
+                    <figcaption className="p-5">
+                      <p className="font-display text-base font-medium text-[#0F172A]">{scene.title}</p>
+                      <p className="mt-1 text-sm text-[#475569]">{scene.caption}</p>
+                    </figcaption>
+                  </figure>
+                </RevealSection>
               ))}
             </div>
-          </div>
-        </section>
 
-        <section className="space-y-8 border-t border-[#E2E8F0] pt-14">
-          <SectionHeading
-            eyebrow="Customer Acceptance"
-            title="Live Factory Inspections & Delegation Walkthroughs"
-            description="Engineering advisors and overseas buyers inspect screw troughs, drum screens, and electrical/pneumatic commissioning on-site before crating."
-          />
+            <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
+              <div className="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
+                <Factory className="size-4" />
+                Workshop Machining & Welding Assets
+              </div>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {MANUFACTURING.equipment.map((item) => (
+                  <div key={item} className="flex items-center gap-2 rounded-lg border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A]">
+                    <Check className="size-4 text-[#005EB8] shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        </RevealSection>
 
-          <div className="grid gap-6 md:grid-cols-2">
-            {inspectionScenes.map((scene) => (
-              <figure key={scene.id} className="overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
-                <img
-                  src={scene.src}
-                  alt={scene.caption}
-                  width={900}
-                  height={600}
-                  loading="lazy"
-                  className="aspect-[16/10] w-full object-cover"
-                />
-                <figcaption className="p-5">
-                  <p className="font-display text-lg font-medium text-[#0F172A]">{scene.title}</p>
-                  <p className="mt-1 text-sm text-[#475569]">{scene.caption}</p>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </section>
+        <RevealSection>
+          <section className="space-y-8 border-t border-[#E2E8F0] pt-14">
+            <SectionHeading
+              eyebrow="Customer Acceptance"
+              title="Live Factory Inspections & Delegation Walkthroughs"
+              description="Engineering advisors and overseas buyers inspect screw troughs, drum screens, and electrical/pneumatic commissioning on-site before crating."
+            />
+
+            <div className="grid gap-6 md:grid-cols-2">
+              {inspectionScenes.map((scene, idx) => (
+                <RevealSection key={scene.id} delayMs={(idx % 2) * 60} className="h-full">
+                  <figure className="h-full overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
+                    <img
+                      src={scene.src}
+                      alt={scene.caption}
+                      width={900}
+                      height={600}
+                      loading="lazy"
+                      className="aspect-[16/10] w-full object-cover"
+                    />
+                    <figcaption className="p-5">
+                      <p className="font-display text-lg font-medium text-[#0F172A]">{scene.title}</p>
+                      <p className="mt-1 text-sm text-[#475569]">{scene.caption}</p>
+                    </figcaption>
+                  </figure>
+                </RevealSection>
+              ))}
+            </div>
+          </section>
+        </RevealSection>
       </div>
     </div>
   )

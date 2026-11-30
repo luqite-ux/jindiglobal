@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Mail, MapPin, Phone } from 'lucide-react'
+import { RevealSection } from '@/components/shared/reveal-section'
 import { SectionHeading } from '@/components/shared/section-heading'
 import { RfqForm } from '@/components/shared/rfq-form'
 import { QuoteSummary } from '@/components/quote/quote-summary'
@@ -69,9 +70,13 @@ export default function ContactPage() {
             <QuoteSummary />
           </div>
 
-          <div id="rfq" className="lg:col-span-7 rounded-2xl border border-[#E2E8F0] bg-white p-6 sm:p-10">
-            <h2 className="mb-5 font-display text-2xl font-medium text-[#0F172A]">Technical Inquiry Form</h2>
-            <RfqForm captchaScope="contact-rfq" source="contact-page" />
+          <div id="rfq" className="lg:col-span-7">
+            <RevealSection>
+              <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 sm:p-10">
+                <h2 className="mb-5 font-display text-2xl font-medium text-[#0F172A]">Technical Inquiry Form</h2>
+                <RfqForm captchaScope="contact-rfq" source="contact-page" />
+              </div>
+            </RevealSection>
           </div>
         </div>
       </div>
