@@ -84,7 +84,7 @@ export default async function HomePage() {
 
       <HeroCarousel values={heroMod?.values} styles={heroMod?.styles} />
 
-      <section className="border-b border-[#E2E8F0] bg-white py-16 lg:py-20">
+      <section data-section-id="hero-quick-finder" className="border-b border-[#E2E8F0] bg-white py-16 lg:py-20">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <QuickFinder categories={categories} products={products} />
         </div>
@@ -93,7 +93,7 @@ export default async function HomePage() {
       <CategoryGridSection categories={categories} products={products} />
 
       <RevealSection>
-        <section className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
+        <section data-section-id="featured-equipment-catalog" className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
           <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
             <SectionHeading
               eyebrow="Flagship Systems"

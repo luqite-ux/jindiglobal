@@ -100,6 +100,7 @@ export function HeroCarousel({
 
   return (
     <section
+      data-section-id="hero-carousel"
       aria-label="Featured equipment showcase"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}

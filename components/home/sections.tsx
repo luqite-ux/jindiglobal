@@ -31,7 +31,7 @@ export function CategoryGridSection({
   products: Product[]
 }) {
   return (
-    <section className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
+    <section data-section-id="equipment-categories-grid" className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
           eyebrow={`${categories.length} Treatment Stages`}
@@ -99,7 +99,7 @@ export function CategoryGridSection({
 
 export function ThreeLabSection() {
   return (
-    <section className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
+    <section data-section-id="threejs-process-stage" className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
           eyebrow="Interactive WebGL Three.js Inspection"
@@ -232,7 +232,7 @@ export function HeritageSection({
   const bodyStyle = siteTypographyStyle(styles, 'body')
 
   return (
-    <section className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
+    <section data-section-id="trust-heritage-strip" className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <div className="lg:col-span-5">
@@ -267,7 +267,7 @@ export function HeritageSection({
 
 export function QualitySection() {
   return (
-    <section className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
+    <section data-section-id="certifications-and-cnas-lab" className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
           eyebrow="Certified Systems & CNAS Testing"
@@ -292,7 +292,7 @@ export function QualitySection() {
 
 export function BuyerPersonasSection() {
   return (
-    <section className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
+    <section data-section-id="client-segments-and-cases" className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
@@ -418,7 +418,7 @@ export function NewsHighlightsSection({ articles }: { articles: DbArticle[] }) {
 
 export function FaqSection({ items }: { items?: typeof faqGroups }) {
   return (
-    <section className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
+    <section data-section-id="grouped-engineering-faq" className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <OriginalGroupedFaqMotion groups={items || faqGroups} />
       </div>
@@ -428,7 +428,7 @@ export function FaqSection({ items }: { items?: typeof faqGroups }) {
 
 export function HomeRfqSection() {
   return (
-    <section id="rfq" className="bg-white py-20 lg:py-24">
+    <section id="rfq" data-section-id="engineering-rfq-contact" className="bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5 space-y-5">
