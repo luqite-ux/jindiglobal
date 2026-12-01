@@ -295,7 +295,7 @@ export function BuyerPersonasSection() {
     <section data-section-id="client-segments-and-cases" className="border-b border-[#E2E8F0] bg-white py-20 lg:py-24">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <div className="grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-5">
+          <div className="flex flex-col lg:col-span-5">
             <p className="font-mono text-xs font-medium uppercase tracking-widest text-[#005EB8]">
               Partnerships & Export Reach
             </p>
@@ -316,6 +316,41 @@ export function BuyerPersonasSection() {
                     {region}
                   </span>
                 ))}
+              </div>
+            </div>
+
+            <div className="mt-4 grid flex-1 grid-cols-12 gap-3 min-h-[220px]">
+              <div className="col-span-7 overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
+                <img
+                  src={IMG.scenes.inspectWalkaround}
+                  alt="Overseas buyers and Wuxi Jindi engineers inspecting stainless drum and belt filter press assembly"
+                  width={800}
+                  height={600}
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="col-span-5 grid grid-rows-2 gap-3">
+                <div className="overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
+                  <img
+                    src={IMG.scenes.expoConsult}
+                    alt="Technical application consultations with wastewater plant engineers at IE Expo"
+                    width={640}
+                    height={400}
+                    loading="lazy"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <div className="overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
+                  <img
+                    src={IMG.scenes.expoRoundtable}
+                    alt="Project sizing roundtable with EPC buyers at IE Expo Booth W4-D17"
+                    width={640}
+                    height={400}
+                    loading="lazy"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
               </div>
             </div>
           </div>
