@@ -128,13 +128,13 @@ export function HeroCarousel({
                   height={1080}
                   loading="eager"
                   fetchPriority={i === 0 ? 'high' : undefined}
-                  className="h-full w-full object-cover object-center"
+                  className="h-full w-full object-cover object-center contrast-[1.04] saturate-[1.06]"
                 />
                 <div
                   className={
                     s.imagePosition === 'right'
-                      ? 'absolute inset-0 bg-gradient-to-r from-white via-white/95 via-44% to-transparent'
-                      : 'absolute inset-0 bg-gradient-to-l from-white via-white/95 via-44% to-transparent'
+                      ? 'absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.42)_0%,rgba(255,255,255,0.2)_28%,rgba(255,255,255,0)_46%)]'
+                      : 'absolute inset-0 bg-[linear-gradient(270deg,rgba(255,255,255,0.42)_0%,rgba(255,255,255,0.2)_28%,rgba(255,255,255,0)_46%)]'
                   }
                 />
               </div>

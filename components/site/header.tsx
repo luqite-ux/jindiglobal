@@ -35,15 +35,25 @@ export function Header({
   const isOpenRef = useRef<boolean>(false)
   const openedByHoverRef = useRef<boolean>(false)
   const suppressedUntilRef = useRef<number>(0)
+  const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
   const { codes, setOpen } = useQuote()
 
+  const cancelCloseTimer = () => {
+    if (closeTimerRef.current) {
+      clearTimeout(closeTimerRef.current)
+      closeTimerRef.current = null
+    }
+  }
+
   const openMenu = (byHover: boolean) => {
+    cancelCloseTimer()
     openedByHoverRef.current = byHover
     isOpenRef.current = true
     setMegaOpen(true)
   }
 
   const closeMenu = (suppressHover = false) => {
+    cancelCloseTimer()
     openedByHoverRef.current = false
     isOpenRef.current = false
     setMegaOpen(false)
@@ -51,6 +61,21 @@ export function Header({
       suppressedUntilRef.current = Date.now() + 1200
     }
   }
+
+  const scheduleClose = (delay = 220) => {
+    if (!openedByHoverRef.current) return
+    cancelCloseTimer()
+    closeTimerRef.current = setTimeout(() => {
+      closeTimerRef.current = null
+      closeMenu(false)
+    }, delay)
+  }
+
+  useEffect(() => {
+    return () => {
+      cancelCloseTimer()
+    }
+  }, [])
 
   const ctaLabel =
     (typeof navValues?.cta_label === 'string' && navValues.cta_label.trim()) ||
@@ -116,7 +141,7 @@ export function Header({
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-2 px-4 sm:px-6 lg:h-[72px] lg:px-10">
         <Logo compact logoUrl={logoUrl} companyName={companyName} />
 
-        <nav aria-label="Main navigation" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Main navigation" className="hidden h-full items-center gap-1 lg:flex">
           {NAV.map((item) => {
             const active = item.href === '/' ? pathname === '/' : pathname.startsWith(item.href)
             if (item.mega) {
@@ -124,14 +149,15 @@ export function Header({
                 <div
                   key={item.href}
                   ref={megaContainerRef}
-                  className="relative"
+                  className="relative flex h-full items-center"
                   onMouseEnter={() => {
+                    cancelCloseTimer()
                     if (!isOpenRef.current && Date.now() >= suppressedUntilRef.current) {
                       openMenu(true)
                     }
                   }}
                   onMouseLeave={() => {
-                    closeMenu(false)
+                    scheduleClose(220)
                   }}
                 >
                   <button
@@ -140,6 +166,7 @@ export function Header({
                     aria-expanded={megaOpen}
                     aria-controls="products-mega-menu"
                     onClick={() => {
+                      cancelCloseTimer()
                       suppressedUntilRef.current = 0
                       if (isOpenRef.current) {
                         if (openedByHoverRef.current) {
@@ -168,7 +195,9 @@ export function Header({
                       id="products-mega-menu"
                       role="region"
                       aria-label="Equipment categories"
-                      className="fixed inset-x-0 top-[72px] z-50 mx-auto w-[min(92vw,960px)] pt-2"
+                      onMouseEnter={cancelCloseTimer}
+                      onMouseLeave={() => scheduleClose(220)}
+                      className="fixed inset-x-0 top-[68px] z-50 mx-auto w-[min(92vw,960px)] pt-3"
                     >
                       <div className="rounded-xl border border-[#E2E8F0] bg-white p-6 shadow-xl">
                         <div className="mb-3 flex items-center justify-between border-b border-[#E2E8F0] pb-2.5">
