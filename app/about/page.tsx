@@ -11,7 +11,7 @@ import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
 export const metadata: Metadata = {
   title: 'About Wuxi Jindi Environmental Technic',
   description:
-    'Wuxi Jindi Environmental Technic Co., Ltd. — 2,000 m² fabrication workshop in Buildings No. 2 & 6, Wuxi, presiding over JB/T 10502 & 8102 standards.',
+    'Wuxi Jindi Environmental Technic Co., Ltd. — 30+ years of wastewater and sludge equipment manufacturing in Wuxi, presiding over JB/T 10502 & 8102 standards.',
   alternates: { canonical: `${SITE_URL}/about` },
 }
 
@@ -80,8 +80,8 @@ export default function AboutPage() {
           <section className="space-y-8 border-t border-[#E2E8F0] pt-14">
             <SectionHeading
               eyebrow="Production Base"
-              title="Buildings No. 2 & No. 6 · 2,000 m² Custom Fabrication"
-              description="20 sets per month across dedicated stainless plate cutting, CNC forming, precision roller framing, welding, and FAT test bays."
+              title="Wuxi In-House Manufacturing & Testing Base"
+              description="Dedicated stainless steel fabrication, precision roller assembly, welding, and live hydraulic/electrical factory acceptance testing."
             />
 
             <div className="grid gap-6 md:grid-cols-3">

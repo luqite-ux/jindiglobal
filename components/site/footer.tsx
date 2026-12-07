@@ -58,7 +58,7 @@ export function Footer({
                 {categories.slice(0, Math.ceil(categories.length / 2)).map((cat) => (
                   <li key={cat.slug}>
                     <Link
-                      href={`/products?category=${cat.slug}`}
+                      href={`/products/category/${cat.slug}`}
                       className="block text-sm leading-snug text-[#475569] hover:text-[#005EB8] transition-colors"
                     >
                       {cat.name}
@@ -70,7 +70,7 @@ export function Footer({
                 {categories.slice(Math.ceil(categories.length / 2)).map((cat) => (
                   <li key={cat.slug}>
                     <Link
-                      href={`/products?category=${cat.slug}`}
+                      href={`/products/category/${cat.slug}`}
                       className="block text-sm leading-snug text-[#475569] hover:text-[#005EB8] transition-colors"
                     >
                       {cat.name}

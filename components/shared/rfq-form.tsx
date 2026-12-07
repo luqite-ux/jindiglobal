@@ -193,7 +193,7 @@ export function RfqForm({
           value={product}
           onFocus={handleFirstInput}
           onChange={(e) => setProduct(e.target.value)}
-          placeholder="e.g. DNYA-2000, RDS Fine Drum Screen, BD Low-Temp Dryer"
+          placeholder="e.g. DNY-2000, RDS Fine Drum Screen, BD Low-Temp Dryer"
           className="w-full px-3.5 py-2.5 border border-[#CBD5E1] rounded-lg bg-white text-sm text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#005EB8]"
         />
       </div>

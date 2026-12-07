@@ -5,9 +5,8 @@ import { ArrowLeft, CheckCircle2, ShieldCheck } from 'lucide-react'
 import { AddToQuoteButton } from '@/components/quote/add-to-quote'
 import { ProductCard } from '@/components/shared/product-card'
 import { RevealSection } from '@/components/shared/reveal-section'
-import { ProductGallery, VisualDetails } from '@/components/products/product-gallery'
+import { ProductGallery } from '@/components/products/product-gallery'
 import { RfqForm } from '@/components/shared/rfq-form'
-import { ProcessLabLazy } from '@/components/three/process-lab-lazy'
 import { adaptCategory, adaptProduct, getSpecRows } from '@/lib/catalog-adapter'
 import { fetchCategories, fetchProductBySlug, fetchProducts } from '@/lib/products-db'
 import { adapterConfig } from '@/lib/site-content/site-content'
@@ -72,6 +71,9 @@ export default async function ProductDetailPage({
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: `${SITE_URL}/` },
     { name: 'Products', url: `${SITE_URL}/products` },
+    ...(category
+      ? [{ name: category.name, url: `${SITE_URL}/products/category/${category.slug}` }]
+      : []),
     { name: product.name, url: `${SITE_URL}/products/${product.slug}` },
   ])
   const productSchema = buildProductSchema({
@@ -91,12 +93,15 @@ export default async function ProductDetailPage({
 
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#E2E8F0] pb-4 text-sm text-[#475569]">
-          <Link href="/products" className="inline-flex items-center gap-1.5 font-medium text-[#005EB8] hover:underline">
+          <Link
+            href={category ? `/products/category/${category.slug}` : '/products'}
+            className="inline-flex items-center gap-1.5 font-medium text-[#005EB8] hover:underline"
+          >
             <ArrowLeft className="size-4" />
-            Back to All Equipment
+            {category ? `Back to ${category.name}` : 'Back to All Equipment'}
           </Link>
           <span className="font-mono text-xs text-[#64748B]">
-            {category?.name ?? product.category} · Stage {product.pathway}
+            {category?.name ?? product.category} · Line {product.pathway}
           </span>
         </div>
 
@@ -202,31 +207,6 @@ export default async function ProductDetailPage({
             ) : null}
           </div>
         </RevealSection>
-
-        {product.images.length > 1 ? (
-          <RevealSection>
-            <div className="mt-14">
-              <h2 className="mb-5 font-display text-2xl font-medium text-[#0F172A]">
-                Workshop Assembly & Field Views ({product.images.length} Photos)
-              </h2>
-              <VisualDetails
-                name={product.name}
-                details={product.images.map((src, i) => ({
-                  src,
-                  caption: `${product.code} · View ${i + 1}`,
-                }))}
-              />
-            </div>
-          </RevealSection>
-        ) : null}
-
-        {product.assembly ? (
-          <RevealSection>
-            <div className="mt-14">
-              <ProcessLabLazy initial={product.assembly} />
-            </div>
-          </RevealSection>
-        ) : null}
 
         <RevealSection>
           <div id="product-rfq" className="mt-14 rounded-2xl border border-[#E2E8F0] bg-white p-6 sm:p-10">

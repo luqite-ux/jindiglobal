@@ -2,19 +2,16 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import { ArrowRight, ChevronLeft, ChevronRight, MessageSquareQuote } from 'lucide-react'
+import { ArrowRight, ChevronLeft, ChevronRight, FileText, MessageSquareQuote } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { IMG } from '@/lib/data/site'
 import { siteTypographyStyle } from '@/lib/site-content/typography'
-import { JindiHeroFlowCanvas } from '@/components/three/hero-flow-canvas'
 
 interface Slide {
   eyebrow: string
   headline: string
   subcopy: string
   image: string
-  imagePosition: 'right' | 'left'
-  mobileObjectPosition: string
   ctaLabel: string
   ctaHref: string
   metric: { label: string; value: string }
@@ -22,38 +19,32 @@ interface Slide {
 
 const SLIDES: Slide[] = [
   {
-    eyebrow: 'Three Decades · Wuxi, China',
-    headline: 'Municipal & Industrial Sludge Dewatering Equipment',
+    eyebrow: '30+ Years · Wastewater & Sludge Treatment',
+    headline: 'Professional Manufacturing of Sewage & Sludge Equipment',
     subcopy:
-      'Presided over national belt filter press standards JB/T 10502 and JB/T 8102. Integrated fine screens, clarifiers, thickener-dewatering systems and closed-loop low-temperature dryers built in-house.',
+      'From fine screening and clarification to sludge thickening, belt filter pressing, low-temperature drying, and chemical dosing — engineered and built in our own Wuxi plant.',
     image: IMG.banner1,
-    imagePosition: 'right',
-    mobileObjectPosition: 'object-[85%_center]',
-    ctaLabel: 'Browse 19 Equipment Series',
-    ctaHref: '/products',
+    ctaLabel: 'Explore 6 Equipment Lines',
+    ctaHref: '#equipment-categories',
+    metric: { label: 'Industry Standards', value: 'JB/T 10502 & JB/T 8102' },
+  },
+  {
+    eyebrow: 'Proven Field Performance',
+    headline: 'Reliable Clarification, Thickening & Dewatering Systems',
+    subcopy:
+      'DYA, DYB, DYG and DNY integrated belt filter presses, clarifier scrapers, and rotary drum screens built for continuous municipal and industrial operation.',
+    image: IMG.banner2,
+    ctaLabel: 'View Quality & CNAS Testing',
+    ctaHref: '/quality',
     metric: { label: 'CNAS L1598 Report', value: '2026FL017 · DNY2000C' },
   },
   {
-    eyebrow: 'Integrated Thickening & Pressing',
-    headline: 'High-Dryness Filter Cake Down to <70% Moisture',
+    eyebrow: 'In-House Manufacturing & R&D',
+    headline: 'Direct Factory Fabrication & Pre-Shipment Verification',
     subcopy:
-      'DNYA, DNYGA and DYG high-pressure systems take 0.5–3.5% feed sludge through multi-stage shear pressing, paired with closed-loop BD heat-pump drying down to 10–30%.',
-    image: IMG.banner2,
-    imagePosition: 'left',
-    mobileObjectPosition: 'object-[18%_center]',
-    ctaLabel: 'Inspect Standards & CNAS',
-    ctaHref: '/quality',
-    metric: { label: 'Low-Temp Drying Savings', value: '>40% Energy Reduction' },
-  },
-  {
-    eyebrow: 'Custom Stainless Steel Fabrication',
-    headline: '2,000 m² Wuxi Workshop & 20-Set Monthly Capacity',
-    subcopy:
-      'Buildings No. 2 and No. 6 housing CNC laser cutting, bending, plate rolling and multi-process TIG/MIG welding, delivering exported lines on predictable 30–60 day schedules.',
+      'ISO 9001, 14001 & 45001 certified production with full mechanical, hydraulic, and electrical testing before delivery to global wastewater projects.',
     image: IMG.banner3,
-    imagePosition: 'right',
-    mobileObjectPosition: 'object-[86%_center]',
-    ctaLabel: 'Tour Our Facility',
+    ctaLabel: 'About Our Factory',
     ctaHref: '/about',
     metric: { label: 'Design Service Life', value: '15 Years · MOQ 1 Unit' },
   },
@@ -105,14 +96,14 @@ export function HeroCarousel({
   return (
     <section
       data-section-id="hero-carousel"
-      aria-label="Featured equipment showcase"
+      aria-label="Real-world wastewater and sludge treatment showcase"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
-      className="relative border-b border-[#E2E8F0] bg-white py-5 lg:py-8"
+      className="relative border-b border-[#E2E8F0] bg-white py-4 lg:py-6"
     >
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
-        <div className="relative overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
-          {/* Desktop full-bleed banner artwork layer (uses built-in directional negative space cleanly) */}
+        <div className="relative overflow-hidden rounded-2xl border border-[#CBD5E1] bg-[#0F172A] shadow-sm">
+          {/* Desktop full-bleed real industrial photography */}
           <div className="pointer-events-none absolute inset-0 hidden lg:block">
             {resolvedSlides.map((s, i) => (
               <div
@@ -124,30 +115,19 @@ export function HeroCarousel({
                 <img
                   src={s.image}
                   alt={s.headline}
-                  width={1920}
-                  height={1080}
+                  width={1800}
+                  height={1200}
                   loading="eager"
                   fetchPriority={i === 0 ? 'high' : undefined}
-                  className="h-full w-full object-cover object-center contrast-[1.04] saturate-[1.06]"
+                  className="h-full w-full object-cover object-center"
                 />
-                <div
-                  className={
-                    s.imagePosition === 'right'
-                      ? 'absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.42)_0%,rgba(255,255,255,0.2)_28%,rgba(255,255,255,0)_46%)]'
-                      : 'absolute inset-0 bg-[linear-gradient(270deg,rgba(255,255,255,0.42)_0%,rgba(255,255,255,0.2)_28%,rgba(255,255,255,0)_46%)]'
-                  }
-                />
+                <div className="absolute inset-0 bg-[linear-gradient(95deg,rgba(15,23,42,0.84)_0%,rgba(15,23,42,0.68)_42%,rgba(15,23,42,0.22)_78%,rgba(15,23,42,0.08)_100%)]" />
               </div>
             ))}
           </div>
 
-          {/* Subtle ambient Three.js WebGL flow ribbon confined to lower band on desktop so text stays 100% crisp */}
-          <div className="pointer-events-none absolute inset-0 z-10 hidden lg:block">
-            <JindiHeroFlowCanvas paused={paused} zone={slide.imagePosition === 'right' ? 'left' : 'right'} />
-          </div>
-
-          {/* Mobile cropped subject banner (focuses directly on equipment/campus, zero empty fog) */}
-          <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-[#E2E8F0] bg-white lg:hidden">
+          {/* Mobile clean 16:10 real industrial photo */}
+          <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/10 bg-[#0F172A] lg:hidden">
             {resolvedSlides.map((s, i) => (
               <div
                 key={`mobile-${s.image}`}
@@ -162,25 +142,21 @@ export function HeroCarousel({
                   height={750}
                   loading="eager"
                   fetchPriority={i === 0 ? 'high' : undefined}
-                  className={`h-full w-full object-cover ${s.mobileObjectPosition}`}
+                  className="h-full w-full object-cover object-center"
                 />
               </div>
             ))}
           </div>
 
           {/* Copy & Controls Panel */}
-          <div className="relative z-20 flex min-h-0 items-center lg:min-h-[560px]">
-            <div
-              className={`w-full p-5 sm:p-7 lg:w-[54%] lg:px-12 lg:py-14 ${
-                slide.imagePosition === 'left' ? 'lg:ml-auto' : ''
-              }`}
-            >
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#BAE6FD] bg-white/95 px-3.5 py-1">
-                <span className="size-1.5 rounded-full bg-[#005EB8]" />
+          <div className="relative z-20 flex min-h-0 items-center lg:min-h-[540px]">
+            <div className="w-full p-5 sm:p-7 lg:w-[60%] lg:px-12 lg:py-14">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3.5 py-1 backdrop-blur-sm">
+                <span className="size-1.5 rounded-full bg-[#38BDF8]" />
                 <span
                   data-hq-field="hero.eyebrow"
                   style={eyebrowStyle}
-                  className="hq-typography font-mono text-[12px] lg:text-[13px] font-medium tracking-wide text-[#005EB8]"
+                  className="hq-typography font-mono text-[12px] lg:text-[13px] font-medium tracking-wide text-white"
                 >
                   {slide.eyebrow}
                 </span>
@@ -189,7 +165,7 @@ export function HeroCarousel({
               <h1
                 data-hq-field="hero.title"
                 style={titleStyle}
-                className="hq-typography mt-3 lg:mt-5 font-display text-[28px] sm:text-[34px] lg:text-[48px] font-medium leading-[1.1] tracking-[-0.025em] text-[#0F172A]"
+                className="hq-typography mt-3.5 lg:mt-5 font-display text-[26px] sm:text-[34px] lg:text-[46px] font-medium leading-[1.12] tracking-[-0.02em] text-white"
               >
                 {slide.headline}
               </h1>
@@ -197,37 +173,57 @@ export function HeroCarousel({
               <p
                 data-hq-field="hero.subtitle"
                 style={subtitleStyle}
-                className="hq-typography mt-3 lg:mt-5 max-w-xl text-[15px] lg:text-[17px] font-normal leading-relaxed text-[#334155]"
+                className="hq-typography mt-3 lg:mt-5 max-w-xl text-[15px] lg:text-[17px] font-normal leading-relaxed text-slate-200"
               >
                 {slide.subcopy}
               </p>
 
               <div className="mt-5 lg:mt-8 flex flex-wrap items-center gap-2.5 lg:gap-3">
-                <Button asChild size="lg" className="h-10 lg:h-11 rounded-full bg-[#005EB8] px-5 lg:px-6 text-white hover:bg-[#004a91]">
+                <Button
+                  asChild
+                  size="lg"
+                  className="h-10 lg:h-11 rounded-full bg-[#005EB8] px-5 lg:px-6 text-white hover:bg-[#0284C7]"
+                >
                   <Link href={slide.ctaHref}>
                     {slide.ctaLabel}
                     <ArrowRight className="size-4" />
                   </Link>
                 </Button>
-                <Button asChild variant="outline" size="lg" className="h-10 lg:h-11 rounded-full border-[#CBD5E1] bg-white px-5 lg:px-6 text-[#0F172A] hover:border-[#005EB8] hover:text-[#005EB8]">
+                <Button
+                  asChild
+                  variant="outline"
+                  size="lg"
+                  className="h-10 lg:h-11 rounded-full border-white/30 bg-white/10 px-5 lg:px-6 text-white backdrop-blur-sm hover:border-white hover:bg-white hover:text-[#0F172A]"
+                >
+                  <Link href="#catalogue">
+                    <FileText className="size-4" />
+                    Product Brochure (PDF)
+                  </Link>
+                </Button>
+                <Button
+                  asChild
+                  variant="ghost"
+                  size="lg"
+                  className="h-10 lg:h-11 rounded-full px-4 text-slate-200 hover:bg-white/10 hover:text-white"
+                >
                   <Link href="/contact#rfq">
-                    <MessageSquareQuote className="size-4 text-[#005EB8]" />
+                    <MessageSquareQuote className="size-4" />
                     Request Quote
                   </Link>
                 </Button>
               </div>
 
-              <div className="mt-6 lg:mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2E8F0] pt-4 lg:pt-5">
+              <div className="mt-6 lg:mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/15 pt-4 lg:pt-5">
                 <div className="flex items-center gap-2">
                   {resolvedSlides.map((s, i) => (
                     <button
                       key={s.headline}
                       type="button"
                       onClick={() => setIndex(i)}
-                      aria-label={`View banner slide ${i + 1}`}
+                      aria-label={`View slide ${i + 1}`}
                       aria-pressed={i === index}
                       className={`h-2 rounded-full transition-all ${
-                        i === index ? 'w-8 bg-[#005EB8]' : 'w-2 bg-[#CBD5E1] hover:bg-[#94A3B8]'
+                        i === index ? 'w-8 bg-[#38BDF8]' : 'w-2 bg-white/40 hover:bg-white/70'
                       }`}
                     />
                   ))}
@@ -235,7 +231,7 @@ export function HeroCarousel({
                     type="button"
                     onClick={() => setIndex((i) => (i - 1 + resolvedSlides.length) % resolvedSlides.length)}
                     aria-label="Previous slide"
-                    className="ml-2 grid size-8 place-items-center rounded-full border border-[#E2E8F0] bg-white text-[#475569] hover:border-[#005EB8] hover:text-[#0F172A]"
+                    className="ml-2 grid size-8 place-items-center rounded-full border border-white/25 bg-white/10 text-white hover:border-white hover:bg-white/20"
                   >
                     <ChevronLeft className="size-4" />
                   </button>
@@ -243,15 +239,15 @@ export function HeroCarousel({
                     type="button"
                     onClick={() => setIndex((i) => (i + 1) % resolvedSlides.length)}
                     aria-label="Next slide"
-                    className="grid size-8 place-items-center rounded-full border border-[#E2E8F0] bg-white text-[#475569] hover:border-[#005EB8] hover:text-[#0F172A]"
+                    className="grid size-8 place-items-center rounded-full border border-white/25 bg-white/10 text-white hover:border-white hover:bg-white/20"
                   >
                     <ChevronRight className="size-4" />
                   </button>
                 </div>
 
                 <div className="text-right">
-                  <p className="font-mono text-[11px] uppercase tracking-wider text-[#64748B]">{slide.metric.label}</p>
-                  <p className="font-mono text-sm font-medium text-[#0F172A]">{slide.metric.value}</p>
+                  <p className="font-mono text-[11px] uppercase tracking-wider text-slate-300">{slide.metric.label}</p>
+                  <p className="font-mono text-sm font-medium text-white">{slide.metric.value}</p>
                 </div>
               </div>
             </div>

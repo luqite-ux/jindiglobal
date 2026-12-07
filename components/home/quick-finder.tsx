@@ -8,12 +8,12 @@ import { formatCapacity, type Category, type ProcessStage, type Product } from '
 
 const QUICK_STAGES: { id: string; label: string; stages: ProcessStage[] }[] = [
   { id: 'all', label: 'All stages', stages: [] },
-  { id: 'screen', label: 'Screening', stages: ['Screening'] },
+  { id: 'screen', label: 'Pretreatment', stages: ['Pretreatment'] },
   { id: 'clarify', label: 'Clarification', stages: ['Clarification'] },
-  { id: 'thicken', label: 'Thickening', stages: ['Thickening', 'Integrated Thickening & Dewatering'] },
-  { id: 'dewater', label: 'Dewatering', stages: ['Dewatering', 'Integrated Thickening & Dewatering'] },
-  { id: 'dry', label: 'Drying', stages: ['Thermal Drying'] },
-  { id: 'dose', label: 'Dosing', stages: ['Conditioning'] },
+  { id: 'thicken', label: 'Thickening', stages: ['Thickening'] },
+  { id: 'dewater', label: 'Dewatering', stages: ['Dewatering'] },
+  { id: 'dry', label: 'Drying', stages: ['Drying'] },
+  { id: 'dose', label: 'Chemical Dosing', stages: ['Chemical Dosing'] },
 ]
 
 export function QuickFinder({

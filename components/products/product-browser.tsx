@@ -9,13 +9,12 @@ import { RevealSection } from '@/components/shared/reveal-section'
 import { BELT_WIDTH_OPTIONS, type Category, type ProcessStage, type Product } from '@/lib/catalog-adapter'
 
 const STAGES: ProcessStage[] = [
-  'Screening',
+  'Pretreatment',
   'Clarification',
   'Thickening',
   'Dewatering',
-  'Integrated Thickening & Dewatering',
-  'Thermal Drying',
-  'Conditioning',
+  'Drying',
+  'Chemical Dosing',
 ]
 
 export function ProductBrowser({
@@ -75,7 +74,7 @@ export function ProductBrowser({
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Model code, e.g. DNYA, RDS, BD"
+          placeholder="Model code, e.g. DNY, RDS, BD"
           className="mt-2 h-9 w-full rounded-lg border border-[#E2E8F0] bg-white px-3 text-sm text-[#0F172A] outline-none focus:border-[#005EB8]"
         />
       </div>

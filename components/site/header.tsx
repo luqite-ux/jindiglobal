@@ -218,7 +218,7 @@ export function Header({
                           {categories.map((cat) => (
                             <Link
                               key={cat.slug}
-                              href={`/products?category=${cat.slug}`}
+                              href={`/products/category/${cat.slug}`}
                               onClick={() => {
                                 closeMenu(true)
                               }}
@@ -229,7 +229,7 @@ export function Header({
                                   {cat.name}
                                 </span>
                                 <span className="font-mono text-[11px] text-[#64748B] shrink-0">
-                                  Stage {cat.pathway}
+                                  {cat.pathway}
                                 </span>
                               </div>
                               <p className="mt-1 line-clamp-1 text-xs text-[#64748B]">{cat.tagline}</p>
@@ -333,7 +333,7 @@ export function Header({
                         {categories.map((cat) => (
                           <Link
                             key={cat.slug}
-                            href={`/products?category=${cat.slug}`}
+                            href={`/products/category/${cat.slug}`}
                             onClick={() => {
                               setMobileProductsOpen(false)
                               setMobileOpen(false)

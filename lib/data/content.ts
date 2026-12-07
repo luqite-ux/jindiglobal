@@ -103,7 +103,7 @@ export const galleryScenes: ScenePhoto[] = [
     id: 'factory-exterior',
     category: 'facility',
     title: 'Manufacturing Complex Exterior',
-    caption: 'Buildings No. 2 and No. 6 spanning 2,000 m² across custom machining, welding, and testing halls.',
+    caption: 'In-house fabrication complex in Wuxi dedicated to stainless steel machining, welding, and factory acceptance testing.',
     src: IMG.scenes.factoryExterior,
   },
   {

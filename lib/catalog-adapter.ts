@@ -1,13 +1,12 @@
 import type { DbCategory, DbProduct } from './products-db'
 
 export type ProcessStage =
-  | 'Screening'
+  | 'Pretreatment'
   | 'Clarification'
   | 'Thickening'
   | 'Dewatering'
-  | 'Integrated Thickening & Dewatering'
-  | 'Thermal Drying'
-  | 'Conditioning'
+  | 'Drying'
+  | 'Chemical Dosing'
 
 export interface FlowSpec {
   min?: number
@@ -56,14 +55,21 @@ export interface Category {
 }
 
 const STAGE_BY_CAT: Record<string, { stage: ProcessStage; pathway: string }> = {
-  'fine-drum-screen': { stage: 'Screening', pathway: 'A' },
-  'clarifier-sludge-discharge-equipment': { stage: 'Clarification', pathway: 'B' },
-  'lamella-clarifier': { stage: 'Clarification', pathway: 'B' },
-  'mechanical-sludge-thickener': { stage: 'Thickening', pathway: 'D' },
-  'belt-filter-press': { stage: 'Dewatering', pathway: 'E' },
-  'belt-filter-press-with-thickener': { stage: 'Integrated Thickening & Dewatering', pathway: 'D–E' },
-  'belt-low-temperature-dryer': { stage: 'Thermal Drying', pathway: 'F' },
-  'dosing-unit': { stage: 'Conditioning', pathway: 'C' },
+  'wastewater-pretreatment-equipment': { stage: 'Pretreatment', pathway: '01' },
+  'clarifier-and-sludge-discharge-equipment': { stage: 'Clarification', pathway: '02' },
+  'sludge-thickening-equipment': { stage: 'Thickening', pathway: '03' },
+  'sludge-dewatering-equipment': { stage: 'Dewatering', pathway: '04' },
+  'sludge-drying-equipment': { stage: 'Drying', pathway: '05' },
+  'chemical-dosing-equipment': { stage: 'Chemical Dosing', pathway: '06' },
+  // Legacy slug fallbacks
+  'fine-drum-screen': { stage: 'Pretreatment', pathway: '01' },
+  'clarifier-sludge-discharge-equipment': { stage: 'Clarification', pathway: '02' },
+  'lamella-clarifier': { stage: 'Clarification', pathway: '02' },
+  'mechanical-sludge-thickener': { stage: 'Thickening', pathway: '03' },
+  'belt-filter-press': { stage: 'Dewatering', pathway: '04' },
+  'belt-filter-press-with-thickener': { stage: 'Dewatering', pathway: '04' },
+  'belt-low-temperature-dryer': { stage: 'Drying', pathway: '05' },
+  'dosing-unit': { stage: 'Chemical Dosing', pathway: '06' },
 }
 
 export const BELT_WIDTH_OPTIONS = [600, 1000, 1500, 2000, 3000] as const
@@ -151,7 +157,7 @@ export function adaptProduct(p: DbProduct): Product {
     summary: p.description,
     description: p.description,
     overview: p.overview,
-    images: p.gallery.length ? p.gallery : p.imageUrl ? [p.imageUrl] : [],
+    images: (p.gallery.length ? p.gallery : p.imageUrl ? [p.imageUrl] : []).slice(0, 2),
     specs: p.specs,
     features: p.features,
     applications: p.applications,

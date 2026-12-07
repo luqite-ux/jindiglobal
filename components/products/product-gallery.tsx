@@ -6,7 +6,7 @@ import { Lightbox } from '@/components/shared/lightbox'
 import { cn } from '@/lib/utils'
 
 export function ProductGallery({ name, images }: { name: string; images: string[] }) {
-  const main = images.slice(0, 3)
+  const main = images.slice(0, 2)
   const [active, setActive] = useState(0)
   const [zoom, setZoom] = useState<number | null>(null)
   const items = main.map((src, i) => ({ src, alt: `${name} view ${i + 1}`, caption: name }))
@@ -36,7 +36,7 @@ export function ProductGallery({ name, images }: { name: string; images: string[
       </button>
 
       {main.length > 1 ? (
-        <div className="mt-3 grid grid-cols-3 gap-3">
+        <div className="mt-3 grid grid-cols-2 gap-3">
           {main.map((src, i) => (
             <button
               type="button"
