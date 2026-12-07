@@ -62,10 +62,10 @@ export function CategoryGridSection({
             const cover = CATEGORY_REAL_COVERS[cat.slug] || catProds[0]?.images[0]
             const modelCodes = catProds.map((p) => p.code).join(' · ')
             return (
-              <RevealSection key={cat.slug} delayMs={(idx % 3) * 55} className="h-full">
+              <RevealSection key={cat.slug} delayMs={(idx % 3) * 55} className="h-full min-w-0">
                 <Link
                   href={`/products/category/${cat.slug}`}
-                  className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white transition-all hover:border-[#005EB8] hover:shadow-md"
+                  className="group flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white transition-all hover:border-[#005EB8] hover:shadow-md"
                 >
                   <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                     {cover ? (
@@ -82,15 +82,15 @@ export function CategoryGridSection({
                       {cat.pathway} · {catProds.length} {catProds.length === 1 ? 'Model' : 'Models'}
                     </span>
                   </div>
-                  <div className="flex flex-1 flex-col p-5 lg:p-6">
+                  <div className="flex flex-1 min-w-0 flex-col p-5 lg:p-6">
                     <h3 className="font-display text-lg lg:text-xl font-medium tracking-tight text-[#0F172A] group-hover:text-[#005EB8] transition-colors">
                       {cat.name}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-[#475569]">
                       {cat.tagline}
                     </p>
-                    <div className="mt-auto flex items-center justify-between gap-2 border-t border-[#E2E8F0] pt-4 mt-5">
-                      <span className="truncate font-mono text-xs text-[#64748B]" title={modelCodes}>
+                    <div className="mt-auto flex min-w-0 items-center justify-between gap-2 border-t border-[#E2E8F0] pt-4 mt-5">
+                      <span className="min-w-0 flex-1 truncate font-mono text-xs text-[#64748B]" title={modelCodes}>
                         {modelCodes}
                       </span>
                       <span className="inline-flex shrink-0 items-center gap-1 text-xs font-medium text-[#005EB8]">

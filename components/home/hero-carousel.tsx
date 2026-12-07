@@ -202,9 +202,9 @@ export function HeroCarousel({
                 </Button>
                 <Button
                   asChild
-                  variant="ghost"
+                  variant="outline"
                   size="lg"
-                  className="h-10 lg:h-11 rounded-full px-4 text-slate-200 hover:bg-white/10 hover:text-white"
+                  className="h-10 lg:h-11 rounded-full border-white/25 bg-slate-900/40 px-4 lg:px-5 text-white backdrop-blur-sm hover:border-white hover:bg-white hover:text-[#0F172A]"
                 >
                   <Link href="/contact#rfq">
                     <MessageSquareQuote className="size-4" />
