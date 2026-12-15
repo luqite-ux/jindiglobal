@@ -107,13 +107,7 @@ export default async function ProductDetailPage({
           </div>
 
           <div className="lg:col-span-6 flex flex-col">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-md bg-[#005EB8] px-2.5 py-1 font-mono text-xs font-semibold text-white">
-                {product.code}
-              </span>
-            </div>
-
-            <h1 className="mt-4 font-display text-3xl font-medium tracking-tight text-[#0F172A] lg:text-4xl">
+            <h1 className="font-display text-3xl font-medium tracking-tight text-[#0F172A] lg:text-4xl">
               {product.name}
             </h1>
             <div className="mt-4 whitespace-pre-line text-base leading-relaxed text-[#475569]">
@@ -123,9 +117,9 @@ export default async function ProductDetailPage({
             <div className="mt-6 flex flex-wrap gap-3">
               <a
                 href="#product-rfq"
-                className="inline-flex h-10 items-center justify-center rounded-full bg-[#005EB8] px-6 text-sm font-medium text-white hover:bg-[#004A94] transition-colors"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-[#0c4a6e] shadow-xs hover:border-[#0284c7] hover:text-[#0284c7] transition-colors"
               >
-                Request Quote
+                Request Quote ↓
               </a>
             </div>
 

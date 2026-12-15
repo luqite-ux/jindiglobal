@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, FileText } from 'lucide-react'
+import { Button } from '@/components/ui/button'
 import { RevealSection } from '@/components/shared/reveal-section'
 import { brochures } from '@/lib/data/content'
 import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
@@ -65,6 +66,36 @@ export default function DownloadPage() {
             </RevealSection>
           ))}
         </div>
+
+        <RevealSection>
+          <div
+            id="catalogue"
+            className="flex flex-col items-start justify-between gap-5 rounded-xl border border-[#BAE6FD] bg-[#F0F9FF] p-6 sm:flex-row sm:items-center lg:px-8"
+          >
+            <div className="flex items-start gap-4">
+              <div className="grid size-11 shrink-0 place-items-center rounded-lg bg-[#005EB8] text-white">
+                <FileText className="size-5" />
+              </div>
+              <div>
+                <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#005EB8]">
+                  Technical Documentation · PDF
+                </p>
+                <h2 className="mt-0.5 font-display text-lg font-medium text-[#0F172A]">
+                  Wuxi Jindi Equipment Product Catalogue (PDF)
+                </h2>
+                <p className="mt-1 text-sm text-[#475569]">
+                  Complete selection tables, dimensional drawings, and process specs across all 6 equipment lines.
+                </p>
+              </div>
+            </div>
+            <Button asChild className="shrink-0 rounded-full bg-[#005EB8] px-6 text-white hover:bg-[#004A94]">
+              <Link href="/contact#rfq">
+                Request PDF Catalogue
+                <ArrowRight className="size-4" />
+              </Link>
+            </Button>
+          </div>
+        </RevealSection>
       </div>
     </div>
   )
