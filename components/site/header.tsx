@@ -3,13 +3,11 @@
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { ChevronDown, Menu, ShoppingBag, X } from 'lucide-react'
-import { Button } from '@/components/ui/button'
+import { ChevronDown, Menu, X } from 'lucide-react'
 import { NAV, localize } from '@/lib/data/site'
 import type { Category } from '@/lib/catalog-adapter'
 import { siteTypographyStyle } from '@/lib/site-content/typography'
 import { Logo } from './logo'
-import { useQuote } from '@/components/quote/quote-provider'
 
 export function Header({
   categories,
@@ -36,7 +34,6 @@ export function Header({
   const openedByHoverRef = useRef<boolean>(false)
   const suppressedUntilRef = useRef<number>(0)
   const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
-  const { codes, setOpen } = useQuote()
 
   const cancelCloseTimer = () => {
     if (closeTimerRef.current) {
@@ -170,7 +167,6 @@ export function Header({
                       suppressedUntilRef.current = 0
                       if (isOpenRef.current) {
                         if (openedByHoverRef.current) {
-                          // Hover opened synchronously before click; pin open instead of toggling closed
                           openedByHoverRef.current = false
                           setMegaOpen(true)
                           return
@@ -194,7 +190,7 @@ export function Header({
                     <div
                       id="products-mega-menu"
                       role="region"
-                      aria-label="Equipment categories"
+                      aria-label="Product lines"
                       onMouseEnter={cancelCloseTimer}
                       onMouseLeave={() => scheduleClose(220)}
                       className="fixed inset-x-0 top-[68px] z-50 mx-auto w-[min(92vw,960px)] pt-3"
@@ -202,7 +198,7 @@ export function Header({
                       <div className="rounded-xl border border-[#E2E8F0] bg-white p-6 shadow-xl">
                         <div className="mb-3 flex items-center justify-between border-b border-[#E2E8F0] pb-2.5">
                           <span className="font-mono text-xs font-medium uppercase tracking-wider text-[#64748B]">
-                            Equipment Categories ({categories.length})
+                            Product Lines ({categories.length})
                           </span>
                           <Link
                             href="/products"
@@ -211,7 +207,7 @@ export function Header({
                             }}
                             className="text-xs font-medium text-[#005EB8] hover:underline"
                           >
-                            All 19 Equipment Series →
+                            All Equipment Series →
                           </Link>
                         </div>
                         <div className="grid grid-cols-2 gap-2.5">
@@ -222,14 +218,14 @@ export function Header({
                               onClick={() => {
                                 closeMenu(true)
                               }}
-                              className="group rounded-lg border border-transparent p-3 transition-colors hover:border-[#E2E8F0] hover:bg-white"
+                              className="group rounded-lg border border-transparent p-3 transition-colors hover:border-[#E2E8F0] hover:bg-slate-50/70"
                             >
                               <div className="flex items-center justify-between gap-2">
                                 <span className="text-sm font-medium text-[#0F172A] group-hover:text-[#005EB8]">
                                   {cat.name}
                                 </span>
                                 <span className="font-mono text-[11px] text-[#64748B] shrink-0">
-                                  {cat.pathway}
+                                  Product Line {cat.pathway}
                                 </span>
                               </div>
                               <p className="mt-1 line-clamp-1 text-xs text-[#64748B]">{cat.tagline}</p>
@@ -257,28 +253,12 @@ export function Header({
           })}
         </nav>
 
-        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={() => setOpen(true)}
-            className="relative border-[#E2E8F0] bg-white text-[#0F172A] px-2.5 sm:px-3"
-            aria-label="Open quote list"
-          >
-            <ShoppingBag className="size-4 text-[#005EB8]" />
-            <span className="hidden md:inline text-xs font-medium">Quote List</span>
-            {codes.length > 0 && (
-              <span className="ml-1 grid size-5 place-items-center rounded-full bg-[#005EB8] font-mono text-[11px] font-semibold text-white">
-                {codes.length}
-              </span>
-            )}
-          </Button>
-
+        <div className="flex items-center gap-2 shrink-0">
           <Link
             href="/contact#rfq"
             data-hq-field="navigation.cta_label"
             style={ctaStyle}
-            className="hq-typography inline-flex h-8 sm:h-9 items-center justify-center rounded-full bg-[#005EB8] px-3 sm:px-4 text-[14px] font-medium text-white hover:bg-[#004A94] transition-colors whitespace-nowrap"
+            className="hq-typography inline-flex h-8 sm:h-9 items-center justify-center rounded-full bg-[#005EB8] px-3.5 sm:px-5 text-[14px] font-medium text-white hover:bg-[#004A94] transition-colors whitespace-nowrap"
           >
             {ctaLabel}
           </Link>
@@ -312,7 +292,7 @@ export function Header({
                       className={`flex items-center justify-between rounded-lg px-3 py-2.5 text-left text-sm font-medium ${
                         active || mobileProductsOpen
                           ? 'border border-[#005EB8] bg-white text-[#005EB8]'
-                          : 'text-[#0F172A] hover:bg-white'
+                          : 'text-[#0F172A] hover:bg-slate-50'
                       }`}
                     >
                       <span>{localize(item.label)}</span>
@@ -328,7 +308,7 @@ export function Header({
                           }}
                           className="rounded-md px-2 py-1.5 text-xs font-semibold text-[#005EB8]"
                         >
-                          All 19 Equipment Series
+                          All Equipment Series
                         </Link>
                         {categories.map((cat) => (
                           <Link
@@ -357,7 +337,7 @@ export function Header({
                     setMobileOpen(false)
                   }}
                   className={`rounded-lg px-3 py-2.5 text-sm font-medium ${
-                    active ? 'border border-[#005EB8] bg-white text-[#005EB8]' : 'text-[#0F172A] hover:bg-white'
+                    active ? 'border border-[#005EB8] bg-white text-[#005EB8]' : 'text-[#0F172A] hover:bg-slate-50'
                   }`}
                 >
                   {localize(item.label)}

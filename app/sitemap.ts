@@ -12,7 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     fetchPublishedArticles('en'),
   ])
 
-  const staticRoutes = ['', '/products', '/about', '/quality', '/cases', '/news', '/contact'].map((route) => ({
+  const staticRoutes = ['', '/products', '/references', '/about', '/news', '/download', '/contact'].map((route) => ({
     url: `${SITE_URL}${route || '/'}`,
     lastModified: new Date(),
     changeFrequency: route === '' ? ('weekly' as const) : ('monthly' as const),

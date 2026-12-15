@@ -1,17 +1,8 @@
 import type { Metadata } from 'next'
 import { HeroCarousel } from '@/components/home/hero-carousel'
-import {
-  CategoryGridSection,
-  CoreCapabilitiesSection,
-  FieldMotionSection,
-  HomeRfqSection,
-  NewsHighlightsSection,
-  QualitySection,
-} from '@/components/home/sections'
-import { RevealSection } from '@/components/shared/reveal-section'
+import { CategoryGridSection } from '@/components/home/sections'
 import { adaptCategory, adaptProduct } from '@/lib/catalog-adapter'
 import { fetchCategories, fetchProducts } from '@/lib/products-db'
-import { fetchPublishedArticles } from '@/lib/articles-db'
 import { safeGetSiteContent, siteContentMetadata } from '@/lib/site-content/site-content'
 import { SITE_URL } from '@/lib/seo-schema'
 
@@ -33,45 +24,19 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function HomePage() {
-  const [snapshot, dbCats, dbProds, articles] = await Promise.all([
+  const [snapshot, dbCats, dbProds] = await Promise.all([
     safeGetSiteContent('en'),
     fetchCategories('en'),
     fetchProducts('en'),
-    fetchPublishedArticles('en'),
   ])
 
   const categories = dbCats.map(adaptCategory)
   const products = dbProds.map(adaptProduct)
 
-  const homePage = snapshot?.pages.find((p) => p.path === '/')
-  const heroMod = homePage?.modules.find((m) => m.key === 'hero' || m.type === 'hero')
-  const heritageMod = homePage?.modules.find((m) => m.key === 'heritage' || m.type === 'heritage')
-
   const content = (
     <>
-      <HeroCarousel values={heroMod?.values} styles={heroMod?.styles} />
-
+      <HeroCarousel />
       <CategoryGridSection categories={categories} products={products} />
-
-      <RevealSection>
-        <FieldMotionSection />
-      </RevealSection>
-
-      <RevealSection>
-        <CoreCapabilitiesSection values={heritageMod?.values} styles={heritageMod?.styles} />
-      </RevealSection>
-
-      <RevealSection>
-        <QualitySection />
-      </RevealSection>
-
-      <RevealSection>
-        <NewsHighlightsSection articles={articles} />
-      </RevealSection>
-
-      <RevealSection>
-        <HomeRfqSection />
-      </RevealSection>
     </>
   )
 

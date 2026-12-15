@@ -2,6 +2,7 @@ import { IMG } from './site'
 
 export interface Certificate {
   id: string
+  group: 'iso' | 'cnas'
   title: string
   standard: string
   image: string
@@ -14,6 +15,7 @@ export interface Certificate {
 export const certificates: Certificate[] = [
   {
     id: 'iso-9001',
+    group: 'iso',
     title: 'ISO 9001:2015 Quality Management System',
     standard: 'ISO 9001:2015 / GB/T 19001-2016',
     image: IMG.iso9001,
@@ -30,6 +32,7 @@ export const certificates: Certificate[] = [
   },
   {
     id: 'iso-14001',
+    group: 'iso',
     title: 'ISO 14001:2015 Environmental Management System',
     standard: 'ISO 14001:2015 / GB/T 24001-2016',
     image: IMG.iso14001,
@@ -46,6 +49,7 @@ export const certificates: Certificate[] = [
   },
   {
     id: 'iso-45001',
+    group: 'iso',
     title: 'ISO 45001:2018 Occupational Health & Safety',
     standard: 'ISO 45001:2018 / GB/T 45001-2020',
     image: IMG.iso45001,
@@ -62,7 +66,8 @@ export const certificates: Certificate[] = [
   },
   {
     id: 'cnas-2026fl017',
-    title: 'CNAS Laboratory Test Report 2026FL017',
+    group: 'cnas',
+    title: 'Test Report for Belt Filter Press',
     standard: 'JB/T 8102-2008',
     image: IMG.cnasP1,
     secondaryImage: IMG.cnasP2,
@@ -95,88 +100,109 @@ export const galleryScenes: ScenePhoto[] = [
   {
     id: 'gate',
     category: 'facility',
-    title: 'Wuxi Headquarters Entrance',
-    caption: 'No. 229 Xida Road, Meicun Industrial Park entrance monument in Xinwu District, Wuxi.',
+    title: 'Factory Main Gate',
+    caption: '',
     src: IMG.scenes.gate,
   },
   {
-    id: 'factory-exterior',
+    id: 'headquarters-office',
     category: 'facility',
-    title: 'Manufacturing Complex Exterior',
-    caption: 'In-house fabrication complex in Wuxi dedicated to stainless steel machining, welding, and factory acceptance testing.',
-    src: IMG.scenes.factoryExterior,
+    title: 'Headquarters Office',
+    caption: '',
+    src: IMG.scenes.headquartersOffice,
   },
   {
     id: 'workshop-bay',
     category: 'facility',
-    title: '10-Ton Crane Bay & Export Crating',
-    caption: 'Finished dewatering skids wrapped alongside ISPM export wooden crates inside the main hall.',
+    title: 'Neatly staged finished equipment',
+    caption: '',
     src: IMG.scenes.workshopBay,
   },
   {
     id: 'inspect-dual-troughs',
     category: 'inspection',
-    title: 'Client Inspection — Screw Conveyors & Bridge Trusses',
-    caption: 'Overseas buyers and Jindi engineers reviewing dual stainless steel screw troughs and scraper trusses.',
+    title: 'Client FAT',
+    caption: 'The African client witnessed the on-site FAT for screw conveyors and sludge scrapers at our factory.',
     src: IMG.scenes.inspectDualTroughs,
   },
   {
     id: 'inspect-walkaround',
     category: 'inspection',
-    title: 'Client Inspection — Stainless Drum & Belt Press',
-    caption: 'Joint factory walkthrough inspecting weld finish, drum concentricity, and hydraulic headers.',
+    title: 'Client FAT',
+    caption: 'The European client witnessed the on-site FAT for the polymer dosing unit and belt filter press at our factory.',
     src: IMG.scenes.inspectWalkaround,
   },
   {
     id: 'inspect-electrical',
     category: 'inspection',
-    title: 'Electrical & Pneumatic Pre-Shipment Check',
-    caption: 'Engineers verifying control cabinet wiring and pneumatic belt-tracking loops prior to dispatch.',
+    title: 'Client FAT',
+    caption: 'The African client witnessed the on-site FAT for belt filter presses at our factory.',
     src: IMG.scenes.inspectElectrical,
   },
   {
     id: 'site-delegation',
     category: 'inspection',
-    title: 'International Engineering Delegation Site Audit',
-    caption: 'Seven international and domestic project engineers beside a multi-bay stainless thickener walkway.',
+    title: 'Client Site Visit — Project Site',
+    caption: 'The Middle Eastern client visited the project site to inspect the operating belt filter presses.',
     src: IMG.scenes.sitePlatformDelegation,
   },
   {
     id: 'expo-team',
     category: 'exhibition',
-    title: 'IE Expo China Booth W4-D17 Engineering Team',
-    caption: 'Wuxi Jindi technical specialists greeting utility engineers and EPC buyers at IE Expo Shanghai.',
+    title: 'Our Technical & Sales Team',
+    caption: '',
     src: IMG.scenes.expoTeam,
   },
   {
     id: 'expo-consult',
     category: 'exhibition',
-    title: 'Exhibition Application Consultations',
-    caption: 'Live process discussions matching screen apertures and belt press widths to industrial effluents.',
+    title: 'Face-to-Face Client Consultation',
+    caption: '',
     src: IMG.scenes.expoConsult,
   },
   {
     id: 'expo-roundtable',
     category: 'exhibition',
-    title: 'Project Sizing Roundtable at Booth W4-D17',
-    caption: 'Buyers reviewing flow curves and cake dryness metrics next to live demonstration equipment.',
+    title: 'Exhibits Attracting Wide Visitor Interest',
+    caption: '',
     src: IMG.scenes.expoRoundtable,
   },
   {
     id: 'expo-facade',
     category: 'exhibition',
-    title: 'Three-Stage Dewatering & Drying Schematic Booth',
-    caption: 'System schematic backdrop illustrating primary dewatering, deep squeezing, and thermal reduction.',
+    title: 'Visitors stop for technical discussions.',
+    caption: '',
     src: IMG.scenes.expoFacade,
   },
   {
     id: 'expo-drum-demo',
     category: 'exhibition',
-    title: 'Live Rotary Drum Screen Demonstration',
-    caption: 'Stainless steel rotary wedgewire drum cutaway inspected by visiting municipal operators.',
+    title: 'Visitors Examining Fabrication Quality of the Rotary Drum Screen.',
+    caption: '',
     src: IMG.scenes.expoDrumDemo,
   },
 ]
+
+export const brochures = [
+  {
+    id: 'sludge-thickening-dewatering',
+    title: 'Sludge Thickening and Dewatering System',
+    subtitle: 'Belt filter press which is highly suitable for sludge filtration characteristics',
+    image: IMG.brochures.sludgeDewatering,
+  },
+  {
+    id: 'drum-screen-outside-in',
+    title: 'Drum Screen (Outside-in)',
+    subtitle: 'An energy-saving intelligent outside-in flow fine screen',
+    image: IMG.brochures.drumOutsideIn,
+  },
+  {
+    id: 'drum-screen-inside-out',
+    title: 'Drum Screen (Inside-out)',
+    subtitle: 'An inside-out flow fine screen achieving complete screening',
+    image: IMG.brochures.drumInsideOut,
+  },
+] as const
 
 export const pathways = [
   { id: 'A', title: 'Screening', body: 'Fine drum screens remove fibers and coarse solids from raw wastewater or sludge streams.' },
@@ -188,10 +214,18 @@ export const pathways = [
 ]
 
 export const personas = [
-  { title: 'Design Institutes / Engineering Advisors', body: 'Equipment selection data, footprint dimensions, motor loads, and national standards references for tender packages.' },
-  { title: 'Plant End-User Technical Teams', body: 'Operating parameters, enclosed maintenance access, and wear-part coordination for continuous plant operation.' },
-  { title: 'Wastewater EPC Contractors', body: 'Predictable 60-day custom build schedules, seaworthy export crating, and FAT inspection documentation.' },
-  { title: 'Sludge Dewatering Line Retrofits', body: 'High-pressure dewatering additions, thickener upgrades, and closed-loop dryers fitted into existing sludge rooms.' },
+  {
+    title: 'Design Institutes / Engineering Advisors',
+    body: 'JINDI is your trusted advisor for professional process solutions.',
+  },
+  {
+    title: 'Plant End-User Technical Teams',
+    body: 'JINDI is your thoughtful operation & maintenance advisor.',
+  },
+  {
+    title: 'Wastewater EPC Contractors',
+    body: 'JINDI is your reliable project delivery partner.',
+  },
 ]
 
 export const faqGroups = [
@@ -200,7 +234,7 @@ export const faqGroups = [
     items: [
       { q: 'What is the minimum order quantity?', a: 'MOQ is 1 unit. Custom OEM and ODM stainless fabrications are built to project drawings.' },
       { q: 'What are typical lead times?', a: 'Standard delivery is 30–60 days, anchored on a 60 calendar day custom fabrication schedule for up to 20 sets per month.' },
-      { q: 'Which regions do you export to?', a: 'Equipment is supplied across North America, Russia, the Middle East, Southeast Asia, and West Asia.' },
+      { q: 'Which regions do you export to?', a: 'Equipment is supplied across Asia, Africa, Europe, and America.' },
       { q: 'Are third-party inspections supported before shipment?', a: 'Yes. Factory acceptance runs, client walkthroughs, and third-party inspection reports are supported prior to crating.' },
     ],
   },
@@ -208,7 +242,7 @@ export const faqGroups = [
     title: 'Engineering & Standards',
     items: [
       { q: 'What data helps size a belt filter press or thickener?', a: 'Share sludge source, influent dry solids concentration (%), daily hydraulic flow (m³/h or m³/d), target cake moisture (%), and room height.' },
-      { q: 'Which Chinese machinery standards govern your designs?', a: 'Jindi principals presided over drafting JB/T 10502 and JB/T 8102. Model DNY2000C passed 11 JB/T 8102-2008 tests under CNAS Report 2026FL017.' },
+      { q: 'Which Chinese machinery standards govern your designs?', a: 'Jindi principals led the revision of industry standards JB/T 10502 and JB/T 8102. Model DNY2000C passed 11 JB/T 8102-2008 tests under CNAS Report 2026FL017.' },
       { q: 'Can standard units handle corrosive industrial wastewater?', a: 'Wetted frames, drums, and splash panels are selectable in SS304, SS316L, or Duplex 2205 steel, with UPVC/PVDF manifolds for dosing skids.' },
     ],
   },

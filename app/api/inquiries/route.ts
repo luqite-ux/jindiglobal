@@ -24,6 +24,8 @@ export async function POST(request: NextRequest) {
   const company = typeof body.company === 'string' ? body.company.trim() : ''
   const subject = typeof body.subject === 'string' ? body.subject.trim() : ''
   const message = typeof body.message === 'string' ? body.message.trim() : ''
+  const attachmentUrl = typeof body.attachmentUrl === 'string' ? body.attachmentUrl.trim() : ''
+  const attachmentName = typeof body.attachmentName === 'string' ? body.attachmentName.trim() : ''
   const productInterest =
     typeof body.product === 'string'
       ? body.product.trim()
@@ -69,6 +71,12 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: errorMsg, code: captchaResult.code }, { status: 400 })
   }
 
+  let finalMessage = message
+  if (attachmentUrl && /^https:\/\/[a-z0-9.-]+\/site-assets\/jindiglobal\/inquiries\//i.test(attachmentUrl)) {
+    const label = attachmentName ? attachmentName.replace(/[\r\n]/g, ' ').slice(0, 140) : 'Technical Attachment'
+    finalMessage = `${message}\n\nAttachment: ${label}\n${attachmentUrl}`
+  }
+
   const combinedSubject = subject || (productInterest ? `RFQ: ${productInterest}` : 'Equipment Technical RFQ')
   const { data: inserted, error: insertError } = await supabase
     .from('inquiries')
@@ -79,8 +87,8 @@ export async function POST(request: NextRequest) {
       phone: phone || null,
       company: company || null,
       subject: combinedSubject,
-      message,
-      status: 'pending',
+      message: finalMessage,
+      status: 'unread',
     })
     .select('id, created_at')
     .single()

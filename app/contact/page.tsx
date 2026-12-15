@@ -3,12 +3,11 @@ import { Mail, MapPin, Phone } from 'lucide-react'
 import { RevealSection } from '@/components/shared/reveal-section'
 import { SectionHeading } from '@/components/shared/section-heading'
 import { RfqForm } from '@/components/shared/rfq-form'
-import { QuoteSummary } from '@/components/quote/quote-summary'
 import { IMG, SITE } from '@/lib/data/site'
 import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
 
 export const metadata: Metadata = {
-  title: 'Contact & Request Technical Proposal',
+  title: 'Contact & Request Quote',
   description:
     'Contact Wuxi Jindi Environmental Technic Co., Ltd. at No. 229 Xida Road, Wuxi or info@jindiglobal.com for sludge dewatering sizing and CAD drawings.',
   alternates: { canonical: `${SITE_URL}/contact` },
@@ -25,7 +24,7 @@ export default function ContactPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
-          eyebrow="Engineering & Export Desk"
+          eyebrow="Contact"
           title="Request Equipment Sizing or Custom Drawings"
           description="Send sludge flow, dry solids %, target cake moisture, or equipment series codes to receive formal specifications and schedule details."
         />
@@ -66,14 +65,12 @@ export default function ContactPage() {
                 </div>
               </div>
             </div>
-
-            <QuoteSummary />
           </div>
 
           <div id="rfq" className="lg:col-span-7">
             <RevealSection>
               <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 sm:p-10">
-                <h2 className="mb-5 font-display text-2xl font-medium text-[#0F172A]">Technical Inquiry Form</h2>
+                <h2 className="mb-5 font-display text-2xl font-medium text-[#0F172A]">Inquiry Details</h2>
                 <RfqForm captchaScope="contact-rfq" source="contact-page" />
               </div>
             </RevealSection>

@@ -1,8 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound, permanentRedirect } from 'next/navigation'
-import { ArrowLeft, CheckCircle2, ShieldCheck } from 'lucide-react'
-import { AddToQuoteButton } from '@/components/quote/add-to-quote'
+import { ArrowLeft } from 'lucide-react'
 import { ProductCard } from '@/components/shared/product-card'
 import { RevealSection } from '@/components/shared/reveal-section'
 import { ProductGallery } from '@/components/products/product-gallery'
@@ -92,7 +91,7 @@ export default async function ProductDetailPage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
 
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
-        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#E2E8F0] pb-4 text-sm text-[#475569]">
+        <div className="flex items-center border-b border-[#E2E8F0] pb-4 text-sm text-[#475569]">
           <Link
             href={category ? `/products/category/${category.slug}` : '/products'}
             className="inline-flex items-center gap-1.5 font-medium text-[#005EB8] hover:underline"
@@ -100,9 +99,6 @@ export default async function ProductDetailPage({
             <ArrowLeft className="size-4" />
             {category ? `Back to ${category.name}` : 'Back to All Equipment'}
           </Link>
-          <span className="font-mono text-xs text-[#64748B]">
-            {category?.name ?? product.category} · Line {product.pathway}
-          </span>
         </div>
 
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
@@ -115,40 +111,27 @@ export default async function ProductDetailPage({
               <span className="rounded-md bg-[#005EB8] px-2.5 py-1 font-mono text-xs font-semibold text-white">
                 {product.code}
               </span>
-              <span className="rounded-md border border-[#E2E8F0] bg-white px-2.5 py-1 font-mono text-xs text-[#475569]">
-                {product.stage}
-              </span>
-              {product.certificationNo ? (
-                <Link
-                  href="/quality"
-                  className="inline-flex items-center gap-1 rounded-md border border-[#BAE6FD] bg-white px-2.5 py-1 font-mono text-xs font-medium text-[#005EB8] hover:border-[#005EB8]"
-                >
-                  <ShieldCheck className="size-3.5" />
-                  {product.certificationNo}
-                </Link>
-              ) : null}
             </div>
 
             <h1 className="mt-4 font-display text-3xl font-medium tracking-tight text-[#0F172A] lg:text-4xl">
               {product.name}
             </h1>
-            <p className="mt-4 text-base leading-relaxed text-[#475569]">
+            <div className="mt-4 whitespace-pre-line text-base leading-relaxed text-[#475569]">
               {product.overview}
-            </p>
+            </div>
 
             <div className="mt-6 flex flex-wrap gap-3">
-              <AddToQuoteButton code={product.code} />
               <a
                 href="#product-rfq"
-                className="inline-flex h-10 items-center justify-center rounded-md border border-[#CBD5E1] bg-white px-5 text-sm font-medium text-[#0F172A] hover:border-[#005EB8] hover:text-[#005EB8] transition-colors"
+                className="inline-flex h-10 items-center justify-center rounded-full bg-[#005EB8] px-6 text-sm font-medium text-white hover:bg-[#004A94] transition-colors"
               >
-                Direct Technical RFQ ↓
+                Request Quote
               </a>
             </div>
 
             <div className="mt-8 rounded-xl border border-[#E2E8F0] bg-white p-6">
               <h2 className="font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
-                Technical Parameter Schedule
+                Technical Parameters
               </h2>
               <dl className="mt-4 divide-y divide-[#E2E8F0] border-t border-[#E2E8F0] text-sm">
                 {specRows.map((row) => (
@@ -163,59 +146,10 @@ export default async function ProductDetailPage({
         </div>
 
         <RevealSection>
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
-            {product.features.length > 0 ? (
-              <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-                <h2 className="font-display text-lg font-medium text-[#0F172A]">Design Highlights</h2>
-                <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
-                  {product.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2">
-                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
-                      <span>{f}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
-
-            {product.applications.length > 0 ? (
-              <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-                <h2 className="font-display text-lg font-medium text-[#0F172A]">Process Applications</h2>
-                <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
-                  {product.applications.map((a) => (
-                    <li key={a} className="flex items-start gap-2">
-                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
-                      <span>{a}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
-
-            {product.advantages.length > 0 ? (
-              <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-                <h2 className="font-display text-lg font-medium text-[#0F172A]">Engineering Details</h2>
-                <ul className="mt-4 space-y-2.5 text-sm text-[#475569]">
-                  {product.advantages.map((d) => (
-                    <li key={d} className="flex items-start gap-2">
-                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#005EB8]" />
-                      <span>{d}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
-          </div>
-        </RevealSection>
-
-        <RevealSection>
           <div id="product-rfq" className="mt-14 rounded-2xl border border-[#E2E8F0] bg-white p-6 sm:p-10">
             <div className="max-w-2xl mb-6">
-              <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
-                Project Inquiry · {product.code}
-              </p>
-              <h2 className="mt-1 font-display text-2xl font-medium text-[#0F172A]">
-                Request Sizing & GA Drawings for {product.name}
+              <h2 className="font-display text-2xl font-medium text-[#0F172A]">
+                Inquiry Details
               </h2>
             </div>
             <RfqForm

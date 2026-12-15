@@ -9,24 +9,32 @@ import { certificates, type Certificate } from '@/lib/data/content'
 export function CertificateCards({
   showGallery = true,
   prioritizeFirst = false,
+  group = 'all',
+  hideStandard = false,
 }: {
   showGallery?: boolean
   prioritizeFirst?: boolean
+  group?: 'iso' | 'cnas' | 'all'
+  hideStandard?: boolean
 }) {
   const [active, setActive] = useState<{ cert: Certificate; imageSrc: string; label: string } | null>(null)
+  const items = group === 'all' ? certificates : certificates.filter((c) => c.group === group)
+  const gridCols = items.length === 1 ? 'grid-cols-1 max-w-4xl' : 'md:grid-cols-2'
 
   return (
     <>
-      <div className="grid gap-6 md:grid-cols-2">
-        {certificates.map((cert, idx) => (
+      <div className={`grid gap-6 ${gridCols}`}>
+        {items.map((cert, idx) => (
           <RevealSection key={cert.id} delayMs={(idx % 2) * 60} className="h-full">
             <article className="flex h-full flex-col rounded-xl border border-[#E2E8F0] bg-white p-6 transition-colors hover:border-[#005EB8]">
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="font-mono text-xs font-medium uppercase tracking-widest text-[#005EB8]">
-                    {cert.standard}
-                  </p>
-                  <h3 className="mt-1.5 font-display text-xl font-medium tracking-tight text-[#0F172A]">
+                  {!hideStandard ? (
+                    <p className="font-mono text-xs font-medium uppercase tracking-widest text-[#005EB8]">
+                      {cert.standard}
+                    </p>
+                  ) : null}
+                  <h3 className={`${hideStandard ? '' : 'mt-1.5'} font-display text-xl font-medium tracking-tight text-[#0F172A]`}>
                     {cert.title}
                   </h3>
                 </div>
@@ -53,7 +61,7 @@ export function CertificateCards({
                       onClick={() =>
                         setActive({ cert, imageSrc: cert.image, label: cert.title })
                       }
-                      className="group relative block aspect-[3/4] w-full overflow-hidden rounded-lg border border-[#E2E8F0] bg-white p-1 text-left transition-colors hover:border-[#005EB8]"
+                      className="group relative block aspect-[3/4] w-full overflow-hidden rounded-lg border border-[#E2E8F0] bg-white p-1 text-left transition-colors hover:border-[#005EB8] cursor-pointer"
                     >
                       <img
                         src={cert.image}
@@ -80,7 +88,7 @@ export function CertificateCards({
                             label: `${cert.title} — ${cert.secondaryCaption || 'Page 2'}`,
                           })
                         }
-                        className="group relative block aspect-[3/4] w-full overflow-hidden rounded-lg border border-[#E2E8F0] bg-white p-1 text-left transition-colors hover:border-[#005EB8]"
+                        className="group relative block aspect-[3/4] w-full overflow-hidden rounded-lg border border-[#E2E8F0] bg-white p-1 text-left transition-colors hover:border-[#005EB8] cursor-pointer"
                       >
                         <img
                           src={cert.secondaryImage}
@@ -103,7 +111,7 @@ export function CertificateCards({
                     <button
                       type="button"
                       onClick={() => setActive({ cert, imageSrc: cert.image, label: cert.title })}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-[#CBD5E1] bg-white px-3.5 py-1.5 text-xs font-medium text-[#0F172A] transition-colors hover:border-[#005EB8] hover:text-[#005EB8]"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#CBD5E1] bg-white px-3.5 py-1.5 text-xs font-medium text-[#0F172A] transition-colors hover:border-[#005EB8] hover:text-[#005EB8] cursor-pointer"
                     >
                       <ZoomIn className="size-3.5 text-[#005EB8]" />
                       View Full Certificate Scan

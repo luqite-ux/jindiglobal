@@ -22,10 +22,11 @@ function readFieldStr(values: Record<string, unknown> | undefined, key: string, 
 
 const CATEGORY_REAL_COVERS: Record<string, string> = {
   'wastewater-pretreatment-equipment': IMG.real.drumScreen,
-  'clarifier-and-sludge-discharge-equipment': IMG.banner2,
-  'sludge-thickening-equipment': IMG.banner1,
+  'clarifier-and-sludge-discharge-equipment': IMG.real.highDensityClarifier,
+  'sludge-thickening-equipment': IMG.real.thickenerCover,
   'sludge-dewatering-equipment': IMG.real.beltPress,
   'sludge-drying-equipment': IMG.real.beltDryer,
+  'chemical-dosing-equipment': IMG.real.chemicalDosing,
 }
 
 export function CategoryGridSection({
@@ -39,17 +40,16 @@ export function CategoryGridSection({
     <section
       id="equipment-categories"
       data-section-id="equipment-categories-grid"
-      className="border-b border-[#E2E8F0] bg-white py-16 lg:py-20"
+      className="bg-white py-16 lg:py-20"
     >
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
-          eyebrow={`Step-by-Step Process Guide · ${categories.length} Product Lines`}
-          title="Solutions by Wastewater & Sludge Treatment Stage"
-          description="Select the treatment stage matching your plant challenge to inspect dedicated equipment models and technical specifications."
+          title="6 Product Lines Covering Sludge & Wastewater Treatment Equipment"
+          description="Select the equipment type according to your process requirements to view corresponding models and technical specifications."
           action={
             <Button asChild variant="outline" className="border-[#E2E8F0] bg-white">
               <Link href="/products">
-                View All {products.length} Models
+                All Equipment Series
                 <ArrowRight className="size-4" />
               </Link>
             </Button>
@@ -79,7 +79,7 @@ export function CategoryGridSection({
                       />
                     ) : null}
                     <span className="absolute top-3 left-3 rounded-md bg-[#0F172A]/85 px-2.5 py-1 font-mono text-[11px] font-semibold tracking-wider text-white backdrop-blur-xs">
-                      {cat.pathway} · {catProds.length} {catProds.length === 1 ? 'Model' : 'Models'}
+                      Product Line {cat.pathway}
                     </span>
                   </div>
                   <div className="flex flex-1 min-w-0 flex-col p-5 lg:p-6">

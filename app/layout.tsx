@@ -4,7 +4,6 @@ import { Inter, JetBrains_Mono } from 'next/font/google'
 import { Header } from '@/components/site/header'
 import { Footer } from '@/components/site/footer'
 import { QuoteProvider } from '@/components/quote/quote-provider'
-import { QuoteDrawer } from '@/components/quote/quote-drawer'
 import { AnalyticsListener } from '@/components/shared/analytics-listener'
 import { IMG, SITE } from '@/lib/data/site'
 import { adaptCategory, adaptProduct } from '@/lib/catalog-adapter'
@@ -153,7 +152,6 @@ export default async function RootLayout({
           />
           <main id="main">{children}</main>
           <Footer categories={categories} settings={settings} />
-          <QuoteDrawer />
         </QuoteProvider>
 
         {!preview ? <AnalyticsListener /> : null}

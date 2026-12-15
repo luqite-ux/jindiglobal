@@ -6,11 +6,11 @@ export const localize = <T,>(value: Localized<T>, locale: Locale = DEFAULT_LOCAL
 const R2 = 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal'
 
 export const IMG = {
-  logo: `${R2}/brand/9da554d97d905891c23a98f7.png`,
+  logo: `${R2}/v2-261215/logo-jindi-v2.png`,
   mark: `${R2}/brand/a47d8e856e5b6cf101f7de91.png`,
-  banner1: `${R2}/v2-real/hero-1-workshop-dn.jpg`,
-  banner2: `${R2}/v2-real/hero-2-clarifier-field.jpg`,
-  banner3: `${R2}/v2-real/hero-3-industrial-plant.jpg`,
+  banner1: `${R2}/v2-261215/hero-1-scraper.jpg`,
+  banner2: `${R2}/v2-261215/hero-2-workshop.jpg`,
+  banner3: `${R2}/v2-261215/hero-3-dny5.jpg`,
   iso9001: `${R2}/certs/70aea196c890b2a8da6edcd7.jpg`,
   iso14001: `${R2}/certs/0b7d890f53dbb509f4dbf970.jpg`,
   iso45001: `${R2}/certs/2a3a20892eae41f6b2245196.jpg`,
@@ -20,9 +20,16 @@ export const IMG = {
     workshopWide: `${R2}/v2-real/scene-workshop-wide.jpg`,
     scraperWorkshop: `${R2}/v2-real/scene-scraper-workshop.jpg`,
     drumScreen: `${R2}/v2-real/scene-drum-screen.jpg`,
-    highDensityClarifier: `${R2}/v2-real/scene-high-density-clarifier.jpg`,
-    beltPress: `${R2}/v2-real/scene-belt-press.jpg`,
-    beltDryer: `${R2}/v2-real/scene-belt-dryer.jpg`,
+    highDensityClarifier: `${R2}/v2-261215/cat-02-clarifier.jpg`,
+    thickenerCover: `${R2}/v2-real/hero-1-workshop-dn.jpg`,
+    beltPress: `${R2}/v2-261215/cat-04-dewatering-dnyga.jpg`,
+    beltDryer: `${R2}/v2-261215/cat-05-drying.jpg`,
+    chemicalDosing: `${R2}/v2-261215/cat-06-dosing.jpg`,
+  },
+  brochures: {
+    sludgeDewatering: `${R2}/v2-261215/brochure-sludge-dewatering.jpg`,
+    drumOutsideIn: `${R2}/v2-261215/brochure-drum-outside-in.jpg`,
+    drumInsideOut: `${R2}/v2-261215/brochure-drum-inside-out.jpg`,
   },
   motion: {
     dn2500Thickener: `${R2}/v2-real/motion-dn2500-thickener.webp`,
@@ -31,10 +38,11 @@ export const IMG = {
   },
   scenes: {
     gate: `${R2}/scenes/24cfbeaeb303fb4ec46c7a75.jpg`,
-    factoryExterior: `${R2}/scenes/8d403dfd9c9ebceb7e9259e0.jpg`,
+    factoryExterior: `${R2}/v2-261215/factory-exterior-clean.jpg`,
+    headquartersOffice: `${R2}/v2-261215/headquarters-office-7.jpg`,
     workshopBay: `${R2}/scenes/07e96227da0eb386f0fe08fa.jpg`,
     inspectDualTroughs: `${R2}/scenes/5e4bbef35d965bda8b2aafaf.jpg`,
-    inspectWalkaround: `${R2}/scenes/8aa61c7ade99e5305fe36b84.jpg`,
+    inspectWalkaround: `${R2}/v2-261215/fat-european-6.jpg`,
     inspectElectrical: `${R2}/scenes/1f67a8cc6e2c407bfe6a418d.jpg`,
     sitePlatformDelegation: `${R2}/scenes/ba1e1b6ac301357e5f745035.jpg`,
     expoTeam: `${R2}/scenes/05e98d6384ee769d107e0e83.jpg`,
@@ -53,7 +61,7 @@ export const SITE = {
   shortBrand: 'JINDI',
   domain: 'jindiglobal.com',
   url: 'https://jindiglobal.com',
-  tagline: 'Three decades of municipal and industrial sludge dewatering, screening, clarification, and low-temperature drying systems.',
+  tagline: 'REFINE THE ORDINARY, INSPIRE THE PROCESS',
   address: 'No. 229 Xida Road, Meicun Industrial Park, Xinwu District, Wuxi City, Jiangsu Province, China',
   phones: [
     { display: '+86 139 5157 6026', href: 'tel:+8613951576026' },
@@ -61,6 +69,12 @@ export const SITE = {
   ],
   email: 'info@jindiglobal.com',
   incorporated: 'March 3, 2011',
+  social: {
+    facebook: 'https://www.facebook.com/share/1CG1YcGdhA/?mibextid=wwXIfr',
+    instagram: 'https://www.instagram.com/wuxijindi7?lqvp=ZzU4dW5weG44dHlv&utm_source=qr',
+    tiktok: 'https://www.tiktok.com/@wuxi.jindi?_r=1&_t=ZP-9BbzFS9Ju6J',
+    linkedin: 'https://www.linkedin.com/in/wuxi-jindi-3b56bb451?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
+  },
   description:
     'Wuxi Jindi Environmental Technic Co., Ltd. engineers and manufactures municipal and industrial sludge dewatering equipment: fine drum screens, clarifiers, belt thickeners, belt filter presses, dosing units, and low-temperature belt dryers.',
 } as const
@@ -68,24 +82,24 @@ export const SITE = {
 export const NAV: { label: Localized<string>; href: string; mega?: boolean }[] = [
   { label: { en: 'Home' }, href: '/' },
   { label: { en: 'Products' }, href: '/products', mega: true },
-  { label: { en: 'Cases' }, href: '/cases' },
-  { label: { en: 'Quality' }, href: '/quality' },
-  { label: { en: 'About' }, href: '/about' },
+  { label: { en: 'References' }, href: '/references' },
+  { label: { en: 'About Us' }, href: '/about' },
   { label: { en: 'News' }, href: '/news' },
+  { label: { en: 'Download' }, href: '/download' },
   { label: { en: 'Contact' }, href: '/contact' },
 ]
 
 export const HERITAGE_STATS = [
-  { value: '30+ Years', label: 'Wastewater & sludge equipment manufacturing heritage' },
-  { value: 'JB/T 10502 & 8102', label: 'Industry standards presided over by our principals' },
-  { value: '6 Product Lines', label: 'Pretreatment through drying & chemical dosing' },
-  { value: 'ISO & CNAS', label: 'Certified management systems & third-party lab testing' },
-  { value: 'In-House Plant', label: 'Direct factory fabrication, assembly & pre-shipment testing' },
-  { value: '15 Years', label: 'Design service life' },
+  { value: '30+ Years Experience' },
+  { value: 'Led the revision of industry standard (JB/T 10502 & JB/T 8102)' },
+  { value: '6 Product Lines' },
+  { value: 'ISO Management System Certification' },
+  { value: 'In-house Manufacturing Facility' },
+  { value: 'CNAS-Lab Tested Products' },
 ] as const
 
 export const MANUFACTURING = {
-  buildings: 'Wuxi In-House Manufacturing Base',
+  buildings: 'Wuxi In-house Manufacturing Facility',
   monthlyOutput: '20 sets / month',
   leadTime: '30–60 days standard delivery',
   buildSchedule: '60 calendar days build schedule',
@@ -102,9 +116,8 @@ export const MANUFACTURING = {
 }
 
 export const EXPORT_REGIONS = [
-  'North America',
-  'Russia',
-  'Middle East',
-  'Southeast Asia',
-  'West Asia',
+  'Asia',
+  'Africa',
+  'Europe',
+  'America',
 ] as const

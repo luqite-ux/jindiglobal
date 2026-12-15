@@ -10,9 +10,9 @@ import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Wastewater & Sludge Equipment Catalog',
+  title: 'Product Lines & All Equipment Series',
   description:
-    'Browse 6 dedicated equipment lines and 19 stainless steel models across wastewater pretreatment, clarification, sludge thickening, belt dewatering, low-temperature drying, and chemical dosing.',
+    'Browse 6 product lines and 19 stainless steel equipment series across wastewater pretreatment, clarification, sludge thickening, belt dewatering, low-temperature drying, and chemical dosing.',
   alternates: { canonical: `${SITE_URL}/products` },
 }
 
@@ -34,9 +34,9 @@ export default async function ProductsPage() {
       />
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
-          eyebrow={`Catalog · ${categories.length} Categories · ${products.length} Equipment Series`}
-          title="Industrial Sludge Dewatering & Wastewater Equipment"
-          description="Filter by treatment stage, belt width, or volumetric flow capacity, inspect detailed specifications, and add candidate models to your technical quote list."
+          eyebrow="Product Lines"
+          title="All Equipment Series"
+          description="Select the equipment type according to your process requirements to view corresponding models and technical specifications."
         />
 
         <div className="mt-6 flex flex-wrap gap-2 border-b border-[#E2E8F0] pb-6">
@@ -46,7 +46,7 @@ export default async function ProductsPage() {
               href={`/products/category/${cat.slug}`}
               className="inline-flex items-center gap-1.5 rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-1.5 text-xs font-medium text-[#0F172A] transition-colors hover:border-[#005EB8] hover:text-[#005EB8]"
             >
-              <span className="font-mono text-[11px] text-[#005EB8]">{cat.pathway}</span>
+              <span className="font-mono text-[11px] text-[#005EB8]">Product Line {cat.pathway}</span>
               <span>{cat.name}</span>
             </Link>
           ))}
