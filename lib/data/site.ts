@@ -6,8 +6,8 @@ export const localize = <T,>(value: Localized<T>, locale: Locale = DEFAULT_LOCAL
 const R2 = 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/tenants/jindiglobal'
 
 export const IMG = {
-  logo: `${R2}/v2-261215/logo-jindi-v2.png`,
-  mark: `${R2}/brand/a47d8e856e5b6cf101f7de91.png`,
+  logo: `${R2}/v3-261216/logo-jindi-v3.png`,
+  mark: `${R2}/v3-261216/favicon-jindi-v3.png`,
   banner1: `${R2}/v2-261215/hero-1-scraper.jpg`,
   banner2: `${R2}/v2-261215/hero-2-workshop.jpg`,
   banner3: `${R2}/v2-261215/hero-3-dny5.jpg`,
