@@ -3,7 +3,7 @@ import { IMG, SITE } from '@/lib/data/site'
 import type { Category } from '@/lib/catalog-adapter'
 import type { SiteSettingsData } from '@/lib/site-settings-db'
 
-function SocialIcon({ kind }: { kind: 'facebook' | 'instagram' | 'tiktok' | 'linkedin' }) {
+function SocialIcon({ kind }: { kind: 'facebook' | 'instagram' | 'tiktok' | 'linkedin' | 'youtube' | 'x' }) {
   if (kind === 'facebook') {
     return (
       <svg viewBox="0 0 24 24" className="size-4 fill-current" aria-hidden="true">
@@ -27,6 +27,20 @@ function SocialIcon({ kind }: { kind: 'facebook' | 'instagram' | 'tiktok' | 'lin
       </svg>
     )
   }
+  if (kind === 'youtube') {
+    return (
+      <svg viewBox="0 0 24 24" className="size-4 fill-current" aria-hidden="true">
+        <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 8.08 0 12 0 12s0 3.92.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.8zM9.6 15.6V8.4l6.24 3.6-6.24 3.6z" />
+      </svg>
+    )
+  }
+  if (kind === 'x') {
+    return (
+      <svg viewBox="0 0 24 24" className="size-4 fill-current" aria-hidden="true">
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+      </svg>
+    )
+  }
   return (
     <svg viewBox="0 0 24 24" className="size-4 fill-current" aria-hidden="true">
       <path d="M6.94 8.5H3.56V19.5h3.38V8.5zM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92zM20.44 13.02c0-3.09-1.65-4.53-3.85-4.53-1.77 0-2.57.97-3.01 1.66V8.5h-3.37c.04.95 0 11 0 11h3.37v-6.14c0-.33.02-.66.12-.89.26-.66.86-1.34 1.87-1.34 1.32 0 1.85 1.01 1.85 2.49V19.5h3.37v-6.48z" />
@@ -47,11 +61,13 @@ export function Footer({
   const phone = settings.contactPhone || SITE.phones[0].display
   const logoSrc = settings.logoUrl || IMG.logo
 
-  const socialItems: { key: 'facebook' | 'instagram' | 'tiktok' | 'linkedin'; label: string; href: string }[] = [
+  const socialItems: { key: 'facebook' | 'instagram' | 'tiktok' | 'linkedin' | 'youtube' | 'x'; label: string; href: string }[] = [
     { key: 'facebook', label: 'Facebook', href: SITE.social.facebook },
     { key: 'instagram', label: 'Instagram', href: SITE.social.instagram },
     { key: 'tiktok', label: 'TikTok', href: SITE.social.tiktok },
     { key: 'linkedin', label: 'LinkedIn', href: SITE.social.linkedin },
+    { key: 'youtube', label: 'YouTube', href: SITE.social.youtube },
+    { key: 'x', label: 'X', href: SITE.social.x },
   ]
 
   return (
@@ -77,7 +93,7 @@ export function Footer({
 
             <p
               style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}
-              className="text-sm sm:text-[15px] font-bold tracking-[0.06em] text-[#0A2540]"
+              className="text-sm sm:text-[15px] font-bold tracking-[0.06em] text-[#005EB8]"
             >
               {SITE.tagline}
             </p>
@@ -119,6 +135,9 @@ export function Footer({
               </a>
               <a href="tel:+8615006187827" className="text-[#475569] hover:text-[#005EB8]">
                 +86 150 0618 7827
+              </a>
+              <a href="tel:+8651082023435" className="text-[#475569] hover:text-[#005EB8]">
+                +86 510 82023435
               </a>
             </div>
           </div>

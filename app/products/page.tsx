@@ -34,7 +34,6 @@ export default async function ProductsPage() {
       />
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
-          eyebrow="Product Lines"
           title="All Equipment Series"
           description="Select the equipment type according to your process requirements to view corresponding models and technical specifications."
         />

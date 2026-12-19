@@ -41,6 +41,8 @@ export const IMG = {
     factoryExterior: `${R2}/v2-261215/factory-exterior-clean.jpg`,
     headquartersOffice: `${R2}/v2-261215/headquarters-office-7.jpg`,
     workshopBay: `${R2}/scenes/07e96227da0eb386f0fe08fa.jpg`,
+    workshopGrating: `${R2}/v3-261219/workshop-production-grating.webp`,
+    refContainerWwtp: `${R2}/v3-261219/ref-container-wwtp.webp`,
     inspectDualTroughs: `${R2}/scenes/5e4bbef35d965bda8b2aafaf.jpg`,
     inspectWalkaround: `${R2}/v2-261215/fat-european-6.jpg`,
     inspectElectrical: `${R2}/scenes/1f67a8cc6e2c407bfe6a418d.jpg`,
@@ -66,6 +68,7 @@ export const SITE = {
   phones: [
     { display: '+86 139 5157 6026', href: 'tel:+8613951576026' },
     { display: '+86 150 0618 7827', href: 'tel:+8615006187827' },
+    { display: '+86 510 82023435', href: 'tel:+8651082023435' },
   ],
   email: 'info@jindiglobal.com',
   incorporated: 'March 3, 2011',
@@ -74,6 +77,8 @@ export const SITE = {
     instagram: 'https://www.instagram.com/wuxijindi7?lqvp=ZzU4dW5weG44dHlv&utm_source=qr',
     tiktok: 'https://www.tiktok.com/@wuxi.jindi?_r=1&_t=ZP-9BbzFS9Ju6J',
     linkedin: 'https://www.linkedin.com/in/wuxi-jindi-3b56bb451?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
+    youtube: 'https://www.youtube.com/@WuxiJindi',
+    x: 'https://x.com/wuxijindi?s=11',
   },
   description:
     'Wuxi Jindi Environmental Technic Co., Ltd. engineers and manufactures municipal and industrial sludge dewatering equipment: fine drum screens, clarifiers, belt thickeners, belt filter presses, dosing units, and low-temperature belt dryers.',

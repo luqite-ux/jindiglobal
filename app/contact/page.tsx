@@ -24,9 +24,7 @@ export default function ContactPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
-          eyebrow="Contact"
-          title="Request Equipment Sizing or Custom Drawings"
-          description="Send sludge flow, dry solids %, target cake moisture, or equipment series codes to receive formal specifications and schedule details."
+          title="Contact Us"
         />
 
         <div className="mt-10 grid gap-10 lg:grid-cols-12">

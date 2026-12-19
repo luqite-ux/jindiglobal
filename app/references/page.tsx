@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { RevealSection } from '@/components/shared/reveal-section'
 import { galleryScenes, personas } from '@/lib/data/content'
+import { IMG } from '@/lib/data/site'
 import { buildBreadcrumbSchema, SITE_URL } from '@/lib/seo-schema'
 
 export const metadata: Metadata = {
@@ -23,19 +24,32 @@ export default function ReferencesPage() {
     <div className="bg-white py-14 lg:py-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10 space-y-16">
-        <div className="max-w-4xl space-y-4">
-          <h1 className="font-display text-3xl font-medium tracking-tight text-[#0F172A] lg:text-5xl">
-            Extensive Global Track Record of Reliable References
-          </h1>
-          <p className="text-base sm:text-lg leading-relaxed text-[#475569]">
-            15 Years of Company Journey, Diverse Water Treatment Equipment References, Across Asia, Africa, Europe &amp; America
-          </p>
+        <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-7 space-y-4">
+            <h1 className="font-display text-3xl font-medium tracking-tight text-[#0F172A] lg:text-5xl">
+              Extensive Global Track Record of Reliable References
+            </h1>
+            <p className="text-base sm:text-lg leading-relaxed text-[#475569]">
+              15 years of company journey, diverse water treatment equipment references, across Asia, Africa, Europe &amp; America
+            </p>
+          </div>
+          <div className="lg:col-span-5 overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white">
+            <img
+              src={IMG.scenes.refContainerWwtp}
+              alt="Containerized wastewater treatment plant installation reference"
+              width={1200}
+              height={900}
+              loading="eager"
+              fetchPriority="high"
+              className="aspect-[4/3] w-full object-cover"
+            />
+          </div>
         </div>
 
         <RevealSection>
           <section className="space-y-8 border-t border-[#E2E8F0] pt-14">
             <h2 className="font-display text-2xl font-medium text-[#0F172A] lg:text-3xl">
-              Who Partners With Jindi Environmental
+              Who Partners With JINDI
             </h2>
 
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

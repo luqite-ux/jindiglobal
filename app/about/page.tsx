@@ -1,7 +1,4 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
-import { ArrowRight, Factory, FlaskConical, ShieldCheck, Wrench } from 'lucide-react'
-import { Button } from '@/components/ui/button'
 import { CertificateCards } from '@/components/shared/certificate-cards'
 import { RevealSection } from '@/components/shared/reveal-section'
 import { galleryScenes } from '@/lib/data/content'
@@ -17,27 +14,6 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   const facilityScenes = galleryScenes.filter((s) => s.category === 'facility')
-
-  const capabilityPillars = [
-    {
-      icon: Wrench,
-      label: '01 · Specialized Manufacturing',
-      title: '30+ Years of Sewage & Sludge Experience',
-      text: 'Deep application knowledge across municipal utilities and industrial wastewater plants, presiding over JB/T 10502 and JB/T 8102 belt filter press standards.',
-    },
-    {
-      icon: FlaskConical,
-      label: '02 · R&D & Verified Quality',
-      title: 'Certified Systems & CNAS Testing',
-      text: 'ISO 9001, ISO 14001 & ISO 45001 management systems paired with independent CNAS L1598 laboratory inspection report 2026FL017.',
-    },
-    {
-      icon: Factory,
-      label: '03 · Own Factory Production',
-      title: 'Direct In-House Fabrication & FAT',
-      text: 'Full control over stainless steel fabrication, assembly, and live hydraulic/electrical factory acceptance testing before export crating.',
-    },
-  ]
 
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: `${SITE_URL}/` },
@@ -83,83 +59,9 @@ export default function AboutPage() {
         </RevealSection>
 
         <RevealSection>
-          <section
-            data-section-id="core-capabilities"
-            className="space-y-10 border-t border-[#E2E8F0] pt-14"
-          >
-            <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
-              <div className="lg:col-span-6 space-y-4">
-                <p className="font-mono text-xs font-medium uppercase tracking-widest text-[#005EB8]">
-                  Why Wuxi Jindi
-                </p>
-                <h2 className="font-display text-3xl font-medium tracking-tight text-[#0F172A] lg:text-4xl">
-                  Principals behind JB/T 10502 &amp; JB/T 8102 national belt filter press standards
-                </h2>
-                <p className="text-[15px] lg:text-[16px] leading-relaxed text-[#475569]">
-                  Our engineering principals began specializing in sewage and sludge treatment equipment in the 1990s and presided over industry standards JB/T 10502 and JB/T 8102. Every machine is fabricated and factory-tested in our own Wuxi plant.
-                </p>
-                <div className="flex flex-wrap gap-3 pt-2">
-                  <Button asChild variant="outline" className="border-[#E2E8F0] bg-white">
-                    <Link href="#facility">
-                      About Our Factory
-                      <ArrowRight className="size-4" />
-                    </Link>
-                  </Button>
-                  <Button asChild variant="outline" className="border-[#E2E8F0] bg-white">
-                    <Link href="#iso-certifications">
-                      <ShieldCheck className="size-4 text-[#005EB8]" />
-                      Quality &amp; Certifications
-                    </Link>
-                  </Button>
-                </div>
-              </div>
-
-              <div className="grid gap-4 sm:grid-cols-2 lg:col-span-6">
-                <div className="overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
-                  <img
-                    src={IMG.real.workshopWide}
-                    alt="Wuxi Jindi stainless steel equipment assembly hall"
-                    width={800}
-                    height={600}
-                    loading="lazy"
-                    className="aspect-[4/3] w-full object-cover"
-                  />
-                </div>
-                <div className="overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
-                  <img
-                    src={IMG.real.scraperWorkshop}
-                    alt="Clarifier bridge trusses fabricated in Wuxi Jindi workshop"
-                    width={800}
-                    height={600}
-                    loading="lazy"
-                    className="aspect-[4/3] w-full object-cover"
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div className="grid gap-5 md:grid-cols-3">
-              {capabilityPillars.map((p) => {
-                const Icon = p.icon
-                return (
-                  <div key={p.label} className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-6">
-                    <div className="flex items-center gap-2 font-mono text-xs font-medium text-[#005EB8]">
-                      <Icon className="size-4" />
-                      <span>{p.label}</span>
-                    </div>
-                    <h3 className="mt-2.5 font-display text-lg font-medium text-[#0F172A]">{p.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#475569]">{p.text}</p>
-                  </div>
-                )
-              })}
-            </div>
-          </section>
-        </RevealSection>
-
-        <RevealSection>
           <section id="facility" className="space-y-8 border-t border-[#E2E8F0] pt-14">
             <h2 className="font-display text-2xl font-medium text-[#0F172A] lg:text-3xl">
-              Wuxi In-house Manufacturing Facility
+              Wuxi In-House Manufacturing Facility
             </h2>
 
             <div className="grid gap-6 md:grid-cols-3">

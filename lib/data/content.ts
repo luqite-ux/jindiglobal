@@ -100,9 +100,9 @@ export const galleryScenes: ScenePhoto[] = [
   {
     id: 'gate',
     category: 'facility',
-    title: 'Factory Main Gate',
+    title: 'Production Workshop',
     caption: '',
-    src: IMG.scenes.gate,
+    src: IMG.scenes.workshopGrating,
   },
   {
     id: 'headquarters-office',
@@ -114,7 +114,7 @@ export const galleryScenes: ScenePhoto[] = [
   {
     id: 'workshop-bay',
     category: 'facility',
-    title: 'Neatly staged finished equipment',
+    title: 'Neatly Staged Finished Equipment',
     caption: '',
     src: IMG.scenes.workshopBay,
   },

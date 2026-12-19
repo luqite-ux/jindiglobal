@@ -31,7 +31,6 @@ export function ProductBrowser({
   const [categorySlug, setCategorySlug] = useState<string>(initialCat)
   const [stage, setStage] = useState<ProcessStage | 'all'>('all')
   const [beltWidth, setBeltWidth] = useState<number | 'all'>('all')
-  const [minFlow, setMinFlow] = useState<number>(0)
   const [query, setQuery] = useState<string>(initialQ)
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false)
 
@@ -43,30 +42,25 @@ export function ProductBrowser({
       if (categorySlug !== 'all' && p.categorySlug !== categorySlug) return false
       if (stage !== 'all' && p.stage !== stage) return false
       if (beltWidth !== 'all' && !p.beltWidthMm.includes(beltWidth)) return false
-      if (minFlow > 0) {
-        const cap = p.flow.max ?? p.flow.min ?? 0
-        if (cap < minFlow) return false
-      }
       if (q) {
         const hay = `${p.code} ${p.name} ${p.tagline} ${p.stage} ${p.category}`.toLowerCase()
         if (!hay.includes(q)) return false
       }
       return true
     })
-  }, [initialProducts, categorySlug, stage, beltWidth, minFlow, query])
+  }, [initialProducts, categorySlug, stage, beltWidth, query])
 
   const resetAll = () => {
     setCategorySlug('all')
     setStage('all')
     setBeltWidth('all')
-    setMinFlow(0)
     setQuery('')
   }
 
   const filterBody = (
     <div className="flex flex-col gap-6">
       <div>
-        <label htmlFor="product-search" className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">
+        <label htmlFor="product-search" className="text-xs font-semibold tracking-wider text-[#64748B]">
           Keyword Search
         </label>
         <input
@@ -80,7 +74,7 @@ export function ProductBrowser({
       </div>
 
       <div>
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">Category ({initialCategories.length})</p>
+        <p className="text-xs font-semibold tracking-wider text-[#64748B]">Product Lines</p>
         <ul className="mt-2 flex flex-col gap-1">
           <li>
             <button
@@ -92,7 +86,7 @@ export function ProductBrowser({
                   : 'text-[#475569] hover:bg-white hover:text-[#0F172A]'
               }`}
             >
-              All Equipment ({initialProducts.length})
+              All
             </button>
           </li>
           {initialCategories.map((c) => {
@@ -118,7 +112,7 @@ export function ProductBrowser({
       </div>
 
       <div>
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">Process Stage</p>
+        <p className="text-xs font-semibold tracking-wider text-[#64748B]">Process Stage</p>
         <div className="mt-2 flex flex-wrap gap-1.5">
           <button
             type="button"
@@ -149,7 +143,7 @@ export function ProductBrowser({
       </div>
 
       <div>
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">Belt Width (mm)</p>
+        <p className="text-xs font-semibold tracking-wider text-[#64748B]">Belt Width (mm)</p>
         <div className="mt-2 flex flex-wrap gap-1.5">
           <button
             type="button"
@@ -179,25 +173,8 @@ export function ProductBrowser({
         </div>
       </div>
 
-      <div>
-        <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-[#64748B]">
-          <span>Min Capacity Target</span>
-          <span className="font-mono text-[#005EB8]">{minFlow === 0 ? 'Any' : `${minFlow}+`}</span>
-        </div>
-        <input
-          type="range"
-          min={0}
-          max={120}
-          step={10}
-          value={minFlow}
-          onChange={(e) => setMinFlow(Number(e.target.value))}
-          aria-label="Minimum capacity target"
-          className="mt-2 w-full accent-[#005EB8]"
-        />
-      </div>
-
-      <Button variant="outline" size="sm" onClick={resetAll} className="border-[#E2E8F0] bg-white">
-        Reset filters
+      <Button variant="outline" size="sm" onClick={resetAll} className="border-[#E2E8F0] bg-white normal-case">
+        Reset Filters
       </Button>
     </div>
   )
@@ -206,7 +183,7 @@ export function ProductBrowser({
     <div className="grid gap-8 lg:grid-cols-12">
       <div className="flex items-center justify-between lg:hidden">
         <p className="font-mono text-xs text-[#475569]">
-          Showing <span className="font-semibold text-[#0F172A]">{filtered.length}</span> of {initialProducts.length} models
+          Showing <span className="font-semibold text-[#0F172A]">{filtered.length}</span> of {initialProducts.length} series
         </p>
         <Button
           variant="outline"
@@ -232,17 +209,8 @@ export function ProductBrowser({
       <div className="lg:col-span-9">
         <div className="mb-6 hidden items-center justify-between border-b border-[#E2E8F0] pb-3 lg:flex">
           <p className="font-mono text-xs text-[#475569]">
-            Showing <span className="font-semibold text-[#0F172A]">{filtered.length}</span> of {initialProducts.length} models
+            Showing <span className="font-semibold text-[#0F172A]">{filtered.length}</span> of {initialProducts.length} series
           </p>
-          {categorySlug !== 'all' && (
-            <button
-              type="button"
-              onClick={() => setCategorySlug('all')}
-              className="text-xs font-medium text-[#005EB8] hover:underline"
-            >
-              Show all categories
-            </button>
-          )}
         </div>
 
         {filtered.length === 0 ? (

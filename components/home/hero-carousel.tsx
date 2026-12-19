@@ -14,10 +14,10 @@ const SLIDES: Slide[] = [
   {
     headline: 'A Professional Manufacturer of Sludge and Wastewater Treatment Equipment',
     image: IMG.banner1,
-    tag: 'Led the revision of industry standard JB/T 10502 & JB/T 8102',
+    tag: 'Led the Revision of Industry Standard JB/T 10502 & JB/T 8102',
   },
   {
-    headline: 'Focusing on technological advances in sludge and wastewater treatment for 30 Years',
+    headline: 'Focusing on Technological Advances in Sludge and Wastewater Treatment for 30 Years',
     image: IMG.banner2,
     tag: 'In-House Manufacturing and R&D',
   },

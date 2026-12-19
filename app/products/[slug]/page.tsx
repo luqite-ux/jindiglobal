@@ -110,7 +110,7 @@ export default async function ProductDetailPage({
             <h1 className="font-display text-3xl font-medium tracking-tight text-[#0F172A] lg:text-4xl">
               {product.name}
             </h1>
-            <div className="mt-4 whitespace-pre-line text-base leading-relaxed text-[#475569]">
+            <div className="mt-4 whitespace-pre-line text-justify text-base leading-relaxed text-[#475569]">
               {product.overview}
             </div>
 
