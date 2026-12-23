@@ -19,20 +19,19 @@ export default function ThankYouPage() {
           <CheckCircle2 className="w-7 h-7" strokeWidth={1.75} />
         </div>
         <div className="space-y-2">
-          <p className="font-mono text-xs uppercase tracking-widest text-[#005EB8]">
-            Technical RFQ Confirmed
+          <p className="font-mono text-xs tracking-widest text-[#005EB8]">
+            RFQ Submitted Successfully
           </p>
           <h1 className="text-3xl font-medium tracking-tight text-[#0F172A]">
             Thank You for Your Inquiry
           </h1>
           <p className="text-sm leading-relaxed text-[#475569]">
-            Our engineering and export desk has logged your project parameters and will prepare
-            equipment sizing, CAD drawings, and motor power documentation for your review.
+            Our team will contact you with a quotation as soon as possible.
           </p>
         </div>
 
         <div className="rounded-xl border border-[#E2E8F0] bg-white p-5 text-left space-y-2.5 text-sm">
-          <div className="font-medium text-[#0F172A]">Direct Engineering Desk</div>
+          <div className="font-medium text-[#0F172A]">Direct Contact</div>
           <div className="flex items-center gap-2.5 text-[#475569]">
             <Mail className="w-4 h-4 text-[#005EB8]" />
             <a href={`mailto:${SITE.email}`} className="hover:text-[#005EB8]">
@@ -50,7 +49,7 @@ export default function ThankYouPage() {
             href="/products"
             className="inline-flex items-center gap-2 rounded-full bg-[#005EB8] px-6 py-3 text-sm font-medium text-white hover:bg-[#004A94] transition-colors"
           >
-            Browse All 19 Equipment Models
+            Browse all 19 Equipment Series
             <ArrowRight className="w-4 h-4" />
           </Link>
           <Link

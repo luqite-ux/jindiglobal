@@ -82,7 +82,7 @@ export const certificates: Certificate[] = [
       { label: 'Test Standard', value: 'JB/T 8102-2008' },
       {
         label: '11 Verified Items',
-        value: 'Belt speed (thickening/pressing), tracking deviation (thickening/pressing), sound pressure noise, roller rotation, tracking responsiveness, limit protection, pneumatic seal tightness, insulation resistance, bearing temperature & rise',
+        value: 'Belt speed (thickener / press), belt deviation (thickener / press), noise (sound pressure level), roller rotation flexibility, tracking system flexibility, deviation protection system correctness, pneumatic system tightness, insulation resistance, bearing temperature & bearing temperature rise',
       },
     ],
   },
@@ -170,14 +170,14 @@ export const galleryScenes: ScenePhoto[] = [
   {
     id: 'expo-facade',
     category: 'exhibition',
-    title: 'Visitors stop for technical discussions.',
+    title: 'Technical Exchange with Visitors',
     caption: '',
     src: IMG.scenes.expoFacade,
   },
   {
     id: 'expo-drum-demo',
     category: 'exhibition',
-    title: 'Visitors Examining Fabrication Quality of the Rotary Drum Screen.',
+    title: 'Visitors Examining Fabrication Quality of the Rotary Drum Screen',
     caption: '',
     src: IMG.scenes.expoDrumDemo,
   },

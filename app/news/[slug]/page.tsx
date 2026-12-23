@@ -59,7 +59,7 @@ export default async function NewsDetailPage({
 
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: `${SITE_URL}/` },
-    { name: 'News', url: `${SITE_URL}/news` },
+    { name: 'Dynamic', url: `${SITE_URL}/news` },
     { name: post.title, url: `${SITE_URL}/news/${post.slug}` },
   ])
   const articleSchema = buildArticleSchema({
@@ -94,7 +94,6 @@ export default async function NewsDetailPage({
             <h1 className="mt-3 font-display text-3xl font-medium tracking-tight text-[#0F172A] lg:text-4xl">
               {post.title}
             </h1>
-            <p className="mt-4 text-lg leading-relaxed text-[#475569]">{post.excerpt}</p>
 
             {post.featuredImage ? (
               <div className="mt-8 overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
@@ -110,7 +109,7 @@ export default async function NewsDetailPage({
               </div>
             ) : null}
 
-            <div className="mt-8 space-y-5 text-base leading-relaxed text-[#334155]">
+            <div className="mt-8 space-y-5 text-base leading-relaxed text-[#334155] text-justify">
               {paragraphs.map((para, i) => (
                 <p key={i}>{para}</p>
               ))}
@@ -118,31 +117,11 @@ export default async function NewsDetailPage({
           </div>
 
           <aside className="lg:col-span-4 space-y-6">
-            <RevealSection>
-              <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-                <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
-                  Need Sizing Help?
-                </p>
-                <h2 className="mt-2 font-display text-xl font-medium text-[#0F172A]">
-                  Share Sludge Flow & Target Moisture
-                </h2>
-                <p className="mt-2 text-sm text-[#475569]">
-                  Our Wuxi application team helps evaluate filter area, drum sizing, and polymer make-down capacity.
-                </p>
-                <Link
-                  href="/contact#rfq"
-                  className="mt-4 inline-flex items-center justify-center rounded-full bg-[#005EB8] px-5 py-2.5 text-sm font-medium text-white hover:bg-[#004A94]"
-                >
-                  Request Engineering Quote →
-                </Link>
-              </div>
-            </RevealSection>
-
             {others.length > 0 ? (
               <RevealSection delayMs={60}>
                 <div className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-                  <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
-                    More Engineering Notes
+                  <p className="font-mono text-xs font-semibold tracking-widest text-[#005EB8]">
+                    More Articles
                   </p>
                   <ul className="mt-4 space-y-4">
                     {others.map((o) => (

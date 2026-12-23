@@ -19,7 +19,7 @@ export default async function NewsPage() {
   const articles = await fetchPublishedArticles('en')
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: `${SITE_URL}/` },
-    { name: 'News', url: `${SITE_URL}/news` },
+    { name: 'Dynamic', url: `${SITE_URL}/news` },
   ])
 
   return (
@@ -27,9 +27,8 @@ export default async function NewsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeading
-          eyebrow="Technical Insights"
-          title="Sludge Dewatering & Solid-Liquid Separation Notes"
-          description="Practical engineering references comparing gravity thickening, belt pressing, high-pressure dewatering, and low-temperature heat-pump drying."
+          title="Technical Insights"
+          description="Drawing on engineering experience and practical cases, we share senior-engineer insights into R&D innovation, policy requirements and the current development of wastewater treatment technology."
         />
 
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-2">
@@ -67,7 +66,7 @@ export default async function NewsPage() {
                   <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#475569]">{post.excerpt}</p>
                   <div className="mt-auto pt-5">
                     <Link href={`/news/${post.slug}`} className="text-sm font-medium text-[#005EB8] hover:underline">
-                      Read Full Note →
+                      Read More
                     </Link>
                   </div>
                 </div>

@@ -19,12 +19,12 @@ export const IMG = {
   real: {
     workshopWide: `${R2}/v2-real/scene-workshop-wide.jpg`,
     scraperWorkshop: `${R2}/v2-real/scene-scraper-workshop.jpg`,
-    drumScreen: `${R2}/v2-real/scene-drum-screen.jpg`,
+    drumScreen: `${R2}/v4-261223/cat-01-drum-screen.webp`,
     highDensityClarifier: `${R2}/v2-261215/cat-02-clarifier.jpg`,
-    thickenerCover: `${R2}/v2-real/hero-1-workshop-dn.jpg`,
-    beltPress: `${R2}/v2-261215/cat-04-dewatering-dnyga.jpg`,
-    beltDryer: `${R2}/v2-261215/cat-05-drying.jpg`,
-    chemicalDosing: `${R2}/v2-261215/cat-06-dosing.jpg`,
+    thickenerCover: `${R2}/v4-261223/cat-03-thickener.webp`,
+    beltPress: `${R2}/v4-261223/cat-04-dewatering.webp`,
+    beltDryer: `${R2}/v4-261223/cat-05-drying.webp`,
+    chemicalDosing: `${R2}/v4-261223/cat-06-dosing.webp`,
   },
   brochures: {
     sludgeDewatering: `${R2}/v2-261215/brochure-sludge-dewatering.jpg`,
@@ -89,7 +89,7 @@ export const NAV: { label: Localized<string>; href: string; mega?: boolean }[] =
   { label: { en: 'Products' }, href: '/products', mega: true },
   { label: { en: 'References' }, href: '/references' },
   { label: { en: 'About Us' }, href: '/about' },
-  { label: { en: 'News' }, href: '/news' },
+  { label: { en: 'Dynamic' }, href: '/news' },
   { label: { en: 'Download' }, href: '/download' },
   { label: { en: 'Contact' }, href: '/contact' },
 ]
@@ -99,12 +99,12 @@ export const HERITAGE_STATS = [
   { value: 'Led the revision of industry standard (JB/T 10502 & JB/T 8102)' },
   { value: '6 Product Lines' },
   { value: 'ISO Management System Certification' },
-  { value: 'In-house Manufacturing Facility' },
+  { value: 'In-House Manufacturing Facility' },
   { value: 'CNAS-Lab Tested Products' },
 ] as const
 
 export const MANUFACTURING = {
-  buildings: 'Wuxi In-house Manufacturing Facility',
+  buildings: 'Wuxi In-House Manufacturing Facility',
   monthlyOutput: '20 sets / month',
   leadTime: '30–60 days standard delivery',
   buildSchedule: '60 calendar days build schedule',

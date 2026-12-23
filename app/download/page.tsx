@@ -27,7 +27,7 @@ export default function DownloadPage() {
             Product Catalogues
           </h1>
           <p className="text-base leading-relaxed text-[#475569]">
-            Select any English product brochure below to contact our technical team and receive the complete PDF catalogue.
+            Comprehensive Product Information and Selection Guidance
           </p>
         </div>
 

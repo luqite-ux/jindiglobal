@@ -101,7 +101,7 @@ export function Footer({
 
           {/* Social Media Links */}
           <div className="md:col-span-3 space-y-3">
-            <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#005EB8]">
+            <p className="font-mono text-xs font-semibold tracking-widest text-[#005EB8]">
               Follow Us
             </p>
             <div className="flex flex-wrap items-center gap-2.5">
