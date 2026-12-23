@@ -98,5 +98,33 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: 'Unable to save inquiry at this moment.' }, { status: 500 })
   }
 
+  // Trigger centralized Huanqiu Admin inquiry email notification (Tencent SES)
+  const notifySecret = process.env.INQUIRY_NOTIFY_SECRET?.trim()
+  const notifyUrl =
+    process.env.INQUIRY_NOTIFY_URL?.trim() ||
+    `${(process.env.NEXT_PUBLIC_ADMIN_URL || 'https://admin.globle-trade.com').replace(/\/$/, '')}/api/inquiries/notify`
+
+  if (notifySecret) {
+    try {
+      const notifyRes = await fetch(notifyUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-inquiry-notify-secret': notifySecret,
+        },
+        body: JSON.stringify({ tenantId, inquiryId: inserted.id }),
+        signal: AbortSignal.timeout(8000),
+      })
+      if (!notifyRes.ok) {
+        const errText = await notifyRes.text().catch(() => '')
+        console.warn('[api/inquiries] notify HTTP error:', notifyRes.status, errText.slice(0, 200))
+      }
+    } catch (notifyErr) {
+      console.warn('[api/inquiries] notify request failed:', notifyErr)
+    }
+  } else {
+    console.warn('[api/inquiries] INQUIRY_NOTIFY_SECRET not configured; skipped email notification')
+  }
+
   return NextResponse.json({ ok: true, id: inserted.id, createdAt: inserted.created_at }, { status: 201 })
 }
