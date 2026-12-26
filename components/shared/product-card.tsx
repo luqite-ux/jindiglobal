@@ -16,7 +16,7 @@ export function ProductCard({
       href={`/products/${product.slug}`}
       className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white transition-all hover:border-[#005EB8] hover:shadow-md"
     >
-      <div className="relative block aspect-[4/3] w-full overflow-hidden bg-white">
+      <div className="relative block aspect-[4/3] w-full overflow-hidden bg-slate-50">
         {cover ? (
           <img
             src={cover}
@@ -25,7 +25,7 @@ export function ProductCard({
             height={600}
             loading={priority ? 'eager' : 'lazy'}
             fetchPriority={priority ? 'high' : undefined}
-            className="h-full w-full object-contain p-1 transition-transform duration-500 group-hover:scale-[1.03]"
+            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
           />
         ) : null}
         <span className="absolute top-3 left-3 rounded-md bg-white/95 px-2.5 py-1 font-mono text-xs font-semibold text-[#005EB8] shadow-xs">

@@ -28,7 +28,7 @@ export function ProductGallery({ name, images }: { name: string; images: string[
           height={720}
           loading="eager"
           fetchPriority="high"
-          className="h-full w-full object-contain p-1.5"
+          className="h-full w-full object-cover"
         />
         <span className="absolute right-3 bottom-3 inline-flex items-center gap-1 rounded-full border border-[#E2E8F0] bg-white px-3 py-1 text-xs font-medium text-[#0F172A]">
           <ZoomIn className="size-3.5" /> Click to zoom
@@ -55,7 +55,7 @@ export function ProductGallery({ name, images }: { name: string; images: string[
                 width={320}
                 height={240}
                 loading="lazy"
-                className="h-full w-full object-contain p-1"
+                className="h-full w-full object-cover"
               />
             </button>
           ))}

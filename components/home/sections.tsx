@@ -67,7 +67,7 @@ export function CategoryGridSection({
                   href={`/products/category/${cat.slug}`}
                   className="group flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-[#E2E8F0] bg-white transition-all hover:border-[#005EB8] hover:shadow-md"
                 >
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-white">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                     {cover ? (
                       <img
                         src={cover}
@@ -75,7 +75,7 @@ export function CategoryGridSection({
                         width={720}
                         height={450}
                         loading={idx < 3 ? 'eager' : 'lazy'}
-                        className="h-full w-full object-contain p-1 transition-transform duration-500 group-hover:scale-[1.03]"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                       />
                     ) : null}
                     <span className="absolute top-3 left-3 rounded-md bg-[#0F172A]/85 px-2.5 py-1 font-mono text-[11px] font-semibold tracking-wider text-white backdrop-blur-xs">

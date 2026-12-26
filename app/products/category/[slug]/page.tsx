@@ -86,7 +86,7 @@ export default async function ProductCategoryPage({
             </div>
           </div>
 
-          <div className="aspect-[16/10] w-full overflow-hidden bg-white lg:col-span-6 lg:h-full">
+          <div className="aspect-[16/10] w-full overflow-hidden bg-slate-200 lg:col-span-6 lg:h-full">
             {heroImg ? (
               <img
                 src={heroImg}
@@ -95,7 +95,7 @@ export default async function ProductCategoryPage({
                 height={600}
                 loading="eager"
                 fetchPriority="high"
-                className="h-full w-full object-contain p-2"
+                className="h-full w-full object-cover"
               />
             ) : null}
           </div>
